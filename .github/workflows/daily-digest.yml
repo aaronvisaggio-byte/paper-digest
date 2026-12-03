@@ -1,0 +1,36 @@
+name: Digest giornaliero Security x AI
+
+on:
+  schedule:
+    - cron: "17 6 * * *"     # ogni giorno alle 06:17 UTC (07:17 ora italiana in inverno)
+  workflow_dispatch: {}       # avvio manuale dalla scheda Actions
+
+permissions:
+  contents: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Genera e invia il digest
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CONTACT_EMAIL:     ${{ secrets.CONTACT_EMAIL }}
+          SMTP_HOST:         ${{ secrets.SMTP_HOST }}
+          SMTP_PORT:         ${{ secrets.SMTP_PORT }}
+          SMTP_USER:         ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD:     ${{ secrets.SMTP_PASSWORD }}
+          DIGEST_TO:         ${{ secrets.DIGEST_TO }}
+        run: python digest.py --email
+      - name: Salva lo storico (per non ripetere articoli)
+        run: |
+          git config user.name  "digest-bot"
+          git config user.email "digest-bot@users.noreply.github.com"
+          git add seen_dois.json output/
+          git commit -m "Digest $(date +%F)" || echo "Nulla da salvare"
+          git push
