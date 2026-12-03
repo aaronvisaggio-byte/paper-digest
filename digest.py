@@ -89,7 +89,7 @@ def log(msg: str) -> None:
 
 
 def http_get(url: str, params: dict | None = None, retries: int = 3) -> dict | None:
-    contact = os.environ.get("CONTACT_EMAIL", "anonymous@example.org")
+    contact = os.environ.get("CONTACT_EMAIL") or "anonymous@example.org"
     headers = {"User-Agent": USER_AGENT.format(email=contact)}
     for attempt in range(retries):
         try:
@@ -373,14 +373,18 @@ def render_html(papers: list[dict], day: str) -> str:
 
 
 def send_email(html_body: str, md_body: str, day: str) -> None:
-    host = os.environ["SMTP_HOST"]
-    port = int(os.environ.get("SMTP_PORT", "587"))
-    user = os.environ["SMTP_USER"]
-    password = os.environ["SMTP_PASSWORD"]
-    to = [a.strip() for a in os.environ["DIGEST_TO"].split(",")]
+    # GitHub Actions passa i segreti mancanti come stringhe vuote: "or" gestisce entrambi i casi
+    host = os.environ.get("SMTP_HOST") or ""
+    port = int(os.environ.get("SMTP_PORT") or 587)
+    user = os.environ.get("SMTP_USER") or ""
+    password = os.environ.get("SMTP_PASSWORD") or ""
+    to = [a.strip() for a in (os.environ.get("DIGEST_TO") or "").split(",") if a.strip()]
+    if not (host and user and password and to):
+        log("Email non inviata: mancano SMTP_HOST, SMTP_USER, SMTP_PASSWORD o DIGEST_TO")
+        return
     msg = MIMEMultipart("alternative")
     msg["Subject"] = f"Security × AI — digest del {day}"
-    msg["From"] = os.environ.get("DIGEST_FROM", user)
+    msg["From"] = os.environ.get("DIGEST_FROM") or user
     msg["To"] = ", ".join(to)
     msg.attach(MIMEText(md_body, "plain", "utf-8"))
     msg.attach(MIMEText(html_body, "html", "utf-8"))
