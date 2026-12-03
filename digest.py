@@ -379,8 +379,11 @@ def send_email(html_body: str, md_body: str, day: str) -> None:
     user = os.environ.get("SMTP_USER") or ""
     password = os.environ.get("SMTP_PASSWORD") or ""
     to = [a.strip() for a in (os.environ.get("DIGEST_TO") or "").split(",") if a.strip()]
-    if not (host and user and password and to):
-        log("Email non inviata: mancano SMTP_HOST, SMTP_USER, SMTP_PASSWORD o DIGEST_TO")
+    missing = [name for name, val in [("SMTP_HOST", host), ("SMTP_USER", user),
+                                      ("SMTP_PASSWORD", password), ("DIGEST_TO", to)]
+               if not val]
+    if missing:
+        log(f"Email non inviata: segreti vuoti o mancanti -> {', '.join(missing)}")
         return
     msg = MIMEMultipart("alternative")
     msg["Subject"] = f"Security × AI — digest del {day}"
