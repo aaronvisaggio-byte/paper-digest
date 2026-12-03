@@ -1,0 +1,126 @@
+[
+  {
+    "doi": "10.1038/s41598-026-63780-w",
+    "url": "https://doi.org/10.1038/s41598-026-63780-w",
+    "title": "An intelligent cyber-attack detection framework for healthcare cyber-physical systems using optimized graph-based deep learning",
+    "venue": "Scientific Reports",
+    "publisher": "Springer",
+    "authors": "M. Swarna Sudha, M. Siva Ramkumar, Kiruthika Balakrishnan, Kibrom Menasbo Hadish",
+    "date": "2026-09-07",
+    "type": "Rivista",
+    "abstract": "Healthcare Cyber-Physical Systems (HCPS) integrate intelligent medical devices for efficient patient monitoring and treatment. System connectivity and data flow within these networks create greater risks for professional cyber-attackers. Healthcare facilities require modern detection methods beyond static security tools to address contemporary complex evolving security threats in their dynamic systems. Intelligent adaptive detection systems are urgently demanded by healthcare institutions that require precise identification coupled with swift responses and minimal incorrect system alerts. The protection of sensitive patient data alongside HCPS infrastructure reliability represents the core reason for conducting this research. The proposed system uses BitonicX Filtering (BF) during its initial stage for noise-resilient preprocessing of data before employing Gabor Wavelets Hilbert Transform (GWHT) for extracting rich feature sets from physiological signals. Fundamental features received from the second layer are processed by the Clifford Steerable Graph Sample and Aggregate Convolutional Neural Network (CSGSACNN). The learning parameters of the framework reach their best performance levels through optimization with the Human Memory Optimization Algorithm (HMOA). The full pipeline aims to detect threats yet maintain excellent precision through comprehensive feature extraction which supports healthcare system performance at peak levels and increases scalability. The attack detection model operates at a 99.4% accuracy level using a precision of 98.4% along with a recall of 98.0% and a specificity of 97.9%. The framework delivers quick performance along with minimal network usage and reaches superior results in every essential measurement aspect. Healthcare patient security benefits from the CSGSACNN-HMOA framework because it enables smart threat detection which delivers high precision alongside efficient threat processing. The model operates to safeguard data integrity and patient safety at the same time as facilitating secure deployment in scalable healthcare environments.",
+    "tldr": "",
+    "crossref_score": 16.142199,
+    "score": 44.142199000000005,
+    "summary": {
+      "perche_importante": "I Healthcare Cyber-Physical Systems (HCPS) integrano dispositivi medici intelligenti per il monitoraggio e il trattamento dei pazienti. La loro connettività e il continuo flusso di dati li espongono ad attaccanti sofisticati, e gli strumenti di sicurezza statici faticano contro minacce complesse ed in evoluzione. Servono quindi sistemi di rilevamento adattivi, precisi e rapidi, con pochi falsi allarmi, per proteggere i dati sensibili dei pazienti e l'affidabilità dell'infrastruttura.",
+      "riassunto": "Il framework proposto è una pipeline a più stadi. Il primo stadio applica il BitonicX Filtering (BF) per un preprocessing robusto al rumore. Il secondo usa la Gabor Wavelets Hilbert Transform (GWHT) per estrarre feature ricche dai segnali fisiologici. Le feature sono poi elaborate da una rete convoluzionale su grafi, la Clifford Steerable Graph Sample and Aggregate CNN (CSGSACNN), i cui parametri di apprendimento sono ottimizzati con lo Human Memory Optimization Algorithm (HMOA). L'insieme, indicato come CSGSACNN-HMOA, punta a rilevare le minacce con alta precisione, scalabilità ed efficienza.",
+      "risultati": "Il modello di rilevamento degli attacchi riporta un'accuratezza del 99,4%, una precisione del 98,4%, un recall del 98,0% e una specificità del 97,9%. Gli autori dichiarano inoltre prestazioni rapide, un uso di rete minimo e risultati superiori in tutte le metriche essenziali. L'abstract non indica dataset, baseline o dettagli di valutazione, quindi i confronti dichiarati non sono verificabili da questo testo.",
+      "parole_chiave": [
+        "healthcare cyber-physical systems",
+        "cyber-attack detection",
+        "graph neural network",
+        "metaheuristic optimization",
+        "physiological signal feature extraction"
+      ]
+    }
+  },
+  {
+    "doi": "10.1007/s42979-026-05490-8",
+    "url": "https://doi.org/10.1007/s42979-026-05490-8",
+    "title": "Explainable Intrusion Detection with Human-in-the-Loop Feature Refinement",
+    "venue": "SN Computer Science",
+    "publisher": "Springer",
+    "authors": "Tran Tri Dang, Tam Van Nguyen",
+    "date": "2026-12-02",
+    "type": "Rivista",
+    "abstract": "Intrusion Detection Systems (IDS) increasingly rely on AI-based methods to detect malicious network activity, but many AI-based IDS remain difficult for analysts to interpret. Explainable AI methods such as SHAP can identify features that influence individual predictions; however, the usefulness of such explanations depends not only on the explanation method, but also on whether the underlying features are meaningful to human analysts. This paper presents an extended version of CIDIX, an explainable intrusion detection prototype, with a human-in-the-loop feature refinement process. This study evaluates a single-evaluator feature-refinement workflow intended for analyst use. The evaluator inspected SHAP-based explanations, identified features that were difficult to understand, redundant, or not clearly useful for security investigation, and removed them in subsequent training rounds while monitoring detection performance. Using CICIDS2017 flow-based data with three labels, BENIGN , DDOS , and BRUTE_FORCE , we evaluate the approach with a Random Forest classifier. Across five refinement rounds, the feature set is reduced from 68 to 28 features. On the fixed refinement dataset, the final model slightly improves accuracy from 99.87% to 99.90% and reduces the false positive rate from 0.3% to 0.2%. A larger validation shows that the refined 28-feature model achieves 99.934% accuracy and 99.933% macro F1-score, compared with 99.956% accuracy and 99.962% macro F1-score for the all-feature model. These results demonstrate that the documented refinement path can substantially reduce feature complexity while preserving near-equivalent detection performance. Validation with professional security analysts is required to assess usability and operational value.",
+    "tldr": "",
+    "crossref_score": 13.736853,
+    "score": 41.736852999999996,
+    "summary": {
+      "perche_importante": "Molti IDS basati su AI restano poco interpretabili per gli analisti. Anche con metodi XAI come SHAP, le spiegazioni sono utili solo se le feature sottostanti hanno significato per chi conduce l'indagine di sicurezza. Ridurre la complessità delle feature mantenendo le prestazioni può rendere i sistemi di detection più comprensibili e più facili da usare nelle attività operative.",
+      "riassunto": "Il lavoro estende CIDIX, un prototipo di intrusion detection spiegabile, con un processo di raffinamento delle feature con human-in-the-loop. Un singolo valutatore esamina le spiegazioni basate su SHAP e individua le feature difficili da capire, ridondanti o di scarsa utilità per l'investigazione di sicurezza. Queste feature vengono rimosse nei round di addestramento successivi, monitorando nel frattempo le prestazioni di detection. La valutazione usa il dataset CICIDS2017 (dati flow-based) con tre classi (BENIGN, DDOS, BRUTE_FORCE) e un classificatore Random Forest, su cinque round di raffinamento.",
+      "risultati": "Nei cinque round il set di feature scende da 68 a 28. Sul dataset di raffinamento fisso, il modello finale passa da un'accuracy del 99,87% al 99,90% e da un tasso di falsi positivi dallo 0,3% allo 0,2%. In una validazione più ampia, il modello raffinato a 28 feature ottiene 99,934% di accuracy e 99,933% di macro F1, contro 99,956% e 99,962% del modello con tutte le feature: la riduzione di complessità comporta quindi un calo di prestazioni minimo. Gli autori precisano che la valutazione è basata su un solo valutatore e che serve una validazione con analisti di sicurezza professionisti per misurare usabilità e valore operativo.",
+      "parole_chiave": [
+        "intrusion detection",
+        "explainable AI",
+        "SHAP",
+        "human-in-the-loop",
+        "feature selection"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/sin71704.2026.11796899",
+    "url": "https://doi.org/10.1109/sin71704.2026.11796899",
+    "title": "Faithfulness, Robustness, and Explainability in Machine and Deep Learning-Based Intrusion Detection Systems: An Adversarial Attack Analysis on CICIDS2017",
+    "venue": "2026 18th International Conference on Security of Information and Networks (SIN)",
+    "publisher": "IEEE",
+    "authors": "Aleyna Çakmak, Güray Yilmaz",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 23.756134,
+    "score": 38.756134,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/jiot.2026.3680265",
+    "url": "https://doi.org/10.1109/jiot.2026.3680265",
+    "title": "XS-FedPRS: Explainable and Secure Federated Learning for Privacy-Preserving Genomic Analytics in Federated Healthcare Networks",
+    "venue": "IEEE Internet of Things Journal",
+    "publisher": "IEEE",
+    "authors": "Josiah Ayoola Isong, Simeon Okechukwu Ajakwe, Dong-Seong Kim",
+    "date": "2026-10",
+    "type": "Rivista",
+    "abstract": "In federated healthcare networks (FHNs), collaborative learning enables distributed genomic intelligence across hospital sites and clinical institutions without centralizing sensitive patient data. However, federated polygenic risk prediction (PRS) across heterogeneous healthcare networks faces three critical challenges: population-stratified rare-variant distributions that diverge across clinical sites, Byzantine attacks mimicking rare-variant signals, and lack of interpretability for clinical decision support. We present Explainable and Secure Federated Polygenic Risk Score (XS-FedPRS), a framework that decouples common variants (global aggregation) from rare variants (population-specific clustering), defends against Byzantine attacks through Hardy–Weinberg equilibrium (HWE) testing and gradient plausibility analysis, and provides multilevel explainability for clinical decision support. Proof-of-Authority-and-Association (PoA2) ensures auditable governance across participating sites. Evaluation across three genomic cohorts of increasing scale and realism—CINECA synthetic (483 samples), 1000 Genomes Phase 3 (2504 samples and five continental populations), and msprime-simulated (50 000 samples and Out-of-Africa demography)—demonstrates that XS-FedPRS achieves 84.4% area under the (ROC) curve (AUC) on the largest cohort under population-stratified non-independent and identically distributed (IID) partitioning, detects gradient poisoning, model poisoning, sybil, and combined Byzantine attacks with perfect precision and recall ( $F 1=1.0$ ), maintains privacy (0.026 membership inference attack (MIA) advantage), and incurs only 3.3% communication overhead versus FedAvg. XS-FedPRS enables trustworthy, interpretable federated genomic analytics across heterogeneous healthcare networks devices for precision medicine.",
+    "tldr": "XS-FedPRS enables trustworthy, interpretable federated genomic analytics across heterogeneous healthcare networks devices for precision medicine and provides multilevel explainability for clinical decision support.",
+    "crossref_score": 20.439846,
+    "score": 34.439846,
+    "summary": {
+      "perche_importante": "L'apprendimento federato applicato alla genomica consente a ospedali e istituzioni cliniche di collaborare senza centralizzare dati di pazienti altamente sensibili. Nella predizione federata del rischio poligenico, però, la distribuzione delle varianti rare differisce tra popolazioni e siti, gli attacchi bizantini possono imitare i segnali delle varianti rare e manca l'interpretabilità necessaria al supporto decisionale clinico. Affrontare questi tre problemi insieme è rilevante per rendere affidabile e auditabile la medicina di precisione in reti sanitarie eterogenee.",
+      "riassunto": "XS-FedPRS è un framework che separa le varianti comuni, aggregate globalmente, dalle varianti rare, trattate con clustering specifico per popolazione. La difesa dagli attacchi bizantini combina test dell'equilibrio di Hardy–Weinberg (HWE) e analisi della plausibilità dei gradienti. Il framework offre inoltre spiegabilità multilivello per il supporto decisionale clinico. Un meccanismo di governance chiamato Proof-of-Authority-and-Association (PoA2) garantisce la tracciabilità e l'auditabilità tra i siti partecipanti. La valutazione usa tre coorti genomiche di scala e realismo crescenti: CINECA sintetica, 1000 Genomes Phase 3 e una coorte simulata con msprime.",
+      "risultati": "Sulla coorte più grande (msprime, 50 000 campioni, demografia Out-of-Africa), con partizionamento non-IID stratificato per popolazione, XS-FedPRS raggiunge un'AUC dell'84,4%. Rileva con precisione e recall perfette (F1 = 1,0) gli attacchi di gradient poisoning, model poisoning, sybil e gli attacchi bizantini combinati. Il vantaggio di un attacco di membership inference è pari a 0,026 e l'overhead di comunicazione rispetto a FedAvg è solo del 3,3%.",
+      "parole_chiave": [
+        "federated learning",
+        "polygenic risk score",
+        "Byzantine attacks",
+        "explainability",
+        "genomic privacy"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3848626",
+    "url": "https://doi.org/10.1145/3848626",
+    "title": "Daphne: Divergence-Aware Federated Learning for Task-Adaptable Health Analytics",
+    "venue": "ACM Transactions on Sensor Networks",
+    "publisher": "ACM",
+    "authors": "Yuxuan Weng, Jinyang Huang, Menglan Hu, Tianyue Zheng",
+    "date": "2026-12-02",
+    "type": "Rivista",
+    "abstract": "Wearable consumer electronics generate a substantial amount of health data. However, much of this data remains underutilized for deriving meaningful health insights due to its distributed nature, privacy concerns, and lack of labels. Federated Learning (FL) offers a promising solution to effectively mine such health-related data. However, conventional FL methods often fail due to divergence caused by the inherent heterogeneity in health analytics data collected from numerous client devices. To address these challenges, we propose Daphne, a novel FL framework that provides comprehensive solutions for divergence at three levels. First, Daphne introduces client-contrastive learning to manage data heterogeneity at the representation level . Additionally, Daphne employs unsupervised curriculum learning to reconcile divergence at the local training level . Finally, Daphne introduces a learnable weighted aggregation to mitigate residual divergence at the global aggregation level . Extensive experiments demonstrate that Daphne learns robust health data representations, adaptable for tasks such as emotion recognition, sleep quality monitoring, and fatigue detection, outperforming conventional FL and supervised approaches.",
+    "tldr": "",
+    "crossref_score": 12.153267,
+    "score": 25.153267,
+    "summary": {
+      "perche_importante": "I dispositivi indossabili generano grandi quantità di dati sanitari, che però restano in gran parte sottoutilizzati perché distribuiti, sensibili dal punto di vista della privacy e privi di etichette. Il Federated Learning (FL) è una soluzione naturale, ma i metodi convenzionali falliscono a causa della divergenza dovuta all'eterogeneità intrinseca dei dati raccolti da molti dispositivi client. Affrontare questo problema è rilevante per ottenere analisi sanitarie robuste e adattabili a più task senza centralizzare dati personali.",
+      "riassunto": "Gli autori propongono Daphne, un framework FL che affronta la divergenza su tre livelli. A livello di rappresentazione usa il client-contrastive learning per gestire l'eterogeneità dei dati. A livello di addestramento locale impiega un unsupervised curriculum learning per riconciliare la divergenza. A livello di aggregazione globale introduce un'aggregazione pesata apprendibile per mitigare la divergenza residua. Il sistema apprende rappresentazioni dei dati sanitari in modo non supervisionato, riutilizzabili per diversi task.",
+      "risultati": "L'abstract non riporta cifre specifiche. Dichiara che, in esperimenti estesi, Daphne apprende rappresentazioni robuste dei dati sanitari, adattabili a riconoscimento delle emozioni, monitoraggio della qualità del sonno e rilevamento della fatica. Secondo gli autori supera sia i metodi FL convenzionali sia gli approcci supervisionati, ma dataset e metriche non sono indicati nel testo fornito.",
+      "parole_chiave": [
+        "federated learning",
+        "data heterogeneity",
+        "contrastive learning",
+        "curriculum learning",
+        "wearable health analytics"
+      ]
+    }
+  }
+]
