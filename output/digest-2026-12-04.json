@@ -1,0 +1,132 @@
+[
+  {
+    "doi": "10.1145/3769676",
+    "url": "https://doi.org/10.1145/3769676",
+    "title": "Large Language Models for Cyber Security: A Systematic Literature Review",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "publisher": "ACM",
+    "authors": "Hanxiang Xu, Shenao Wang, Ningke Li, et al.",
+    "date": "2026-11-04",
+    "type": "Rivista",
+    "abstract": "The rapid advancement of Large Language Models (LLMs) has opened up new opportunities for leveraging AI in a variety of application domains, including cybersecurity. As the volume and sophistication of cyber threats continue to grow, there is an increasing need for intelligent systems that can automatically detect vulnerabilities, analyze malware, and respond to attacks. In this survey, we conduct a comprehensive review of the literature on the application of LLMs in cybersecurity (LLM4Security). By comprehensively collecting over 40K relevant papers and systematically analyzing 185 papers from top security and software engineering venues, we aim to provide a holistic view of how LLMs are being used to solve diverse problems across the cybersecurity domain. Through our analysis, we identify several key findings. First, we observe that LLMs are being applied to an expanding range of cybersecurity tasks, including vulnerability detection, malware analysis, and network intrusion detection. Second, we analyze application trends of different LLM architectures (such as encoder-only, encoder–decoder, and decoder-only) across security domains. Third, we identify increasingly sophisticated techniques for adapting LLMs to cybersecurity, such as advanced fine-tuning, prompt engineering, and external augmentation strategies. A significant emerging trend is the use of LLM-based autonomous agents, which represent a paradigm shift from single-task execution to orchestrating complex, multi-step security workflows. Furthermore, we find that the datasets used for training and evaluating LLMs are often limited, highlighting the need for more comprehensive datasets and the use of LLMs for data augmentation. Finally, we discuss the main challenges and opportunities for future research, including the need for more interpretable models, addressing the inherent security risks of LLMs, and their potential for proactive defense. Overall, our survey provides a comprehensive overview of the current state-of-the-art in LLM4Security and identifies several promising directions for future research. We believe that the insights and findings presented in this survey will contribute to the growing body of knowledge on the application of LLMs in cybersecurity and provide valuable guidance for researchers and practitioners working in this field.",
+    "tldr": "",
+    "crossref_score": 12.752211,
+    "score": 43.752211,
+    "summary": {
+      "perche_importante": "Il volume e la sofisticazione delle minacce informatiche crescono, e aumenta la necessità di sistemi intelligenti capaci di rilevare vulnerabilità, analizzare malware e rispondere agli attacchi in modo automatico. I Large Language Models offrono nuove possibilità in questo ambito, ma la letteratura è molto estesa e frammentata. Una sintesi sistematica aiuta ricercatori e professionisti a orientarsi tra applicazioni, tecniche e lacune aperte.",
+      "riassunto": "Gli autori conducono una revisione sistematica della letteratura sull'uso degli LLM nella cybersecurity (LLM4Security). Partono da una raccolta di oltre 40K articoli potenzialmente rilevanti e ne analizzano in modo sistematico 185, provenienti dalle principali sedi di sicurezza e ingegneria del software. L'analisi classifica i compiti di sicurezza affrontati, le architetture di LLM utilizzate (encoder-only, encoder–decoder, decoder-only) e le tecniche di adattamento, come fine-tuning avanzato, prompt engineering e strategie di augmentation esterna. Esaminano inoltre i dataset impiegati e discutono sfide e opportunità future.",
+      "risultati": "Lo studio evidenzia che gli LLM sono applicati a un ventaglio crescente di compiti, tra cui rilevamento di vulnerabilità, analisi di malware e rilevamento di intrusioni di rete, con tecniche di adattamento sempre più sofisticate. Emerge come tendenza rilevante l'uso di agenti autonomi basati su LLM, che segnano il passaggio dall'esecuzione di singoli compiti all'orchestrazione di workflow di sicurezza complessi e multi-step. I dataset per addestramento e valutazione risultano spesso limitati, da cui l'esigenza di dataset più completi e dell'uso degli LLM per l'augmentation dei dati. Tra le direzioni future figurano modelli più interpretabili, la gestione dei rischi di sicurezza intrinseci degli LLM e il loro potenziale per la difesa proattiva.",
+      "parole_chiave": [
+        "large language models",
+        "cybersecurity",
+        "systematic literature review",
+        "vulnerability detection",
+        "autonomous agents"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3735645",
+    "url": "https://doi.org/10.1145/3735645",
+    "title": "AEKG4APT: An AI-Enhanced Knowledge Graph for Advanced Persistent Threats with Large Language Model Analysis",
+    "venue": "ACM Transactions on Intelligent Systems and Technology",
+    "publisher": "ACM",
+    "authors": "Yinghai Zhou, Ziyu Wang, Yunxin Jiang, et al.",
+    "date": "2026-08-25",
+    "type": "Rivista",
+    "abstract": "This article introduces AEKG4APT, an APT Knowledge Graph (KG) enhanced by Large Language Models (LLMs), as a way to deal with the cybersecurity problems caused by Advanced Persistent Threats (APTs). The core of AEKG4APT lies in the combined application of LLMs, Cyber Threat Intelligence (CTI), and KG. The first part of the article goes into great detail about how the AEKG4APT was constructed, including its ontology schema, data sources, and dataset features. There are also statistics on the AEKG4APT’s nodes, relationships, and key attributes. Secondly, it was shown how to utilize LLMs and public sandboxes for the collection and analysis of CTI. Additionally, tests that compare traditional deep learning models to LLM methods show that LLM is both more efficient and more accurate at extracting information. Subsequently, the Decision Making Trial and Evaluation Laboratory-Interpretive Structural Modeling (DEMATEL-ISM) analytical method was introduced to identify and analyze the factors and their interrelationships within the AEKG4APT data, thereby revealing the key dependencies and influence paths within the data structure. Experiments were designed to demonstrate its applications in modeling, computing, and obtaining interpretable computational results on AEKG4APT. In addition, this article also explores the dynamic expansion capabilities of AEKG4APT, including data expansion, schema expansion, and permanent maintenance strategies, to address the evolving APT threats. Finally, this article summarizes the competitiveness and application value of AEKG4APT by comparing it with other CTI KGs and platforms in academia and industry, demonstrating its extensive application potential in the field of cybersecurity.",
+    "tldr": "",
+    "crossref_score": 11.473404,
+    "score": 39.473404,
+    "summary": {
+      "perche_importante": "Le Advanced Persistent Threats (APT) sono minacce complesse, mirate e in continua evoluzione, la cui analisi richiede di integrare grandi quantità di Cyber Threat Intelligence (CTI) eterogenea e spesso non strutturata. Un knowledge graph specifico per le APT, alimentato in modo efficiente dai Large Language Models (LLM), può migliorare l'estrazione, la strutturazione e la interpretabilità delle informazioni sulle minacce. Questo supporta analisi e decisioni difensive più rapide e sistematiche, e può essere aggiornato al mutare delle minacce.",
+      "riassunto": "Gli autori presentano AEKG4APT, un knowledge graph sulle APT che combina LLM, CTI e KG. Descrivono la costruzione del grafo: schema ontologico, fonti dei dati, caratteristiche del dataset e statistiche su nodi, relazioni e attributi chiave. Mostrano come usare LLM e sandbox pubbliche per raccogliere e analizzare la CTI, confrontando l'estrazione di informazioni tramite LLM con modelli di deep learning tradizionali. Introducono inoltre il metodo DEMATEL-ISM per individuare i fattori nei dati del grafo, le loro interrelazioni, le dipendenze chiave e i percorsi di influenza. Infine discutono l'espansione dinamica del grafo (dei dati e dello schema) e strategie di manutenzione permanente.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Dichiara che nei test di confronto gli LLM risultano più efficienti e più accurati dei modelli di deep learning tradizionali nell'estrazione di informazioni. Dichiara inoltre esperimenti di modellazione, calcolo e ottenimento di risultati interpretabili su AEKG4APT, e un confronto con altri KG e piattaforme CTI, accademici e industriali, a supporto della competitività e del valore applicativo del sistema.",
+      "parole_chiave": [
+        "Advanced Persistent Threat",
+        "Knowledge Graph",
+        "Large Language Models",
+        "Cyber Threat Intelligence",
+        "DEMATEL-ISM"
+      ]
+    }
+  },
+  {
+    "doi": "10.1007/s12027-026-00897-5",
+    "url": "https://doi.org/10.1007/s12027-026-00897-5",
+    "title": "Cybercrime 3.0: the rise of artificial intelligence crime",
+    "venue": "ERA Forum",
+    "publisher": "Springer",
+    "authors": "George Zlati",
+    "date": "2026-09",
+    "type": "Rivista",
+    "abstract": "The integration of artificial intelligence (AI) into criminal modus operandi marks a paradigm shift in the evolution of cybercrime. This article proposes the concept of ‘Cybercrime 3.0’ to denote this evolution, following Cybercrime 1.0 (harmonisation of substantive criminal law) and Cybercrime 2.0 (offences in the blockchain ecosystem). The article develops a tripartite taxonomy for Cybercrime 3.0: AI as infrastructure, AI as a tool for cyber-enabled or cyber-dependent crime, and AI as target of adversarial attacks. The analysis is descriptive on AI-enabled modus operandi and highlights possible tensions with substantive criminal law.",
+    "tldr": "",
+    "crossref_score": 11.332414,
+    "score": 36.332414,
+    "summary": {
+      "perche_importante": "L'integrazione dell'intelligenza artificiale nel modus operandi criminale segna, secondo l'articolo, un cambio di paradigma nell'evoluzione del cybercrime. Il lavoro offre un inquadramento concettuale per un fenomeno in rapida crescita e mette in luce possibili tensioni con il diritto penale sostanziale. Questo interessa legislatori, giuristi e operatori della sicurezza che devono capire se e come gli strumenti normativi esistenti coprano i reati abilitati dall'IA.",
+      "riassunto": "L'articolo introduce il concetto di 'Cybercrime 3.0' per descrivere questa evoluzione, collocandolo dopo il Cybercrime 1.0 (armonizzazione del diritto penale sostanziale) e il Cybercrime 2.0 (reati nell'ecosistema blockchain). Su questa base propone una tassonomia tripartita: l'IA come infrastruttura, l'IA come strumento per reati cyber-enabled o cyber-dependent, e l'IA come bersaglio di attacchi avversari. L'analisi è di natura descrittiva e riguarda i modus operandi abilitati dall'IA, evidenziando le possibili tensioni con il diritto penale sostanziale.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è duplice: il concetto di 'Cybercrime 3.0' come cornice periodizzante e la tassonomia tripartita (IA come infrastruttura, come strumento e come bersaglio di attacchi avversari). A ciò si aggiunge l'individuazione, a livello descrittivo, di possibili tensioni con il diritto penale sostanziale.",
+      "parole_chiave": [
+        "Cybercrime 3.0",
+        "AI-enabled crime",
+        "taxonomy",
+        "adversarial attacks",
+        "substantive criminal law"
+      ]
+    }
+  },
+  {
+    "doi": "10.1038/s41598-026-69876-7",
+    "url": "https://doi.org/10.1038/s41598-026-69876-7",
+    "title": "HAFN: a federated learning framework for privacy-preserving stress detection",
+    "venue": "Scientific Reports",
+    "publisher": "Springer",
+    "authors": "Satvik V., Senthil Prakash P. N., Aadarsh Ramakrishna, Beneta Johnson",
+    "date": "2026-09-08",
+    "type": "Rivista",
+    "abstract": "Stress detection using wrist-worn physiological sensors offers an optimistic pathway toward unobtrusive and continuous health monitoring. Traditional centralized training paradigms come with limitations due to the inherently sensitive nature of physiological data. Federated learning frameworks provide a feasible solution to this problem by ensuring that raw data remains on-device. This study proposes a federated learning framework, the Hierarchical Attention Fusion Network (HAFN) combined with the FedNova aggregation strategy for privacy-preserving multimodal stress classification. Proposed framework was validated using the WESAD benchmark dataset. The framework leverages physiological sensor channels including blood volume pulse (BVP), electrodermal activity (EDA), tri-axial accelerometry (ACC), and skin temperature (TEMP). The proposed model employs modality-specific bidirectional LSTM encoders augmented with learned positional encoding and temporal self-attention, a motion artifact gate that suppresses movement induced interference in BVP and EDA prior to cross-modal fusion. Additionally, auxiliary branches extract frequency-domain HRV statistics and distributional channel features to complement the temporal representation. Evaluated across 15 clients under multiple aggregation strategies, the proposed HAFN-FedNova framework achieves the best overall performance, consistently outperforming baseline architectures while maintaining minimal performance variance (0.74 percentage points). The results highlight that HAFN attains 92.22% accuracy and a macro-F1 score of 0.8938, demonstrating robustness and effectiveness of the proposed framework.",
+    "tldr": "",
+    "crossref_score": 20.042704,
+    "score": 36.042704,
+    "summary": {
+      "perche_importante": "Il rilevamento dello stress tramite sensori fisiologici indossabili al polso consente un monitoraggio continuo e non invasivo della salute. I dati fisiologici sono però molto sensibili, e l'addestramento centralizzato tradizionale pone seri problemi di privacy. Il federated learning, che mantiene i dati grezzi sul dispositivo, è una soluzione praticabile per applicazioni sanitarie realistiche e rispettose della riservatezza.",
+      "riassunto": "Gli autori propongono HAFN (Hierarchical Attention Fusion Network) combinata con la strategia di aggregazione federata FedNova per la classificazione multimodale dello stress in modo privacy-preserving. Il modello usa encoder BiLSTM specifici per ciascuna modalità (BVP, EDA, accelerometro triassiale, temperatura cutanea), arricchiti con positional encoding appreso e self-attention temporale. Un motion artifact gate sopprime le interferenze da movimento su BVP ed EDA prima della fusione cross-modale. Rami ausiliari estraggono statistiche HRV nel dominio della frequenza e feature distribuzionali dei canali, a complemento della rappresentazione temporale. La validazione usa il dataset WESAD con 15 client e diverse strategie di aggregazione.",
+      "risultati": "HAFN-FedNova ottiene le migliori prestazioni complessive, superando in modo consistente le architetture di riferimento, con una varianza delle prestazioni minima (0,74 punti percentuali). Il modello raggiunge un'accuratezza del 92,22% e un macro-F1 di 0,8938. Gli autori ne deducono robustezza ed efficacia del framework.",
+      "parole_chiave": [
+        "federated learning",
+        "stress detection",
+        "WESAD",
+        "multimodal fusion",
+        "wearable sensors"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/sin71704.2026.11796906",
+    "url": "https://doi.org/10.1109/sin71704.2026.11796906",
+    "title": "A Comprehensive Survey of Large Language Model Security: Threats, Vulnerabilities, Defenses, and Future Research Directions",
+    "venue": "2026 18th International Conference on Security of Information and Networks (SIN)",
+    "publisher": "IEEE",
+    "authors": "Bessem Zaabar, Omar Cheikhrouhou, Habib Hamam",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "Large Language Models (LLMs) have moved rapidly from research prototypes into core infrastructure. They now power conversational assistants, retrieval-augmented systems, and autonomous agents. This shift creates a security landscape that differs from classical machine learning. Two properties are responsible. First, instructions and untrusted data share the same natural-language interface, so the model cannot reliably separate a trusted command from untrusted content. Second, safety behavior is learned statistically rather than enforced by design, so it fails on inputs the model never saw in training. As a result, LLMs remain open to attacks that manipulate behavior, compromise privacy, and undermine reliability across both training and deployment. This survey presents a comprehensive and systematic analysis of that landscape. We introduce a taxonomy that classifies threats along three dimensions: the lifecycle phase, the adversary's access and capability, and the security objective. Using this taxonomy, we examine training-time threats, including data poisoning and backdoors; inference-time attacks, including prompt injection and jailbreaking; privacy attacks that target memorized or contextual information; and emerging risks in retrieval-augmented generation and agentic AI, including tool poisoning through the Model Context Protocol. We then analyze the underlying causes of these vulnerabilities. We review defenses across the training, inference, representation, and system layers. We also assess existing benchmarks and highlight problems in reproducibility and threat-model consistency. We further relate current research to emerging governance frameworks, including the EU AI Act, the NIST AI Risk Management Framework, ISO/IEC 42001, and the OWASP Top 10 for LLM Applications. Finally, we identify open research challenges and outline future directions toward robust, trustworthy, and secure LLM systems.",
+    "tldr": "",
+    "crossref_score": 21.066748,
+    "score": 33.066748000000004,
+    "summary": {
+      "perche_importante": "Gli LLM sono passati da prototipi di ricerca a infrastruttura centrale: alimentano assistenti conversazionali, sistemi RAG e agenti autonomi. Il loro profilo di sicurezza è diverso da quello del machine learning classico per due ragioni indicate dagli autori: istruzioni e dati non fidati condividono la stessa interfaccia in linguaggio naturale, e i comportamenti di sicurezza sono appresi statisticamente anziché imposti per progettazione, quindi falliscono su input mai visti in addestramento. Ne derivano attacchi che manipolano il comportamento, compromettono la privacy e minano l'affidabilità sia in fase di training sia di deployment.",
+      "riassunto": "Il lavoro è una survey sistematica del panorama di sicurezza degli LLM. Propone una tassonomia che classifica le minacce lungo tre dimensioni: fase del ciclo di vita, accesso e capacità dell'avversario, obiettivo di sicurezza. Con questa tassonomia analizza le minacce in fase di training (data poisoning, backdoor), gli attacchi in inferenza (prompt injection, jailbreaking), gli attacchi alla privacy su informazioni memorizzate o contestuali e i rischi emergenti in RAG e AI agentica, incluso il tool poisoning tramite Model Context Protocol. Esamina poi le cause alla radice delle vulnerabilità, passa in rassegna le difese a livello di training, inferenza, rappresentazione e sistema, valuta i benchmark esistenti e li collega a framework di governance (EU AI Act, NIST AI RMF, ISO/IEC 42001, OWASP Top 10 for LLM Applications).",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è la tassonomia tridimensionale delle minacce e un'analisi sistematica di vulnerabilità, cause e difese su più livelli. La survey evidenzia inoltre problemi di riproducibilità e di coerenza dei threat model nei benchmark esistenti, mette in relazione la ricerca corrente con i framework di governance e individua sfide aperte e direzioni future verso sistemi LLM robusti, affidabili e sicuri.",
+      "parole_chiave": [
+        "LLM security",
+        "prompt injection",
+        "jailbreaking",
+        "data poisoning",
+        "agentic AI"
+      ]
+    }
+  }
+]
