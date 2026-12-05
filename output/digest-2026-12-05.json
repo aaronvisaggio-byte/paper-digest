@@ -1,0 +1,126 @@
+[
+  {
+    "doi": "10.1038/s41598-026-66614-x",
+    "url": "https://doi.org/10.1038/s41598-026-66614-x",
+    "title": "Sequential submodular feature-sample selection for lightweight and update-efficient IoT intrusion detection",
+    "venue": "Scientific Reports",
+    "publisher": "Springer",
+    "authors": "Mohammed Nagah Amr, Ahmed Elliethy, Tamer Mekkawy, Ashraf Mahran",
+    "date": "2026-08-21",
+    "type": "Rivista",
+    "abstract": "The exponential expansion of the Internet of Things (IoT) has created a complex threat landscape that challenges traditional intrusion detection systems (IDS), particularly on edge devices with stringent computational and memory budgets. Beyond lightweight inference, practical IoT security increasingly requires on-device learning and frequent retraining so that models can adapt to evolving traffic patterns and emerging attacks; however, repeatedly training on high-dimensional data and large traffic corpora remains prohibitively expensive for resource-constrained devices. Existing lightweight IDS solutions often treat dimensionality reduction and data pruning as isolated tasks, leading to suboptimal representations and a lack of theoretical guarantees. To address this, we propose the Sequential Submodular Feature-Sample Selection (SSFSS) framework, a theoretically grounded approach that sequentially optimizes the feature and sample spaces to reduce training cost while preserving detection fidelity. First, we introduce Label-Aware Coreset Greedy-Based Feature Selection (LA-CGFS), which formulates feature selection as a label-conditioned facility location problem. This stage maximizes coverage across class manifolds, preserving discriminative power for minority attack classes without relying on synthetic oversampling. Second, we employ a geometry-aware coreset selection strategy that minimizes geometric coverage error in the reduced feature space. By leveraging the submodular property of diminishing returns, SSFSS provides a proven $$(1-1/e)$$ approximation guarantee to the optimal subset. Extensive evaluation on the RT-IoT2022, Edge-IIoTset, and CICIoT2023 datasets demonstrates that SSFSS reduces the feature space to 20 features and the training set to as little as 5% of the original samples, achieving average training speedups of up to $$70\\times $$ and up to a 96% reduction in peak training RAM; even when the one-time coreset-construction cost is included, the end-to-end pipeline remains faster than a single full-data fit. Across four differentiable empirical-risk-minimization classifiers (kernel logistic regression, kernel SVM, kernel ridge, and softmax regression), the best reduced model retains 97.5–99.5% accuracy at $$10\\%$$ budget, and the weighted coreset improves macro-F1 and balanced accuracy on the imbalanced benchmarks. Supported by the reported results, we position the proposed SSFSS framework as an efficient update-aware preprocessing framework whose measured speedups and RAM consumption motivate deployment on resource-constrained edge hardware.",
+    "tldr": "",
+    "crossref_score": 13.081439,
+    "score": 35.081439,
+    "summary": {
+      "perche_importante": "I sistemi di intrusion detection per l'IoT devono girare su dispositivi edge con risorse di calcolo e memoria molto limitate. Inoltre devono potersi riaddestrare di frequente per seguire l'evoluzione del traffico e dei nuovi attacchi, e questo è proibitivo con dati ad alta dimensionalità e grandi corpora di traffico. Le soluzioni leggere esistenti trattano riduzione dimensionale e pruning dei dati come problemi separati, ottenendo rappresentazioni subottimali e nessuna garanzia teorica.",
+      "riassunto": "Gli autori propongono SSFSS (Sequential Submodular Feature-Sample Selection), un framework che ottimizza in sequenza lo spazio delle feature e quello dei campioni. Il primo stadio, LA-CGFS (Label-Aware Coreset Greedy-Based Feature Selection), formula la selezione delle feature come un problema di facility location condizionato dalle etichette. In questo modo massimizza la copertura delle varietà di classe e preserva il potere discriminante per le classi di attacco minoritarie, senza oversampling sintetico. Il secondo stadio è una selezione di coreset geometry-aware che minimizza l'errore di copertura geometrica nello spazio di feature ridotto. Sfruttando la submodularità (rendimenti decrescenti), il metodo offre una garanzia di approssimazione (1-1/e) rispetto al sottoinsieme ottimo.",
+      "risultati": "Su RT-IoT2022, Edge-IIoTset e CICIoT2023, SSFSS riduce lo spazio a 20 feature e il training set fino al 5% dei campioni originali. Ottiene speedup medi di training fino a 70× e una riduzione fino al 96% del picco di RAM in addestramento. Includendo il costo una tantum di costruzione del coreset, la pipeline end-to-end resta più veloce di un singolo fit sui dati completi. Su quattro classificatori ERM differenziabili (kernel logistic regression, kernel SVM, kernel ridge, softmax regression), il miglior modello ridotto mantiene il 97,5–99,5% di accuratezza con budget del 10%, e il coreset pesato migliora macro-F1 e balanced accuracy sui benchmark sbilanciati.",
+      "parole_chiave": [
+        "IoT intrusion detection",
+        "submodular optimization",
+        "coreset selection",
+        "feature selection",
+        "edge computing"
+      ]
+    }
+  },
+  {
+    "doi": "10.1186/s44301-026-00038-4",
+    "url": "https://doi.org/10.1186/s44301-026-00038-4",
+    "title": "Artificial intelligence in nanotechnology: current applications and future perspectives",
+    "venue": "Health Nanotechnology",
+    "publisher": "Springer",
+    "authors": "Ali Majedi",
+    "date": "2026-08-18",
+    "type": "Rivista",
+    "abstract": "The convergence of artificial intelligence (AI) and nanotechnology has substantially transformed the discovery, design, synthesis, characterization and biomedical application of nanomaterials. This review provides a structured overview of AI applications in nanotechnology, including data-driven nanomaterial discovery and inverse design using machine learning (ML) and generative models, optimization of nanoparticle synthesis through Bayesian optimization and self-driving laboratories, targeted drug delivery and personalized nanomedicine enabled by predictive ML models, deep learning for nanoscale imaging, spectroscopy and real-time particle tracking, AI-accelerated simulation of nanofluids and complex nanosystems, together with the emerging challenges, opportunities and future directions of AI-driven nanotechnology. We discuss the capabilities and limitations of widely used AI methods, including artificial neural networks, random forests, support vector machines, reinforcement learning, generative adversarial networks, variational autoencoders, graph neural networks and large language models, highlighting their suitability for different nanotechnology applications. In addition, the review examines key challenges that currently limit broader translation of AI-enabled nanotechnologies, including limited availability of standardized high-quality datasets, model interpretability, reproducibility, validation across independent datasets and regulatory considerations. Finally, we discuss emerging research directions, including autonomous experimentation, multiscale AI frameworks, AI-assisted nanorobotic systems and closed-loop therapeutic platforms, emphasizing that these represent promising future opportunities requiring further technological development and rigorous experimental and clinical validation.",
+    "tldr": "",
+    "crossref_score": 12.061686,
+    "score": 34.061686,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "The convergence of artificial intelligence (AI) and nanotechnology has substantially transformed the discovery, design, synthesis, characterization and biomedical application of nanomaterials. This review provides a structured overview of AI applications in nanotechnology, including data-driven nanomaterial discovery and inverse design using machine learning (ML) and generative models, optimization of nanoparticle synthesis through Bayesian optimization and self-driving laboratories, targeted drug delivery and personalized nanomedicine enabled by predictive ML models, deep learning for nanoscale imaging, spectroscopy and real-time particle tracking, AI-accelerated simulation of nanofluids and complex nanosystems, together with the emerging challenges, opportunities and future directions of AI-driven nanotechnology. We discuss the capabilities and limitations of widely used AI methods, including artificial neural networks, random forests, support vector machines, reinforcement learning, generative adversarial networks, variational autoencoders, graph neural networks and large language models, highlighting their suitability for different nanotechnology applications. In addition, the review examines key challenges that currently limit broader translation of AI-enabled nanotechnologies, including limited availability of standardized high-quality datasets, model interpretability, reproducibility, validation across independent datasets and regulatory considerations. Finally, we discuss emerging research directions, including autonomous experimentation, multiscale AI frameworks, AI-assisted nanorobotic systems and closed-loop therapeutic platforms, emphasizing that these represent promising future opportunities requiring further technological development and rigorous experimental and clinical validation.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1145/3872883",
+    "url": "https://doi.org/10.1145/3872883",
+    "title": "A Survey of Security in Federated Learning-Based Connected and Autonomous Vehicle Systems",
+    "venue": "ACM Computing Surveys",
+    "publisher": "ACM",
+    "authors": "Waseem Akram, Wen-Chung Kuo, Dr. Khalid Mahmood, et al.",
+    "date": "2026-12-04",
+    "type": "Rivista",
+    "abstract": "Connected and Autonomous Vehicles (CAVs) increasingly rely on distributed learning for tasks such as trajectory prediction, cooperative perception, and real-time decision making, making them attractive targets for cyber attacks. CAVs continuously process and generate large volumes of sensitive data in highly dynamic environments, making security and privacy critical challenges. Federated Learning (FL) has emerged as a promising approach by enabling collaborative model training without sharing raw data. However, FL also introduces new security challenges, including poisoning attacks, inference attacks, unreliable participation, and data heterogeneity, which become more difficult to manage in CAV environments because of high mobility, dynamic network topology, and strict real-time constraints. This survey focuses on security in FL-based CAV systems. It first examines the CAV attack landscape in the context of FL and then presents a structured taxonomy of FL-based security mechanisms, including secure aggregation, differential privacy, homomorphic encryption, blockchain-assisted frameworks, and trust-aware aggregation. These mechanisms are evaluated under practical CAV deployment constraints, including strict latency requirements, server trust assumptions, client dropout tolerance, and deployability on vehicles and Roadside Units (RSUs). The survey also reviews representative system architectures, attack models, and real-world case studies. Finally, it discusses open research challenges, including trust management, data heterogeneity, scalability, and the trade-off between real-time safety and privacy, together with future research directions. Unlike previous surveys that discuss CAV cybersecurity or FL separately, this survey focuses on security in FL-based CAV systems by systematically analyzing how FL-based security approaches address CAV-specific operational constraints.",
+    "tldr": "",
+    "crossref_score": 11.2407875,
+    "score": 33.240787499999996,
+    "summary": {
+      "perche_importante": "I veicoli connessi e autonomi (CAV) usano sempre più l'apprendimento distribuito per predizione di traiettorie, percezione cooperativa e decisioni in tempo reale. Gestiscono grandi volumi di dati sensibili e per questo sono bersagli attraenti per gli attacchi informatici. Il Federated Learning (FL) tutela i dati grezzi, ma introduce nuove minacce (poisoning, inference, partecipazione inaffidabile, eterogeneità dei dati) che in contesti CAV sono più difficili da gestire a causa di alta mobilità, topologia di rete dinamica e vincoli di tempo reale rigidi.",
+      "riassunto": "Il lavoro è una survey dedicata alla sicurezza dei sistemi CAV basati su FL. Parte dall'analisi del panorama degli attacchi ai CAV nel contesto del FL e propone una tassonomia strutturata dei meccanismi di sicurezza basati su FL: secure aggregation, differential privacy, homomorphic encryption, framework assistiti da blockchain e aggregazione trust-aware. Questi meccanismi sono valutati rispetto a vincoli pratici di deployment: latenza stretta, assunzioni di fiducia sul server, tolleranza all'abbandono dei client e implementabilità su veicoli e Roadside Unit (RSU). La survey passa inoltre in rassegna architetture di sistema rappresentative, modelli di attacco e casi di studio reali.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è un'analisi sistematica di come gli approcci di sicurezza basati su FL rispondano ai vincoli operativi specifici dei CAV, a differenza di survey precedenti che trattano separatamente la cybersecurity dei CAV o il FL. La survey individua inoltre sfide aperte (gestione della fiducia, eterogeneità dei dati, scalabilità, compromesso tra sicurezza in tempo reale e privacy) e indica direzioni di ricerca future.",
+      "parole_chiave": [
+        "federated learning",
+        "connected and autonomous vehicles",
+        "poisoning attacks",
+        "privacy-preserving machine learning",
+        "secure aggregation"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3862634",
+    "url": "https://doi.org/10.1145/3862634",
+    "title": "Secure Federated Learning in Multi-UAV Networks via Dynamic Role Partitioning and Cooperative Beamforming",
+    "venue": "ACM Transactions on Internet of Things",
+    "publisher": "ACM",
+    "authors": "Xin Fan, Zhenyu Zheng, Xiujuan Zhang, et al.",
+    "date": "2026-12-03",
+    "type": "Rivista",
+    "abstract": "Integrating Federated Learning (FL) with Unmanned Aerial Vehicle (UAV) networks enables privacy-preserving edge intelligence, yet the broadcast nature of wireless channels exposes model parameters to interception by aerial eavesdroppers. Given the fact that individual UAVs lack the power budget to counter such a threat alone, this paper proposes a cooperative secure FL framework grounded in dynamic role partitioning, whereby the UAV swarm is reconfigured each communication round into a learning group for local model training and a jamming group that projects precisely steered artificial noise toward a mobile eavesdropper via cooperative beamforming (CB). A principled UAV selection mechanism jointly accounts for data informativeness, resource efficiency, and spatial geometry to balance learning progress and system overhead. We formulate a multi-objective optimization problem that jointly determines transmit powers, aggregation frequency, jammer trajectories, and beamforming weights to balance secrecy spectral efficiency, system cost, and learning performance. Critically, we present a theoretical convergence analysis that yields a closed-form Accuracy Cost, which is functionally dependent on the optimization variables and links the reward design of deep reinforcement learning (DRL) to the FL convergence analysis, providing a theoretically grounded surrogate for reward design. To solve the resulting non-convex problem over a high-dimensional hybrid action space, we design GAMA-SAC, a DRL algorithm that employs graph attention networks to encode the swarm’s dynamic topology and a structured multi-head actor to natively handle heterogeneous discrete-continuous action types. Extensive simulations show that GAMA-SAC achieves a favorable overall trade-off among secrecy spectral efficiency, system cost, and FL performance compared with the considered benchmarks.",
+    "tldr": "",
+    "crossref_score": 10.833962,
+    "score": 32.833962,
+    "summary": {
+      "perche_importante": "Il federated learning su reti di UAV consente un'intelligenza di bordo che preserva la privacy, ma la natura broadcast dei canali wireless espone i parametri del modello all'intercettazione da parte di eavesdropper aerei mobili. Un singolo UAV non ha il budget energetico per contrastare da solo questa minaccia, quindi servono soluzioni cooperative che bilancino sicurezza a livello fisico, costi di sistema e qualità dell'apprendimento. Il lavoro è rilevante perché lega in modo formale la protezione del canale alla convergenza del FL.",
+      "riassunto": "Gli autori propongono un framework cooperativo di FL sicuro basato sul partizionamento dinamico dei ruoli: a ogni round di comunicazione lo sciame viene suddiviso in un gruppo di apprendimento, che esegue l'addestramento locale, e in un gruppo di jamming, che invia rumore artificiale orientato verso l'eavesdropper mobile tramite cooperative beamforming. La selezione degli UAV tiene conto congiuntamente dell'informatività dei dati, dell'efficienza delle risorse e della geometria spaziale. Il problema di ottimizzazione multi-obiettivo determina potenze di trasmissione, frequenza di aggregazione, traiettorie dei jammer e pesi di beamforming. Un'analisi teorica di convergenza produce un 'Accuracy Cost' in forma chiusa, usato come surrogato per la funzione di reward del DRL. Il problema non convesso, con spazio d'azione ibrido discreto-continuo, è affrontato con GAMA-SAC, un algoritmo DRL che usa graph attention network per codificare la topologia dinamica dello sciame e un actor multi-head strutturato per gestire azioni eterogenee.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Dichiara che, in simulazioni estese, GAMA-SAC ottiene un compromesso complessivamente favorevole tra secrecy spectral efficiency, costo di sistema e prestazioni del FL rispetto ai benchmark considerati. Tra i contributi dichiarati figurano l'analisi di convergenza con Accuracy Cost in forma chiusa, che collega il design del reward DRL alla teoria del FL, e l'architettura GAMA-SAC per azioni ibride.",
+      "parole_chiave": [
+        "federated learning",
+        "UAV swarm",
+        "physical layer security",
+        "cooperative beamforming",
+        "deep reinforcement learning"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/tai.2026.3734019",
+    "url": "https://doi.org/10.1109/tai.2026.3734019",
+    "title": "FheFL: Fully Homomorphic Encryption Friendly Privacy-Preserving Federated Learning With Byzantine Users",
+    "venue": "IEEE Transactions on Artificial Intelligence",
+    "publisher": "IEEE",
+    "authors": "Yogachandran Rahulamathavan, Charuka Herath, Xiaolan Liu, et al.",
+    "date": "2026-12",
+    "type": "Rivista",
+    "abstract": "In federated learning (FL), the users’ data always remains with the user and only the gradients are shared with the centralized server to build the global model. This results in privacy leakage, where the server can infer private information from the shared gradients. To mitigate this flaw, several FL architectures proposed encryption and anonymization techniques to protect the model updates from the server. However, these approaches create other challenges, such as malicious users sharing false gradients. Since the gradients are encrypted, the server is unable to identify rogue users. To address this gap, this article proposes a single-server FL framework based on fully homomorphic encryption (FHE) that jointly provides update privacy and poisoning resilience without requiring a second noncolluding server. We develop a distributed multikey additive homomorphic encryption scheme that supports model aggregation in FL and a nonpoisoning-rate-aware aggregation rule that operates consistently with encrypted-domain processing. Rigorous security, privacy, convergence, and experimental analyses show that the proposed scheme achieves competitive accuracy with reasonable computational cost under this stricter system model.",
+    "tldr": "This article develops a distributed multikey additive homomorphic encryption scheme that supports model aggregation in FL and a nonpoisoning-rate-aware aggregation rule that operates consistently with encrypted-domain processing.",
+    "crossref_score": 17.795998,
+    "score": 28.795998,
+    "summary": {
+      "perche_importante": "Nel federated learning i dati restano presso gli utenti, ma i gradienti condivisi possono far trapelare informazioni private al server. Cifrare o anonimizzare gli aggiornamenti protegge la privacy, ma impedisce al server di riconoscere utenti malevoli che inviano gradienti falsi (poisoning), perché non può ispezionare gli aggiornamenti cifrati. Il lavoro affronta la tensione tra privacy degli aggiornamenti e resilienza agli utenti bizantini, un problema centrale per l'adozione pratica dell'FL in contesti sensibili.",
+      "riassunto": "Gli autori propongono FheFL, un framework di FL a server singolo basato su crittografia completamente omomorfica (FHE). A differenza di molte soluzioni esistenti, non richiede un secondo server non colluso. Sviluppano uno schema di cifratura omomorfica additiva multichiave distribuito, che supporta l'aggregazione dei modelli in FL. Introducono inoltre una regola di aggregazione consapevole del «non-poisoning rate», progettata per operare in modo coerente con l'elaborazione nel dominio cifrato, così da mitigare gli utenti malevoli senza vedere i gradienti in chiaro. Il lavoro include analisi di sicurezza, privacy, convergenza e sperimentale.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è che lo schema, secondo le analisi rigorose di sicurezza, privacy, convergenza e sperimentali, raggiunge un'accuratezza competitiva con un costo computazionale ragionevole sotto un modello di sistema più stringente (server singolo, senza server non colluso), garantendo congiuntamente privacy degli aggiornamenti e resilienza al poisoning.",
+      "parole_chiave": [
+        "federated learning",
+        "fully homomorphic encryption",
+        "privacy-preserving",
+        "Byzantine robustness",
+        "poisoning attacks"
+      ]
+    }
+  }
+]
