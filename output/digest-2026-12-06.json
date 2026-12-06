@@ -1,0 +1,126 @@
+[
+  {
+    "doi": "10.1145/3832129",
+    "url": "https://doi.org/10.1145/3832129",
+    "title": "Uniting Bounded Verification and Transformer-Based Learning for Proactive IoT Security",
+    "venue": "Proceedings of the ACM on Software Engineering",
+    "publisher": "ACM",
+    "authors": "Md Rashedul Hasan, Hamid Bagheri",
+    "date": "2026-10-01",
+    "type": "Rivista",
+    "abstract": "The proliferation of Internet-of-Things (IoT) ecosystems has introduced sophisticated interaction threats that emerge from unintended coordination between multiple applications, evading traditional single-app analysis. While formal verification provides soundness guarantees for interaction threats detection, it suffers from scalability limitations when analyzing large-scale deployments with hundreds of interacting applications. We present VeriWeave , a framework that synergistically combines bounded exhaustive formal verification, automated dynamic validation, and specialized transformer-based machine learning to detect interaction threats across application boundaries. VeriWeave employs static analysis to extract behavioral models from applications, uses bounded model checking to exhaustively enumerate potential interaction threat scenarios, at a static-derived scope obtained directly from the extracted models and automatically validates these scenarios in instrumented environments to generate high-precision ground-truth labels. The validated results train specialized transformer models to predict exploitable interaction threats directly from code, achieving millisecond-scale predictions compared to several hours or days for formal analysis. Our evaluation on 3,732 real-world IoT applications together with a held-out benchmark of 4,000 additional applications (7,732 in total) demonstrates that VeriWeave reduces analysis time by 92% compared to pure formal methods while maintaining superior interaction threats detection accuracy. We validate cross-platform applicability on different ecosystems, confirming generalization. VeriWeave represents the first framework to bridge formal methods rigor with machine learning efficiency for interaction threats detection, enabling proactive vulnerability detection at scale through specialized models trained on validated interaction patterns.",
+    "tldr": "",
+    "crossref_score": 9.180582,
+    "score": 34.180582,
+    "summary": {
+      "perche_importante": "Negli ecosistemi IoT emergono minacce da interazione: coordinazioni non volute tra più applicazioni che l'analisi della singola app non rileva. La verifica formale offre garanzie di correttezza (soundness), ma non scala a deployment con centinaia di applicazioni che interagiscono. Un metodo che renda praticabile la rilevazione proattiva di queste minacce su larga scala ha un impatto diretto sulla sicurezza di smart home e ambienti IoT analoghi.",
+      "riassunto": "VeriWeave è un framework che combina verifica formale esaustiva limitata (bounded), validazione dinamica automatica e modelli transformer specializzati. Una prima fase di analisi statica estrae modelli comportamentali dalle applicazioni. Il bounded model checking enumera poi in modo esaustivo i possibili scenari di minaccia da interazione, con uno scope derivato staticamente dai modelli estratti. Questi scenari sono validati automaticamente in ambienti instrumentati, così da ottenere etichette ground-truth ad alta precisione. Le etichette addestrano i transformer a predire direttamente dal codice le minacce da interazione sfruttabili.",
+      "risultati": "La valutazione usa 3.732 applicazioni IoT reali più un benchmark held-out di 4.000 applicazioni aggiuntive (7.732 in totale). VeriWeave riduce il tempo di analisi del 92% rispetto ai soli metodi formali, mantenendo un'accuratezza di rilevamento dichiarata superiore. Le predizioni avvengono nell'ordine dei millisecondi, contro ore o giorni dell'analisi formale. Gli autori dichiarano inoltre l'applicabilità cross-platform su ecosistemi diversi, a conferma della generalizzazione.",
+      "parole_chiave": [
+        "IoT security",
+        "interaction threats",
+        "bounded model checking",
+        "transformer models",
+        "static analysis"
+      ]
+    }
+  },
+  {
+    "doi": "10.1007/s12530-026-09887-x",
+    "url": "https://doi.org/10.1007/s12530-026-09887-x",
+    "title": "DCNN-focal: a deep convolutional neural network with Focal loss for intrusion detection in IoT environments",
+    "venue": "Evolving Systems",
+    "publisher": "Springer",
+    "authors": "Wenhong Wei, Yalan Yang, Qingxia Li",
+    "date": "2026-10-13",
+    "type": "Rivista",
+    "abstract": "",
+    "tldr": "An intrusion detection model that integrates Deep Convolutional Neural Networks (DCNN) and the Focal Loss Function for IoT security detection is proposed, which aims to improve the recognition capability for minority-class attack behaviors.",
+    "crossref_score": 22.624039,
+    "score": 33.624038999999996,
+    "summary": {
+      "perche_importante": "La sicurezza degli ambienti IoT è un problema critico perché i dispositivi sono numerosi, eterogenei e spesso poco protetti. Nei dataset di traffico di rete, e quindi nei sistemi di rilevamento delle intrusioni, gli attacchi sono tipicamente minoritari rispetto al traffico normale. Questo squilibrio tra classi penalizza il riconoscimento degli attacchi rari, e migliorarlo ha un impatto pratico diretto sull'affidabilità dei sistemi di difesa.",
+      "riassunto": "Il lavoro propone DCNN-focal, un modello di rilevamento delle intrusioni per la sicurezza IoT che integra una rete neurale convoluzionale profonda (DCNN) con la Focal Loss. La DCNN ha il compito di estrarre automaticamente le caratteristiche utili a distinguere traffico normale e malevolo. La Focal Loss è la funzione di perdita adottata per affrontare lo squilibrio tra classi: nella formulazione standard riduce il peso degli esempi facili e concentra l'apprendimento su quelli difficili o rari. L'obiettivo dichiarato è migliorare la capacità di riconoscere comportamenti di attacco appartenenti a classi minoritarie. Il testo fornito è limitato a una sintesi (TL;DR) e non descrive architettura, dataset o protocollo sperimentale.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è un modello di rilevamento delle intrusioni che combina DCNN e Focal Loss per aumentare la capacità di riconoscimento degli attacchi di classe minoritaria in contesti IoT.",
+      "parole_chiave": [
+        "intrusion detection",
+        "IoT security",
+        "deep convolutional neural network",
+        "focal loss",
+        "class imbalance"
+      ]
+    }
+  },
+  {
+    "doi": "10.1007/s10462-026-11741-0",
+    "url": "https://doi.org/10.1007/s10462-026-11741-0",
+    "title": "Synergizing foundation models and federated learning: efficiency, adaptability, and trustworthiness",
+    "venue": "Artificial Intelligence Review",
+    "publisher": "Springer",
+    "authors": "Shenghui Li, Fanghua Ye, Meng Fang, et al.",
+    "date": "2026-12-03",
+    "type": "Rivista",
+    "abstract": "Over the past few years, the landscape of artificial intelligence (AI) has been reshaped by the emergence of foundation models (FMs). Pre-trained on massive datasets, these models exhibit exceptional performance across diverse downstream tasks through adaptation techniques like fine-tuning and prompt learning. More recently, the synergy of FMs and federated learning (FL) has emerged as a promising paradigm, often termed federated foundation models (), allowing for collaborative model adaptation while preserving data privacy. This survey paper provides a comprehensive review of the current state of the art in , offering insights and guidance into the evolving landscape. Specifically, we present a unified multi-tiered taxonomy based on three major dimensions, namely efficiency, adaptability, and trustworthiness. To facilitate practical implementation and experimental research, we undertake a thorough review of existing libraries and benchmarks. Furthermore, we discuss the diverse real-world applications of this paradigm across multiple domains. Finally, we outline promising research directions to foster future advancements in . Overall, this survey serves as a resource for researchers and practitioners, offering a thorough understanding of ’s role in revolutionizing privacy-preserving AI and pointing toward future innovations in this promising area.",
+    "tldr": "",
+    "crossref_score": 11.334961,
+    "score": 33.334961,
+    "summary": {
+      "perche_importante": "I foundation model (FM) sono oggi centrali nell'AI, ma il loro adattamento a compiti specifici (fine-tuning, prompt learning) richiede spesso dati che non possono essere centralizzati per ragioni di privacy. La combinazione con il federated learning (FL), indicata come federated foundation models, promette un adattamento collaborativo che preserva la riservatezza dei dati. Una sistematizzazione del campo è utile per orientare sia la ricerca sia l'implementazione pratica di AI che tuteli la privacy.",
+      "riassunto": "Il lavoro è una survey che passa in rassegna lo stato dell'arte della sinergia tra FM e FL. Gli autori propongono una tassonomia unificata a più livelli, articolata su tre dimensioni: efficienza, adattabilità e affidabilità (trustworthiness). Esaminano inoltre le librerie e i benchmark esistenti per facilitare l'implementazione e la sperimentazione, e discutono applicazioni reali in diversi domini. La survey si chiude con l'indicazione di direzioni di ricerca future.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è una rassegna completa del settore, con una tassonomia multilivello su efficienza, adattabilità e affidabilità, una revisione di librerie e benchmark, una panoramica delle applicazioni e una mappa delle prospettive di ricerca, pensata come risorsa per ricercatori e professionisti.",
+      "parole_chiave": [
+        "federated learning",
+        "foundation models",
+        "privacy-preserving AI",
+        "survey",
+        "trustworthiness"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3832139",
+    "url": "https://doi.org/10.1145/3832139",
+    "title": "On the Role of Large Language Models in Robustness-Guided Requirement Falsification",
+    "venue": "Proceedings of the ACM on Software Engineering",
+    "publisher": "ACM",
+    "authors": "Ali Kaya, Ivan Porres",
+    "date": "2026-10-01",
+    "type": "Rivista",
+    "abstract": "Robustness-guided falsification supports the validation of cyber-physical systems by searching for system traces that violate formal temporal requirements. Existing falsification methods typically treat candidate generation as a numerical search over the input space, guided by quantitative robustness feedback. This paper studies a different mechanism: a guarded advisory proposer that uses a large language model (LLM) to generate candidate inputs. The LLM-based proposer suggests candidate inputs using the following information: the requirement to validate, the interface of the system under test (SUT), and the history of prior candidate evaluations. Admission gates ensure that only valid candidate inputs are considered for execution. We evaluate this approach on 19 falsification requirements from the ARCH-COMP 2024 CPS benchmark and on five synthetic problems. The results show that LLM-based proposing is sensitive to model choice and context representation. Among the tested variants, GPT-P, which uses a GPT model with the plain context representation, is the most reliable representative variant. On ARCH-COMP, GPT-P reaches perfect falsification on 16 of 19 requirements, obtains at least one falsification on all 19 requirements, and, on 8 requirements, uses the fewest executions among the reported tools that also achieve perfect falsification. However, its performance is heterogeneous. We explain this behavior through three classes of falsification problems: informative context cues, ambiguous context cues with a strong robustness gradient, and ambiguous context cues with a weak robustness gradient. Synthetic benchmark problems reproduce these classes under controlled mechanisms. Overall, GPT-P performs best on the informative-context-cue class, where the requirement and SUT interface expose useful candidate hypotheses that the LLM can exploit before extensive robustness-feedback search is needed. To our knowledge, existing robustness-guided falsification methods do not exploit such semantic context cues when proposing candidate inputs.",
+    "tldr": "",
+    "crossref_score": 9.935492,
+    "score": 31.935492,
+    "summary": {
+      "perche_importante": "La falsificazione guidata dalla robustezza è un metodo centrale per validare i sistemi cyber-fisici: cerca tracce che violano requisiti temporali formali. I metodi esistenti trattano la generazione dei candidati come una ricerca numerica nello spazio degli input, guidata solo dal feedback quantitativo di robustezza, e ignorano il contenuto semantico del requisito e dell'interfaccia del sistema. Capire se e quando un LLM possa sfruttare questi indizi semantici può ridurre il numero di esecuzioni necessarie, che nei sistemi cyber-fisici sono costose.",
+      "riassunto": "Il lavoro studia un proposer LLM «guarded advisory» che genera input candidati per la falsificazione. Il modello riceve come contesto il requisito da validare, l'interfaccia del sistema sotto test (SUT) e la storia delle valutazioni dei candidati precedenti. Dei «admission gates» garantiscono che solo input validi vengano considerati per l'esecuzione, quindi l'LLM ha un ruolo consultivo e non sostituisce il controllo del processo. L'approccio è valutato su 19 requisiti di falsificazione del benchmark ARCH-COMP 2024 CPS e su cinque problemi sintetici, confrontando varianti che differiscono per modello e rappresentazione del contesto. Gli autori classificano i problemi in tre classi: indizi di contesto informativi, indizi ambigui con forte gradiente di robustezza, indizi ambigui con gradiente debole.",
+      "risultati": "Il proposer risulta sensibile alla scelta del modello e alla rappresentazione del contesto; la variante più affidabile è GPT-P (modello GPT con contesto «plain»). Su ARCH-COMP GPT-P ottiene falsificazione perfetta su 16 requisiti su 19, almeno una falsificazione su tutti i 19, e su 8 requisiti usa il minor numero di esecuzioni tra gli strumenti riportati che raggiungono falsificazione perfetta. Le prestazioni sono però eterogenee: GPT-P funziona meglio nella classe con indizi di contesto informativi, e i problemi sintetici riproducono le tre classi in condizioni controllate.",
+      "parole_chiave": [
+        "requirement falsification",
+        "large language models",
+        "cyber-physical systems",
+        "robustness-guided search",
+        "ARCH-COMP"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/side71744.2026.11810793",
+    "url": "https://doi.org/10.1109/side71744.2026.11810793",
+    "title": "Federated Learning-Based Privacy-Preserving Security Framework for Big Data Applications",
+    "venue": "2026 International Conference on Secure and Intelligent Digital Ecosystems (SIDE)",
+    "publisher": "IEEE",
+    "authors": "Nirav Bhatt, M. Siva Prasad, Prabhakar Bhandari, et al.",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 18.470345,
+    "score": 27.470345,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  }
+]
