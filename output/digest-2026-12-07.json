@@ -1,0 +1,126 @@
+[
+  {
+    "doi": "10.1038/s41598-026-68910-y",
+    "url": "https://doi.org/10.1038/s41598-026-68910-y",
+    "title": "A machine learning framework for enhancing threat detection in core banking systems",
+    "venue": "Scientific Reports",
+    "publisher": "Springer",
+    "authors": "Subodh Kumar Bhowmick, Bodhi Chakraborty, Hirak Mazumdar, Sunil Kumar Singh",
+    "date": "2026-09-10",
+    "type": "Rivista",
+    "abstract": "One of the biggest issues around using machine learning (ML) for cybersecurity in commercial banking is the gap between proof-of-concept and in production. Not every model that has a high accuracy score on a benchmark dataset is the same model as one that is operating in a live transaction pipeline, subject to the multiple regulatory regimes including the General Data Protection Regulation (GDPR), Payment Card Industry Data Security Standard (PCI-DSS), New York Department of Financial Services (NYDFS) Part 500, Gramm–Leach–Bliley Act (GLBA), NIST Cybersecurity Framework (CSF), Basel Committee on Banking Supervision (BCBS) operational resilience principles and the European Union Artificial Intelligence Act (EU AI Act), which has requirements that go far beyond predictive accuracy. In this paper, a twelve-month experience of designing, deployment, and operation of an ML-based security framework has been reported, that serves more than one million Customers of Midland Bank Plc, Dhaka, Bangladesh on its Core Banking System (CBS) platform. The created detection stack consists of two models, a Convolutional Neural Network (CNN) for spatial anomaly detection and a Long Short-Term Memory (LSTM) network for sequential patterns analysis, and two other methods, namely the Autoencoder (AE) for anomaly scoring via reconstruction errors and the Random Forest (RF) and Gradient Boosting (GB) ensemble for final decision making. Evaluation is based upon dataset of 4,286,530 anonymised events (6 categories of threat instances partitioned in a stratified manner as 70/15/15) with 5-fold cross validation approach. During production, the system had 98.0% ± 0.7% (95% confidence interval [97.4%, 98.6%]) detection accuracy with a false-positive rate of 2%. FPR and a mean response time of 5 min and Area Under the Curve (AUC) of 0.98. There is evidence of a decrease in FPR from 32% to 2%, a decrease in mean response time from 45 min to 5 min and an increase in composite resilience score from 55 to 94, as proven by before and after metrics from Midland Bank Plc. Through ablation analysis, we verify the contributions of the complementary components, and are able to keep competitive accuracy versus 2024–2026 state-of-the-art Graph Neural Network (GNN), transformer and federated-learning approaches while reducing inference latency by 2–3× and estimated deployment cost by 3–7×. From the 1,100 incidents identified during deployment, 30.9% of were phishing/malware incidents, 18.2% DDoS attacks and 16.4% Advanced Persistent Threats (APTs). Finally, consolidated, audit-tested guidance for banks implementing ML-based security under various multi-jurisdictional mandates is provided in the paper.",
+    "tldr": "",
+    "crossref_score": 9.535202,
+    "score": 40.535202,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "One of the biggest issues around using machine learning (ML) for cybersecurity in commercial banking is the gap between proof-of-concept and in production. Not every model that has a high accuracy score on a benchmark dataset is the same model as one that is operating in a live transaction pipeline, subject to the multiple regulatory regimes including the General Data Protection Regulation (GDPR), Payment Card Industry Data Security Standard (PCI-DSS), New York Department of Financial Services (NYDFS) Part 500, Gramm–Leach–Bliley Act (GLBA), NIST Cybersecurity Framework (CSF), Basel Committee on Banking Supervision (BCBS) operational resilience principles and the European Union Artificial Intelligence Act (EU AI Act), which has requirements that go far beyond predictive accuracy. In this paper, a twelve-month experience of designing, deployment, and operation of an ML-based security framework has been reported, that serves more than one million Customers of Midland Bank Plc, Dhaka, Bangladesh on its Core Banking System (CBS) platform. The created detection stack consists of two models, a Convolutional Neural Network (CNN) for spatial anomaly detection and a Long Short-Term Memory (LSTM) network for sequential patterns analysis, and two other methods, namely the Autoencoder (AE) for anomaly scoring via reconstruction errors and the Random Forest (RF) and Gradient Boosting (GB) ensemble for final decision making. Evaluation is based upon dataset of 4,286,530 anonymised events (6 categories of threat instances partitioned in a stratified manner as 70/15/15) with 5-fold cross validation approach. During production, the system had 98.0% ± 0.7% (95% confidence interval [97.4%, 98.6%]) detection accuracy with a false-positive rate of 2%. FPR and a mean response time of 5 min and Area Under the Curve (AUC) of 0.98. There is evidence of a decrease in FPR from 32% to 2%, a decrease in mean response time from 45 min to 5 min and an increase in composite resilience score from 55 to 94, as proven by before and after metrics from Midland Bank Plc. Through ablation analysis, we verify the contributions of the complementary components, and are able to keep competitive accuracy versus 2024–2026 state-of-the-art Graph Neural Network (GNN), transformer and federated-learning approaches while reducing inference latency by 2–3× and estimated deployment cost by 3–7×. From the 1,100 incidents identified during deployment, 30.9% of were phishing/malware incidents, 18.2% DDoS attacks and 16.4% Advanced Persistent Threats (APTs). Finally, consolidated, audit-tested guidance for banks implementing ML-based security under various multi-jurisdictional mandates is provided in the paper.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1007/s11417-026-09505-4",
+    "url": "https://doi.org/10.1007/s11417-026-09505-4",
+    "title": "Beyond Situational Crime Prevention: How Artificial Intelligence Transforms Crime Prevention Theory into Online Retail",
+    "venue": "Asian Journal of Criminology",
+    "publisher": "Springer",
+    "authors": "Kamran Razzaq, Mahmood Shah, Saman Ikram Abbasi",
+    "date": "2026-08-14",
+    "type": "Rivista",
+    "abstract": "The exponential growth of online retail has been accompanied by a parallel rise in sophisticated cybercrime, which threatens consumer trust and economic stability. Unlike existing research that focuses solely on AI security tools, the current study systematically utilises artificial intelligence (AI) in conjunction with situational crime prevention, identifying important insights from crime prevention studies. While AI has emerged as a powerful technical countermeasure, its application is often disconnected from established criminological theory. This study presents a systematic literature review of AI-based online retail security through the lens of criminological theory, revealing that current technology-based measures neglect theoretical considerations. Following the PRISMA protocol, we searched four major academic databases, namely Web of Science, ACM, IEEE Xplore, and Scopus, for peer-reviewed articles published in the past 15 years. Our analysis of the final corpus of selected studies reveals that, while AI techniques such as anomaly detection, natural language processing, and biometric analysis are increasingly effective against threats such as fraud and account takeovers, their deployment aligns with SCP strategies largely implicitly rather than by design. The findings indicate a strong focus on increasing the risks and efforts for offenders, but significantly less attention is paid to reducing rewards, reducing provocations, or removing excuses. This review highlights critical gaps in the literature: the absence of an integrated framework that integrates AI’s technical capabilities with SCP’s theoretical robustness. By mapping current AI applications to the five pillars of SCP, this paper offers a novel synthesis that bridges the divide between computer science and criminology, proposing a more holistic, theoretically grounded approach to securing the future of online retail.",
+    "tldr": "",
+    "crossref_score": 9.68454,
+    "score": 37.68454,
+    "summary": {
+      "perche_importante": "La rapida crescita dell'e-commerce è accompagnata da un aumento di cybercrime sofisticato (frodi, account takeover) che minaccia la fiducia dei consumatori e la stabilità economica. Le soluzioni di sicurezza basate su IA vengono spesso sviluppate in modo scollegato dalla teoria criminologica, quindi mancano criteri sistematici per orientare e valutare le contromisure. Colmare il divario tra informatica e criminologia può rendere la prevenzione più completa e teoricamente fondata.",
+      "riassunto": "Gli autori conducono una revisione sistematica della letteratura sulla sicurezza dell'online retail basata su IA, letta attraverso la lente della situational crime prevention (SCP). Seguono il protocollo PRISMA e interrogano quattro database (Web of Science, ACM, IEEE Xplore, Scopus), selezionando articoli peer-reviewed degli ultimi 15 anni. Le tecniche di IA considerate, come anomaly detection, NLP e analisi biometrica, vengono mappate sui cinque pilastri della SCP. Ne risulta una sintesi che collega le capacità tecniche dell'IA con il quadro teorico criminologico.",
+      "risultati": "L'abstract non riporta risultati quantitativi (nessun numero di studi inclusi o metriche). Qualitativamente, le tecniche di IA risultano sempre più efficaci contro frodi e account takeover, ma il loro allineamento con le strategie SCP è per lo più implicito e non progettato. La letteratura si concentra sull'aumento di rischi e sforzi per i criminali, mentre dedica molta meno attenzione alla riduzione dei ricavi, delle provocazioni e alla rimozione delle scuse; viene inoltre evidenziata l'assenza di un framework integrato IA-SCP.",
+      "parole_chiave": [
+        "situational crime prevention",
+        "artificial intelligence",
+        "online retail security",
+        "systematic literature review",
+        "fraud detection"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3832268",
+    "url": "https://doi.org/10.1145/3832268",
+    "title": "How Safe Is Your Screen? Understanding and Detecting Privacy Leaks in Sensitive Activities",
+    "venue": "Proceedings of the ACM on Software Engineering",
+    "publisher": "ACM",
+    "authors": "Youngseok Kim, Sungho Lee, Sungjae Hwang",
+    "date": "2026-10-01",
+    "type": "Rivista",
+    "abstract": "Android apps handle sensitive data, often displayed on screens (i.e., Activities), and protecting these activities is vital for ensuring user privacy. Several studies have demonstrated the risk of private data leakage via screen capture and identified malware exploiting this vulnerability. To mitigate such threats, Google introduced FLAG_SECURE , an activity-level security feature that protects an Activity when set by blocking screen capture and restricting display on non-secure devices. Proper usage of this security feature could significantly reduce data leakage risks. However, to the best of our knowledge, its adoption across diverse Android apps has not been systematically studied. In this work, we present a large-scale empirical study of screenshot-based vulnerabilities in Android apps using a systematic static analysis pipeline, ASSA . The pipeline automatically constructs UI models of activities and fragments by leveraging a customized version of Frontmatter , and combines them with a Large Language Model (LLM) to infer runtime context and identify sensitive user data rendered on screens. We apply ASSA to 5,667 popular real-world Android apps and find that 19.8% contain at least one activity that displays sensitive information without screen-capture protection, while 87.2% of apps do not apply FLAG_SECURE to any activity, exposing credentials, financial information, and location data to screenshot attacks. Beyond quantifying prevalence, we analyze FLAG_SECURE usage patterns and establish a taxonomy that captures diverse factors influencing developers’ decisions to adopt or omit screen protection, including intentional privacy protection, intellectual property safeguarding, and unintentional inheritance from base activities. To assess real-world impact, we further conduct in-depth case studies on 200 vulnerable apps and responsibly disclose our findings to the affected vendors, receiving 6 confirmed patches and 20 acknowledgments, including 11 vendors who reported ongoing efforts toward mitigation. These findings indicate that screenshot-based vulnerabilities are not only widespread but also systematically overlooked in practice, highlighting the need for greater awareness and more careful handling of sensitive on-screen information by developers.",
+    "tldr": "",
+    "crossref_score": 6.511962,
+    "score": 31.511962,
+    "summary": {
+      "perche_importante": "Le app Android mostrano a schermo dati molto sensibili (credenziali, informazioni finanziarie, posizione) e studi precedenti hanno mostrato che malware o altri attori possono sottrarli tramite screen capture. Google ha introdotto FLAG_SECURE per proteggere le singole Activity, ma secondo gli autori il suo uso non era mai stato studiato sistematicamente su larga scala. Capire quanto sia diffusa questa protezione, e perché gli sviluppatori la adottano o la omettono, ha un impatto diretto sulla privacy degli utenti.",
+      "riassunto": "Gli autori presentano ASSA, una pipeline di analisi statica per individuare vulnerabilità legate agli screenshot nelle app Android. La pipeline costruisce modelli dell'interfaccia di Activity e Fragment con una versione personalizzata di Frontmatter. Combina poi questi modelli con un Large Language Model, che inferisce il contesto a runtime e identifica i dati sensibili mostrati a schermo. Oltre alla misurazione, lo studio analizza i modelli d'uso di FLAG_SECURE e ne ricava una tassonomia delle ragioni che portano gli sviluppatori ad adottare o omettere la protezione. Su 200 app vulnerabili sono stati condotti case study approfonditi, seguiti da una divulgazione responsabile ai produttori.",
+      "risultati": "Su 5.667 app Android popolari analizzate, il 19,8% contiene almeno un'Activity che mostra informazioni sensibili senza protezione dalla cattura dello schermo, mentre l'87,2% non applica FLAG_SECURE ad alcuna Activity. La tassonomia individua tra i fattori la protezione intenzionale della privacy, la tutela della proprietà intellettuale e l'ereditarietà non intenzionale da Activity di base. Dopo la divulgazione responsabile sono state ottenute 6 patch confermate e 20 riconoscimenti, di cui 11 produttori hanno dichiarato interventi di mitigazione in corso.",
+      "parole_chiave": [
+        "Android security",
+        "FLAG_SECURE",
+        "screenshot attacks",
+        "static analysis",
+        "large language models"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3832299",
+    "url": "https://doi.org/10.1145/3832299",
+    "title": "Silence of Commit Messages: An Empirical Study for Vulnerability Commit Message Generation using Large Language Models",
+    "venue": "Proceedings of the ACM on Software Engineering",
+    "publisher": "ACM",
+    "authors": "Hao Shen, Ming Hu, Jiaye Li, et al.",
+    "date": "2026-10-01",
+    "type": "Rivista",
+    "abstract": "The vulnerability commit message serves as crucial metadata for maintaining software within version control systems. Nonetheless, manually crafted vulnerability commit messages often lack detail or exhibit inconsistent formatting. Recently, the growing use of Large Language Models (LLMs) for code and natural language comprehension has opened avenues to automate the crafting of these messages. This paper systematically and thoroughly explores the generation of security patch commit messages in the context of LLMs, delving into topics such as dataset construction, evaluation method design, and the relationship between vulnerability types and submission structure. First, we explore the elements of commit messages using LLMs and integrate a questionnaire survey to pinpoint four essential types of information: summary, background, impact, and fix, which are essential for developers. This aims to establish a structured dataset of bug submissions and assess its quality. Next, we examine general automated evaluation techniques for assessing LLM-generated commit messages and find that GPT-3.5’s evaluation methods align more closely with human judgment. Then, we conduct an organized investigation into how LLM generation effects vary across three principal vulnerability types, uncovering that LLMs’ adaptability differs across vulnerabilities. Furthermore, we perform an exhaustive examination of generation quality across various components and find that LLMs excel at generating summaries but struggle to produce impact details. In particular, the smallest DeepSeek-Coder shows a semantic retention advantage in crafting backgrounds, whereas DeepSeek-V3 struggles with impact aspects. Lastly, we investigate the effects of different prompting strategies (e.g., zero-shot, few-shot prompts) and parameter settings (e.g., temperature and top_p) on the quality of commit message generation, finding that prompt and parameter configurations critically influence output quality, with model sensitivity varying.",
+    "tldr": "",
+    "crossref_score": 8.9628105,
+    "score": 30.9628105,
+    "summary": {
+      "perche_importante": "I messaggi di commit che accompagnano le patch di sicurezza sono metadati essenziali per la manutenzione del software nei sistemi di controllo di versione, ma quelli scritti a mano risultano spesso poveri di dettagli o formattati in modo incoerente. Questo limita la tracciabilità e la comprensione delle vulnerabilità corrette. Automatizzarne la generazione con LLM può migliorare la qualità della documentazione di sicurezza, a patto di capire dove questi modelli funzionano e dove falliscono.",
+      "riassunto": "Lo studio è un'indagine empirica sistematica sulla generazione di messaggi di commit per patch di sicurezza con LLM. Attraverso l'analisi degli elementi dei messaggi e un questionario rivolto agli sviluppatori, gli autori individuano quattro tipi di informazione essenziali (summary, background, impact, fix) e li usano per costruire un dataset strutturato di commit di bug, di cui valutano la qualità. Confrontano poi le metriche automatiche di valutazione con il giudizio umano, analizzano il comportamento degli LLM su tre tipi principali di vulnerabilità e valutano la qualità per singola componente. Infine esaminano l'effetto di strategie di prompting (zero-shot, few-shot) e di parametri di generazione (temperature, top_p).",
+      "risultati": "Tra i metodi di valutazione automatica, quelli basati su GPT-3.5 risultano i più allineati al giudizio umano. Gli LLM generano bene i summary ma faticano a produrre i dettagli sull'impatto, e la loro adattabilità varia a seconda del tipo di vulnerabilità. Il più piccolo dei DeepSeek-Coder mostra un vantaggio nella conservazione semantica dei background, mentre DeepSeek-V3 incontra difficoltà sugli aspetti di impatto; prompt e parametri influenzano in modo critico la qualità, con sensibilità diversa da modello a modello. L'abstract non riporta cifre quantitative.",
+      "parole_chiave": [
+        "commit message generation",
+        "security patches",
+        "large language models",
+        "vulnerability types",
+        "prompt engineering"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/etecom71863.2026.11811357",
+    "url": "https://doi.org/10.1109/etecom71863.2026.11811357",
+    "title": "EdgeXAI-IDS: Entropy-Gated Explainable AI for Detecting Underrepresented Attacks in Edge-Deployed Intrusion Detection Systems",
+    "venue": "2026 International Conference on Emerging Trends in Engineering and Computing (ETECOM)",
+    "publisher": "IEEE",
+    "authors": "Susmita Goswami, Nafis Karim, Muhammad Shafayat Oshman",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "The growing complexity and speed of cyberattacks have led to the extensive application of Machine Learning (ML) methods in IDS; however, ML-based IDS often lack transparency in their decision-making, the scarcity of User-to-Root (U2R) and Remote-to-Local (R2L) attacks in training data renders their detection almost impossible, and computing SHAP scores for every case is too costly for edge devices with limited computational power. EdgeXAI-IDS consists of three main components which are: (i) Targeted SMOTE-NC applied exclusively to minority classes such as U2R and R2L; the method appropriately deals with categorical variables as well as with numeric variables taking only integer values; unlike regular SMOTE, Targeted SMOTE-NC does not alter these kinds of features; (ii) Weighted soft-voting ensemble consisting of Random Forest $(w=0.25)$, XGBoost $(w=0.25)$, and LightGBM $(w=0.50)$ whose combined probability outputs are assessed using ECE and Brier score; and (iii) Two-step entropy gate mechanism activating SHAP explanation process only if normalised prediction entropy $H_{\\text{norm}}>\\tau^{*}$ OR max class probability $<\\delta^{*}$, where $\\left(\\tau^{*}, \\delta^{*}\\right)$ values are automatically selected by threshold optimisation using the validation set; plus (iv) A new feature: adaptive 2D grid search of thresholds $\\left(\\tau^{*}, \\delta^{*}\\right)$ on the validation set. Evaluated on the NSL-KDD benchmark, EdgeXAI-IDS achieves 99.93% overall accuracy and 81.8% U2R F1-score (95% CI: 58.8-96.6%; only 10 U2R samples)-a +81.8 percentage point gain over the no-SMOTE Logistic Regression baseline, while triggering SHAP for only 0.107% of in-distribution connections (adaptive optimisation: $\\tau^{*}=0.40, \\delta^{*}=0.80$) on the validation set. An 8-configuration ablation study and comparison against five published methods examine the contribution of each design decision.",
+    "tldr": "",
+    "crossref_score": 12.125959,
+    "score": 27.125959,
+    "summary": {
+      "perche_importante": "Gli IDS basati su ML sono poco trasparenti e faticano a rilevare le classi di attacco rare come U2R e R2L, che sono sottorappresentate nei dati di training. Calcolare le spiegazioni SHAP per ogni predizione è inoltre troppo oneroso per dispositivi edge con risorse limitate. Affrontare insieme interpretabilità, classi minoritarie e vincoli computazionali è rilevante per un dispiegamento realistico di IDS spiegabili ai margini della rete.",
+      "riassunto": "EdgeXAI-IDS combina tre componenti principali più una novità. La prima è un SMOTE-NC mirato, applicato solo alle classi minoritarie (U2R, R2L), che gestisce le variabili categoriche e quelle numeriche a valori interi senza alterarle, a differenza dello SMOTE standard. La seconda è un ensemble a soft-voting pesato di Random Forest (w=0,25), XGBoost (w=0,25) e LightGBM (w=0,50), le cui probabilità combinate sono valutate con ECE e Brier score. La terza è un gate a due step basato sull'entropia: la spiegazione SHAP si attiva solo se l'entropia normalizzata H_norm supera τ* oppure se la probabilità massima di classe è inferiore a δ*. La coppia (τ*, δ*) è scelta automaticamente con una grid search 2D adattiva sul validation set.",
+      "risultati": "Su NSL-KDD, EdgeXAI-IDS raggiunge il 99,93% di accuratezza complessiva e un F1 sulla classe U2R dell'81,8% (IC 95%: 58,8-96,6%, con soli 10 campioni U2R). Questo corrisponde a un guadagno di +81,8 punti percentuali rispetto alla baseline di Regressione Logistica senza SMOTE. SHAP viene attivato solo per lo 0,107% delle connessioni in-distribution sul validation set, con soglie ottimizzate τ*=0,40 e δ*=0,80. Un'ablation study su 8 configurazioni e il confronto con cinque metodi pubblicati esaminano il contributo delle singole scelte progettuali; l'abstract non ne riporta i risultati numerici.",
+      "parole_chiave": [
+        "intrusion detection",
+        "explainable AI",
+        "SHAP",
+        "SMOTE-NC",
+        "edge computing"
+      ]
+    }
+  }
+]
