@@ -1,0 +1,126 @@
+[
+  {
+    "doi": "10.1007/s10207-026-01360-9",
+    "url": "https://doi.org/10.1007/s10207-026-01360-9",
+    "title": "Profiling privacy preservation against gradient inversion attacks in tabular federated learning",
+    "venue": "International Journal of Information Security",
+    "publisher": "Springer",
+    "authors": "Ivo Österberg Nilsson, Maximilian Birr Engvall, Viktor Valadi, Teddy Lazebnik",
+    "date": "2026-11-21",
+    "type": "Rivista",
+    "abstract": "Federated learning (FL) enables multiple data holders to train machine learning models collaboratively without centralizing raw data, making it useful in privacy sensitive domains such as healthcare and institutional data sharing. FL keeps data local to clients while communicating only model updates, such as gradients or model deltas. Nevertheless, these updates can expose private client data through gradient inversion attacks (GIAs). We study this risk for tabular FL under an honest-but-curious server threat model across FL protocols, client batch sizes, training stages, attacker assumptions, model architectures, and binary classification, multiclass classification, and regression tasks. We use MIMIC-IV and complementary benchmark datasets. Our evaluation distinguishes numerical and categorical recovery, baseline recoverability, feature level recovery, and exact match rate (EMR). We evaluate FedSGD gradients and FedAvg model deltas with an exposure aligned protocol, comparing attacked models after matched client data exposure rather than matched communication rounds. We compare multilayer perceptron (MLP), ResNet, and FT-Transformer models, and isolate architecture effects through an MLP grid over width, depth, activation, normalization, and dropout. The results show that small client batches and updates representing few distinct records are most vulnerable. Larger local batches and stronger aggregation reduce reconstruction but do not eliminate leakage. FT-Transformer is consistently harder to invert than one-hot baselines, while reconstructability also varies substantially within the MLP family. These findings identify model architecture and input representation as practical privacy variables in tabular FL. We also show that aggregate reconstruction accuracy can overstate complete record recovery in sparse data, making EMR and baseline comparisons essential.",
+    "tldr": "",
+    "crossref_score": 18.41755,
+    "score": 46.41755,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Federated learning (FL) enables multiple data holders to train machine learning models collaboratively without centralizing raw data, making it useful in privacy sensitive domains such as healthcare and institutional data sharing. FL keeps data local to clients while communicating only model updates, such as gradients or model deltas. Nevertheless, these updates can expose private client data through gradient inversion attacks (GIAs). We study this risk for tabular FL under an honest-but-curious server threat model across FL protocols, client batch sizes, training stages, attacker assumptions, model architectures, and binary classification, multiclass classification, and regression tasks. We use MIMIC-IV and complementary benchmark datasets. Our evaluation distinguishes numerical and categorical recovery, baseline recoverability, feature level recovery, and exact match rate (EMR). We evaluate FedSGD gradients and FedAvg model deltas with an exposure aligned protocol, comparing attacked models after matched client data exposure rather than matched communication rounds. We compare multilayer perceptron (MLP), ResNet, and FT-Transformer models, and isolate architecture effects through an MLP grid over width, depth, activation, normalization, and dropout. The results show that small client batches and updates representing few distinct records are most vulnerable. Larger local batches and stronger aggregation reduce reconstruction but do not eliminate leakage. FT-Transformer is consistently harder to invert than one-hot baselines, while reconstructability also varies substantially within the MLP family. These findings identify model architecture and input representation as practical privacy variables in tabular FL. We also show that aggregate reconstruction accuracy can overstate complete record recovery in sparse data, making EMR and baseline comparisons essential.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1007/s10207-026-01361-8",
+    "url": "https://doi.org/10.1007/s10207-026-01361-8",
+    "title": "Generative and agentic artificial intelligence for network intrusion detection: a systematic literature review",
+    "venue": "International Journal of Information Security",
+    "publisher": "Springer",
+    "authors": "Naveed Ahmed, Nur Haliza Abdul Wahab, Uzma Batool, et al.",
+    "date": "2026-11-23",
+    "type": "Rivista",
+    "abstract": "Network Intrusion Detection Systems (NIDSs) play a critical role in modern cybersecurity; however, traditional signature- and rule-based approaches remain limited against zero-day, polymorphic, and adaptive cyberattacks. Recent advances in Generative Artificial Intelligence (Generative AI) and Agentic Artificial Intelligence (Agentic AI) have introduced new opportunities for improving intrusion detection through adaptive learning, synthetic traffic generation, autonomous response, and adversarial robustness. This systematic literature review synthesises evidence from 78 studies published between 2018-2026, providing a comprehensive analysis of the emerging role of Generative AI and Agentic AI in NIDSs. The reviewed studies are organised into four major research themes: (i) data augmentation and synthetic attack generation, (ii) adversarial robustness, (iii) autonomous intrusion detection, and (iv) explainable and trustworthy AI. The analysis shows that generative models, including Generative Adversarial Networks (GANs), Variational Autoencoders (VAEs), diffusion models, and Large Language Models (LLMs), improve synthetic data generation, mitigate class imbalance, and enhance anomaly detection, while agentic approaches based on reinforcement learning and multi-agent systems increase adaptability and distributed decision-making. The review identifies a persistent gap between benchmark performance and operational readiness, driven by limitations in cross-dataset generalisation, computational overhead, adversarial robustness, explainability, privacy preservation, and real-world deployment. To address these challenges, this review proposes a Generative-Agentic Synergy Framework that integrates generative simulation, adaptive detection, agentic response, trust and explainability, and privacy-aware deployment into a unified conceptual framework for designing and evaluating next-generation NIDSs. Finally, the review identifies research priorities to support the development of trustworthy, scalable, and operationally viable intrusion detection systems.",
+    "tldr": "",
+    "crossref_score": 15.051481,
+    "score": 46.051481,
+    "summary": {
+      "perche_importante": "I NIDS basati su firme e regole faticano contro attacchi zero-day, polimorfici e adattivi, e questo limita la difesa di rete moderna. L'articolo fa il punto su come IA generativa e agentica possano affrontare questi limiti, con funzioni come generazione di traffico sintetico, risposta autonoma e robustezza avversaria. Mette inoltre in evidenza il divario tra prestazioni sui benchmark e reale applicabilità operativa, una questione centrale per chi progetta e valuta questi sistemi.",
+      "riassunto": "Si tratta di una revisione sistematica della letteratura che sintetizza 78 studi pubblicati tra il 2018 e il 2026 su IA generativa e agentica applicate ai NIDS. Gli studi sono organizzati in quattro temi: data augmentation e generazione di attacchi sintetici, robustezza avversaria, rilevamento autonomo delle intrusioni, IA spiegabile e affidabile. L'analisi considera modelli generativi (GAN, VAE, modelli di diffusione, LLM) e approcci agentici basati su reinforcement learning e sistemi multi-agente. Sulla base dei limiti emersi, gli autori propongono un Generative-Agentic Synergy Framework, un quadro concettuale che integra simulazione generativa, rilevamento adattivo, risposta agentica, fiducia e spiegabilità, e distribuzione attenta alla privacy.",
+      "risultati": "Dalla revisione emerge che i modelli generativi migliorano la generazione di dati sintetici, attenuano lo sbilanciamento tra classi e potenziano il rilevamento di anomalie, mentre gli approcci agentici aumentano adattabilità e capacità decisionale distribuita. Persiste però un divario tra prestazioni su benchmark e prontezza operativa, legato a generalizzazione tra dataset, overhead computazionale, robustezza avversaria, spiegabilità, tutela della privacy e dispiegamento reale. L'abstract non riporta metriche quantitative oltre al numero di studi (78); il contributo dichiarato è il framework concettuale e l'individuazione di priorità di ricerca per NIDS affidabili, scalabili e utilizzabili in pratica.",
+      "parole_chiave": [
+        "network intrusion detection",
+        "generative AI",
+        "agentic AI",
+        "adversarial robustness",
+        "systematic literature review"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3796519",
+    "url": "https://doi.org/10.1145/3796519",
+    "title": "Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "publisher": "ACM",
+    "authors": "Xinyi Hou, Yanjie Zhao, Shenao Wang, Haoyu Wang",
+    "date": "2026-09-16",
+    "type": "Rivista",
+    "abstract": "The Model Context Protocol (MCP) is an emerging open standard that defines a unified, bi-directional communication and dynamic discovery protocol between AI models and external tools or resources, aiming to enhance interoperability and reduce fragmentation across diverse systems. This paper conducts a systematic study of MCP from both architectural and security perspectives. We first define the full lifecycle of an MCP server, comprising four phases (creation, deployment, operation, and maintenance), further decomposed into 16 key activities that capture its functional evolution. Building on this lifecycle analysis, we construct a comprehensive threat taxonomy that categorizes security and privacy risks across four major attacker types: malicious developers, external attackers, malicious users, and security flaws, encompassing 16 distinct threat scenarios. To validate these risks, we develop and analyze real-world case studies that demonstrate concrete attack surfaces and vulnerability manifestations within MCP implementations. Based on these findings, the paper proposes a set of fine-grained, actionable security safeguards tailored to each lifecycle phase and threat category, offering practical guidance for secure MCP adoption. We also analyze the current MCP landscape, covering industry adoption, integration patterns, and supporting tools, to identify its technological strengths as well as existing limitations that constrain broader deployment. Finally, we outline future research and development directions aimed at strengthening MCP’s standardization, trust boundaries, and sustainable growth within the evolving ecosystem of tool-augmented AI systems. All collected data and implementation examples are publicly available at https://github.com/security-pride/MCP_Landscape .",
+    "tldr": "",
+    "crossref_score": 8.5796175,
+    "score": 30.579617499999998,
+    "summary": {
+      "perche_importante": "Il Model Context Protocol (MCP) si sta affermando come standard aperto per far interagire modelli di IA e strumenti o risorse esterne, con l'obiettivo di migliorare l'interoperabilità e ridurre la frammentazione. Proprio perché mette in comunicazione modelli e sistemi esterni, introduce nuove superfici di attacco e nuovi rischi per sicurezza e privacy, che una diffusione sempre più ampia nei sistemi di IA con strumenti rende rilevanti nella pratica. Una trattazione sistematica del ciclo di vita dei server MCP e delle relative minacce offre quindi una base per un'adozione più sicura.",
+      "riassunto": "Il lavoro è uno studio sistematico di MCP condotto da prospettive architetturali e di sicurezza. Gli autori definiscono il ciclo di vita di un server MCP in quattro fasi (creazione, deployment, operatività e manutenzione), articolate in 16 attività chiave. Su questa base costruiscono una tassonomia delle minacce che distingue quattro tipi di attaccante (sviluppatori malevoli, attaccanti esterni, utenti malevoli e falle di sicurezza), per un totale di 16 scenari di minaccia. I rischi sono validati con casi di studio realistici su implementazioni MCP, e sono proposte contromisure per ciascuna fase del ciclo di vita e categoria di minaccia. Lo studio analizza inoltre il panorama attuale: adozione industriale, pattern di integrazione e strumenti di supporto.",
+      "risultati": "L'abstract non riporta risultati quantitativi. I contributi dichiarati sono la definizione del ciclo di vita del server MCP (4 fasi, 16 attività), la tassonomia di 16 scenari di minaccia su quattro tipi di attaccante, casi di studio che mostrano superfici di attacco e vulnerabilità concrete, e salvaguardie dettagliate e applicabili per fase e categoria di minaccia. Vengono inoltre individuati punti di forza e limiti dell'ecosistema MCP, con indicazioni di ricerca futura su standardizzazione, confini di fiducia e crescita sostenibile; dati ed esempi di implementazione sono pubblici su GitHub.",
+      "parole_chiave": [
+        "Model Context Protocol",
+        "MCP security",
+        "threat taxonomy",
+        "tool-augmented AI",
+        "server lifecycle"
+      ]
+    }
+  },
+  {
+    "doi": "10.14778/3849398.3849420",
+    "url": "https://doi.org/10.14778/3849398.3849420",
+    "title": "Thought Mining for Large Language Model Reasoning",
+    "venue": "Proceedings of the VLDB Endowment",
+    "publisher": "ACM",
+    "authors": "Xi Wang, Zixiao Huang, Tailai Zhang, et al.",
+    "date": "2026-09-01",
+    "type": "Rivista",
+    "abstract": "Large Language Models (LLMs) execute step-by-step reasoning to solve complex tasks, where the data generated during this stepwise problem-solving process, termed \"thought\", enhances reasoning performance and provides interpretability. However, fully exploiting these thoughts remains challenging due to the following limitations: (1) the lack of a data model for managing various forms of thought; (2) the current evaluation of LLM reasoning merely focuses on the output accuracy without analysis of thought; and (3) existing LLM optimization methods that utilize thought ignore its potential thinking patterns and lack interpretability. In order to overcome these challenges, we propose an efficient algorithm that models thought as graphs by capturing the dependencies between variables in the programs that interact with LLMs to ensure reliable data management and mining. Based on thought graphs, we design five evaluation metrics to quantify LLM reasoning behaviors and further propose two thought-driven reasoning optimization strategies that leverage reasoning patterns mined from thought graphs to provide better interpretability than existing methods. Extensive experiments verify the effectiveness of the thought graph construction, the reasoning evaluation framework and the optimization strategies. The evaluation metrics further validate that these optimization strategies improve not only task accuracy but also the quality of the reasoning process.",
+    "tldr": "",
+    "crossref_score": 14.226757,
+    "score": 30.226757,
+    "summary": {
+      "perche_importante": "Gli LLM risolvono compiti complessi con ragionamento passo-passo, e i dati prodotti in questo processo (i \"thought\") migliorano le prestazioni e rendono il modello più interpretabile. Tuttavia mancano un modello di dati per gestire le diverse forme di thought, metriche che valutino il ragionamento oltre l'accuratezza dell'output e metodi di ottimizzazione che ne sfruttino i pattern in modo interpretabile. Affrontare queste lacune ha un impatto scientifico sulla valutazione del ragionamento degli LLM e un impatto pratico sulla gestione affidabile e sul mining dei dati di ragionamento.",
+      "riassunto": "Gli autori propongono un algoritmo efficiente che modella i thought come grafi, catturando le dipendenze tra le variabili nei programmi che interagiscono con gli LLM, per garantire una gestione e un mining affidabili dei dati. Sulla base dei grafi di thought definiscono cinque metriche di valutazione per quantificare i comportamenti di ragionamento degli LLM. Propongono inoltre due strategie di ottimizzazione del ragionamento guidate dai thought, che sfruttano i pattern di ragionamento estratti dai grafi e puntano a una migliore interpretabilità rispetto ai metodi esistenti.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Dichiara che esperimenti estesi verificano l'efficacia della costruzione dei grafi di thought, del framework di valutazione del ragionamento e delle strategie di ottimizzazione. Le metriche proposte indicano inoltre che le strategie migliorano non solo l'accuratezza sul compito, ma anche la qualità del processo di ragionamento.",
+      "parole_chiave": [
+        "thought graph",
+        "LLM reasoning",
+        "thought mining",
+        "reasoning evaluation metrics",
+        "interpretability"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/tte.2026.3694806",
+    "url": "https://doi.org/10.1109/tte.2026.3694806",
+    "title": "Cyberattack-Resilient V2G-Based Grid Frequency Control via Adversarial Generative Predictive Reinforcement Learning With Cross-Loss Adaptions",
+    "venue": "IEEE Transactions on Transportation Electrification",
+    "publisher": "IEEE",
+    "authors": "Jian Sun, Bo Zhang, Shuiqing Xu, et al.",
+    "date": "2026-12",
+    "type": "Rivista",
+    "abstract": "Vehicle-to-grid (V2G) technology enables effective and flexible grid frequency control (GFC) to mitigate the impact of intermittent renewable energy generation. V2G systems that aggregate electric vehicles (EVs) via cyber resources on a large scale pose a high risk of false data injection attacks (FDIAs). Existing cyberattack-resilient GFC approaches involve detection, compensation, and control strategies; the resilience of the system depends not only on the robustness of the GFC strategies, but also on the accuracy of the attack detection and compensation. In addition, adversaries can generate optimized FDIA to mislead attack detectors, further challenging the improvement of the resilient GFC. Therefore, this article proposes an adversarial generative predictive reinforcement learning (RL) scheme with cross-loss adaptation among attack detection, predictive compensation, and controls for attack-resilient V2G-based GFC. The predictive RL integrates generative adversarial learning to deduce co-optimized strategies to make complementary accommodations regarding attack detection, cross-loss adapted compensation, and predictive controls. It prevents poor performance caused by significant compensation errors resulting from inaccurate predictions or false attack detection. An IEEE-39 bus system is used to verify the scheme. The results show that the improved V2G-based GFC system lowers the chance of compensation decisions based on significant prediction errors.",
+    "tldr": "",
+    "crossref_score": 9.970386,
+    "score": 26.970385999999998,
+    "summary": {
+      "perche_importante": "Il V2G su larga scala aggrega veicoli elettrici tramite risorse cyber e permette di controllare la frequenza di rete (GFC) in presenza di generazione rinnovabile intermittente, ma amplia anche la superficie esposta ad attacchi di tipo false data injection (FDIA). La resilienza del sistema dipende non solo dalla robustezza del controllo, ma anche dall'accuratezza di rilevamento e compensazione degli attacchi. Inoltre, un attaccante può generare FDIA ottimizzate per ingannare i rilevatori, cosa che rende più difficile garantire un GFC resiliente.",
+      "riassunto": "Gli autori propongono uno schema di reinforcement learning (RL) predittivo e generativo di tipo avversario, con adattamento cross-loss tra rilevamento degli attacchi, compensazione predittiva e controllo. L'RL predittivo integra l'apprendimento generativo avversario per derivare strategie co-ottimizzate, in cui rilevamento, compensazione adattata tramite cross-loss e controllo predittivo si accomodano in modo complementare. L'obiettivo è evitare prestazioni scadenti dovute a errori di compensazione rilevanti, causati da predizioni imprecise o da falsi rilevamenti di attacco. Lo schema è verificato su un sistema IEEE a 39 bus.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è che, sul sistema IEEE a 39 bus, il sistema GFC basato su V2G così migliorato riduce la probabilità di prendere decisioni di compensazione fondate su errori di predizione significativi.",
+      "parole_chiave": [
+        "vehicle-to-grid",
+        "grid frequency control",
+        "false data injection attacks",
+        "adversarial reinforcement learning",
+        "attack-resilient control"
+      ]
+    }
+  }
+]
