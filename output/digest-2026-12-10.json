@@ -1,0 +1,120 @@
+[
+  {
+    "doi": "10.1186/s42400-026-00649-5",
+    "url": "https://doi.org/10.1186/s42400-026-00649-5",
+    "title": "Pwnagent: a knowledge-guided multi-agent system for automatic exploit generation",
+    "venue": "Cybersecurity",
+    "publisher": "Springer",
+    "authors": "Chaojie Wei, Yangyang Geng, Yunfeng Wang, et al.",
+    "date": "2026-09-28",
+    "type": "Rivista",
+    "abstract": "Automatic Exploit Generation (AEG) plays an important role in proactive assessment of software threats by identifying vulnerabilities and constructing functional payloads. Existing Large Language Model (LLM)-based methods, however, often struggle to reason about complex exploit logic and to perform runtime introspection, leaving a gap between static vulnerability analysis and dynamic memory behavior. We present PwnAgent, an LLM-driven multi-agent framework for end-to-end exploit generation that combines offensive domain knowledge with active runtime introspection. PwnAgent uses a hierarchical knowledge base for multi-stage exploit reasoning and a feedback-driven self-correction engine to calibrate dynamic memory parameters during execution. Because broad Capture The Flag (CTF) benchmarks offer limited binary-exploitation depth and pwn-specific evaluation must balance reproducibility, difficulty progression, and exploit diversity, we construct a 66-task pwn benchmark from public CTF-style challenges. The benchmark is primarily composed of Linux x86/x86-64 ELF binaries and stack-oriented tasks, with smaller format-string, heap, integer-overflow, ARM, and MIPS subsets used as limited probes beyond the dominant setting. Under the same recent Kimi-K2.6 backend, PwnAgent achieves a 62.12% end-to-end success rate, compared with 31.82% for the evaluated PwnGPT baseline, a 30.30 percentage-point gain. These paired results indicate that structured knowledge guidance, execution-grounded measurement, and feedback repair improve LLM-based exploit generation in the evaluated setting, while the absolute success rate shows that fully autonomous exploitation remains challenging.",
+    "tldr": "",
+    "crossref_score": 11.136224,
+    "score": 39.136224,
+    "summary": {
+      "perche_importante": "La generazione automatica di exploit (AEG) è essenziale per valutare in modo proattivo le minacce software, perché permette di individuare vulnerabilità e costruire payload funzionanti. Gli approcci attuali basati su LLM faticano a ragionare su logiche di exploit complesse e a ispezionare il comportamento a runtime, lasciando un divario tra analisi statica delle vulnerabilità e comportamento dinamico della memoria. Colmare questo divario ha un impatto pratico sulla valutazione offensiva automatizzata e sulla comprensione dei limiti dell'autonomia degli LLM nello sfruttamento di binari.",
+      "riassunto": "PwnAgent è un framework multi-agente guidato da LLM per la generazione di exploit end-to-end, che combina conoscenza di dominio offensiva con ispezione attiva del runtime. Utilizza una base di conoscenza gerarchica per il ragionamento su exploit in più fasi e un motore di auto-correzione basato su feedback, che calibra i parametri dinamici della memoria durante l'esecuzione. Per la valutazione gli autori costruiscono un benchmark di 66 task pwn tratti da sfide pubbliche in stile CTF, composto prevalentemente da binari ELF Linux x86/x86-64 con task orientati allo stack. Sottoinsiemi più piccoli (format string, heap, integer overflow, ARM, MIPS) fungono da sonde limitate oltre lo scenario dominante.",
+      "risultati": "Con lo stesso backend Kimi-K2.6, PwnAgent raggiunge un tasso di successo end-to-end del 62,12%, contro il 31,82% della baseline PwnGPT valutata, con un guadagno di 30,30 punti percentuali. Secondo gli autori, questi risultati appaiati indicano che la guida strutturata dalla conoscenza, la misurazione ancorata all'esecuzione e la riparazione tramite feedback migliorano la generazione di exploit con LLM nel contesto valutato. Il tasso assoluto mostra però che lo sfruttamento pienamente autonomo resta una sfida aperta.",
+      "parole_chiave": [
+        "automatic exploit generation",
+        "multi-agent LLM",
+        "binary exploitation",
+        "knowledge-guided reasoning",
+        "CTF benchmark"
+      ]
+    }
+  },
+  {
+    "doi": "10.1007/s10207-026-01321-2",
+    "url": "https://doi.org/10.1007/s10207-026-01321-2",
+    "title": "From static tasks to dynamic reasoning: a characterization framework and study of large language models in next-generation cybersecurity automation",
+    "venue": "International Journal of Information Security",
+    "publisher": "Springer",
+    "authors": "Hanbo Yu, Shahrear Iqbal, Euclides Carlos Pinto Neto, et al.",
+    "date": "2026-08-29",
+    "type": "Rivista",
+    "abstract": "Large Language Models (LLMs) are increasingly applied in cybersecurity, but most existing industry use cases focus on static, one-shot tasks such as classification, entity extraction, or summarization. While effective in narrow contexts, these applications fail to capture the complexity of real-world cybersecurity workflows, which often unfold over time, involve evolving inputs, and require multi-step reasoning. In this paper, we shift the focus toward dynamic cyber tasks—problems that demand context awareness, tool interaction, and adaptive decision-making. Our main goal is to define, analyze, and investigate the role of LLMs in automating these dynamic tasks. To achieve this, we introduce a characterization framework that profiles dynamic cyber tasks along four complementary dimensions: operational goal, knowledge grounding, collaboration mode, and cognitive complexity. We survey recent LLM-based systems across seven core domains: threat intelligence, data privacy and security, vulnerability detection, malware detection, intrusion detection, incident response and red teaming automation. Our analysis shows that current systems remain limited by privacy and deployment constraints, stale or incomplete threat knowledge, weak validation of feedback-driven actions, and insufficient evidence of operational benefit. We identify the need for privacy-aware deployment, timely retrieval and knowledge maintenance for emerging threats, process-level evaluation tied to measurable security outcomes, and human oversight within controlled and hybrid automation workflows. These findings clarify where LLMs can provide practical value and where conventional or hybrid approaches may remain more suitable.",
+    "tldr": "",
+    "crossref_score": 13.33053,
+    "score": 38.330529999999996,
+    "summary": {
+      "perche_importante": "Gran parte degli usi industriali degli LLM in cybersecurity si limita a compiti statici e one-shot (classificazione, estrazione di entità, riassunto), che non rappresentano workflow reali, i quali si sviluppano nel tempo, con input in evoluzione e ragionamento multi-step. Spostare l'attenzione sui compiti cyber dinamici, che richiedono consapevolezza del contesto, interazione con strumenti e decisioni adattive, è necessario per capire dove gli LLM portino un valore operativo concreto. Il lavoro offre quindi una base per orientare la scelta tra approcci basati su LLM, convenzionali o ibridi.",
+      "riassunto": "Gli autori propongono un framework di caratterizzazione che descrive i compiti cyber dinamici lungo quattro dimensioni complementari: obiettivo operativo, ancoraggio della conoscenza (knowledge grounding), modalità di collaborazione e complessità cognitiva. Sulla base di questo framework conducono una survey dei sistemi recenti basati su LLM in sette domini: threat intelligence, data privacy e sicurezza dei dati, vulnerability detection, malware detection, intrusion detection, incident response e automazione del red teaming. L'analisi serve a definire e studiare il ruolo degli LLM nell'automazione di questi compiti dinamici e a individuarne i limiti ricorrenti.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è un'analisi qualitativa secondo cui i sistemi attuali sono limitati da vincoli di privacy e di deployment, conoscenza sulle minacce obsoleta o incompleta, validazione debole delle azioni guidate dal feedback e prove insufficienti di benefici operativi. Ne derivano indicazioni per il futuro: deployment attento alla privacy, retrieval tempestivo e manutenzione della conoscenza sulle minacce emergenti, valutazione a livello di processo legata a esiti di sicurezza misurabili e supervisione umana in workflow di automazione controllati e ibridi.",
+      "parole_chiave": [
+        "large language models",
+        "cybersecurity automation",
+        "dynamic cyber tasks",
+        "characterization framework",
+        "survey"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/mcom.001.2600217",
+    "url": "https://doi.org/10.1109/mcom.001.2600217",
+    "title": "Agentic Federated Learning for Dynamic Privacy Budget Management",
+    "venue": "IEEE Communications Magazine",
+    "publisher": "IEEE",
+    "authors": "Fábio D. Rossi, Rodrigo N. Calheiros",
+    "date": "2026-12",
+    "type": "Rivista",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 19.923306,
+    "score": 30.923306,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/tsg.2026.3692585",
+    "url": "https://doi.org/10.1109/tsg.2026.3692585",
+    "title": "Privacy-Preserving Generation Fraud Detection for Distributed Photovoltaic Systems: A Solar Irradiance-Fused Federated Learning Framework",
+    "venue": "IEEE Transactions on Smart Grid",
+    "publisher": "IEEE",
+    "authors": "Xiaolu Chen, Chenghao Huang, Yanru Zhang, Hao Wang",
+    "date": "2026-11",
+    "type": "Rivista",
+    "abstract": "The wide adoption of residential photovoltaic (PV) systems introduces new challenges for generation fraud detection (FD). Unlike traditional electricity theft detection, which focuses on electricity consumption-side behavior, PV generation fraud detection (PVG-FD) is complicated by the inherent intermittency and uncertainty of PV generation. The distributed nature of PV systems poses further challenges for centralized PVG-FD approaches due to scalability and privacy concerns. This paper develops a privacy-preserving distributed PVG-FD framework based on federated learning (FL). In this framework, a utility company manages multiple household communities, where each of which is equipped with a local detector. The framework integrates a novel detection model architecture with privacy-preserving global collaboration. Each community’s local model fuses PV generation and weather data via a co-attention mechanism to detect discrepancies critical for PVG-FD. The FL framework enables cross-community collaboration by aggregating model parameters and prototypes, leveraging global knowledge sharing with local refinement while preserving privacy. It also uses prototype alignment to address class imbalance by enhancing fraud sample representation. Extensive experiments on a real-world residential PV dataset validate the effectiveness of the developed method and demonstrate that it outperforms state-of-the-art FL methods across various scenarios. The results also show its scalability across varying community sizes and strong robustness to class imbalance.",
+    "tldr": "This paper develops a privacy-preserving distributed PVG-FD framework based on federated learning (FL), which outperforms state-of-the-art FL methods across various scenarios and shows its scalability across varying community sizes and strong robustness to class imbalance.",
+    "crossref_score": 17.079254,
+    "score": 28.079254,
+    "summary": {
+      "perche_importante": "La diffusione dei sistemi fotovoltaici (PV) residenziali crea un nuovo problema di frode sul lato della generazione, diverso dal furto di energia classico, che riguarda il consumo. Rilevarlo è difficile perché la produzione PV è intermittente e incerta. Inoltre la natura distribuita dei sistemi pone vincoli di scalabilità e privacy che rendono poco praticabili gli approcci centralizzati.",
+      "riassunto": "Gli autori propongono un framework distribuito di rilevamento delle frodi nella generazione PV (PVG-FD) basato su federated learning. Un'utility gestisce più comunità di abitazioni, ciascuna dotata di un detector locale. Ogni modello locale fonde dati di generazione PV e dati meteorologici tramite un meccanismo di co-attention, per individuare le discrepanze rilevanti per la frode. A livello globale il FL aggrega parametri del modello e prototipi, combinando condivisione della conoscenza globale e raffinamento locale con tutela della privacy. L'allineamento dei prototipi affronta lo sbilanciamento delle classi, rafforzando la rappresentazione dei campioni fraudolenti.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Dichiara che esperimenti estesi su un dataset reale di PV residenziali confermano l'efficacia del metodo, che supera i metodi FL allo stato dell'arte in vari scenari. Riferisce inoltre scalabilità al variare della dimensione delle comunità e forte robustezza allo sbilanciamento delle classi.",
+      "parole_chiave": [
+        "federated learning",
+        "photovoltaic generation fraud detection",
+        "co-attention",
+        "prototype alignment",
+        "privacy preservation"
+      ]
+    }
+  },
+  {
+    "doi": "10.1038/s41598-026-72478-y",
+    "url": "https://doi.org/10.1038/s41598-026-72478-y",
+    "title": "Multi-signal open-set intrusion detection and incremental learning for smart grid cybersecurity",
+    "venue": "Scientific Reports",
+    "publisher": "Springer",
+    "authors": "Syed Aun Ali Bukhari, Humayun Salahuddin, Muhammad Rafiq Mufti, et al.",
+    "date": "2026-11-24",
+    "type": "Rivista",
+    "abstract": "Smart grids depend on communication networks. This exposes them to attacks that were never seen during training. Most learning-based intrusion detection systems (IDSs) assume a closed set of attack classes and cannot adapt without full retraining. We present OSI-AE-CNN-GRU, a framework that couples autoencoder latent features and a CNN–GRU classifier with a seven-signal open-set score and prototype-guided incremental learning. Unknown traffic is ranked for analyst review and, once verified, folded into the model. On CICIDS2017, holding out Bot, PortScan, FTP-Patator and SSH-Patator in turn, the framework reaches open-set AUROC of 0.875, 0.885, 0.813 and 0.910 (mean 0.871), with area-under-precision–recall lifts of 3.7–6.2 times over chance. We also report a new diagnostic finding. Minimum distance to the nearest class prototype is anti-correlated with novelty in this latent space (validation AUROC 0.06 in all four rounds). Correcting its sign raises mean AUROC from 0.810 to 0.871. We show which novelty signals can be calibrated from a proxy class and which cannot. Single-stage adaptation reaches new-class F1 of 0.967–0.991 with forgetting of 0.070–0.090; after four sequential additions the model retains 92% of the joint-retraining bound. Ranking quality degrades gracefully under Gaussian noise and inference costs 0.09–0.11 ms per flow. At realistic prevalence (0.06–0.27%) the absolute recall at deployable alert budgets is low, which we quantify and state as the main limitation.",
+    "tldr": "",
+    "crossref_score": 12.247081,
+    "score": 37.247081,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Smart grids depend on communication networks. This exposes them to attacks that were never seen during training. Most learning-based intrusion detection systems (IDSs) assume a closed set of attack classes and cannot adapt without full retraining. We present OSI-AE-CNN-GRU, a framework that couples autoencoder latent features and a CNN–GRU classifier with a seven-signal open-set score and prototype-guided incremental learning. Unknown traffic is ranked for analyst review and, once verified, folded into the model. On CICIDS2017, holding out Bot, PortScan, FTP-Patator and SSH-Patator in turn, the framework reaches open-set AUROC of 0.875, 0.885, 0.813 and 0.910 (mean 0.871), with area-under-precision–recall lifts of 3.7–6.2 times over chance. We also report a new diagnostic finding. Minimum distance to the nearest class prototype is anti-correlated with novelty in this latent space (validation AUROC 0.06 in all four rounds). Correcting its sign raises mean AUROC from 0.810 to 0.871. We show which novelty signals can be calibrated from a proxy class and which cannot. Single-stage adaptation reaches new-class F1 of 0.967–0.991 with forgetting of 0.070–0.090; after four sequential additions the model retains 92% of the joint-retraining bound. Ranking quality degrades gracefully under Gaussian noise and inference costs 0.09–0.11 ms per flow. At realistic prevalence (0.06–0.27%) the absolute recall at deployable alert budgets is low, which we quantify and state as the main limitation.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  }
+]
