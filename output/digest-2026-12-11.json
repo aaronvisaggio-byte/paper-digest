@@ -1,0 +1,126 @@
+[
+  {
+    "doi": "10.1038/s41598-026-70386-9",
+    "url": "https://doi.org/10.1038/s41598-026-70386-9",
+    "title": "Fed fusion-IDS: a privacy-preserving federated intrusion detection system with multi-objective feature optimization and explainable deep learning",
+    "venue": "Scientific Reports",
+    "publisher": "Springer",
+    "authors": "Sheetal Reddy, S. V. N. Santhosh Kumar",
+    "date": "2026-09-16",
+    "type": "Rivista",
+    "abstract": "Network Intrusion Detection Systems (NIDS) are vital for protecting cybersecurity infrastructures. The existing intrusion detection methodologies that rely on centralization do not offer privacy protection, cannot protect from zero-day attacks, and lack transparency needed to comply with modern cybersecurity policies. In this work, we present FedFusion-IDS, a new privacy-preserving federated framework for intrusion detection. It is based on federated learning, multi-objective feature selection with NSGA-II and SHAP second-level filter, hybrid deep learning architecture with CNN, BiLSTM, and Attention mechanisms, explainability through SHAP and LIME, and zero-day anomalies detection. We perform a thorough evaluation of FedFusion-IDS on the modern TON_IoT dataset with 10 federated clients for 20 communication rounds. During the multi-objective optimization phase, a Pareto-optimal feature subset is selected to decrease dimensionality while retaining important traffic information. The local clients train a CNN-BiLSTM-Attention model with 962,181 parameters, and parameter aggregation is done with conventional FedAvg and F1-weighted adaptive aggregation techniques. From the experiments performed using TON_IoT dataset, global detection accuracy was found to be 66.26%, F1-score was calculated as 0.6524, and ROC-AUC value exceeds 0.99 for all primary attacks (Normal: 0.999, Backdoor: 1.000, DDoS: 0.997, DoS: 0.700, Password.Dual SHAP and LIME explainability mechanisms deliver fine-grained global feature rankings and instance-level explanations, ensuring compliance with legal transparency requirements such as GDPR Article 22 and the EU AI Act. Furthermore, zero-day anomaly detection simulations confirm that FedFusion-IDS effectively identifies out-of-distribution threats without prior signature training. Together, these results provide a practical blueprint for deploying privacy-preserving, explainable intrusion detection across distributed IoT networks.",
+    "tldr": "",
+    "crossref_score": 18.447157,
+    "score": 49.447157000000004,
+    "summary": {
+      "perche_importante": "I NIDS centralizzati non garantiscono la privacy dei dati di traffico, faticano contro gli attacchi zero-day e non offrono la trasparenza richiesta dalle normative moderne. Il tema riguarda soprattutto le reti IoT distribuite, dove la condivisione di dati grezzi è problematica e la spiegabilità delle decisioni è un requisito di conformità (GDPR art. 22, EU AI Act).",
+      "riassunto": "Gli autori propongono FedFusion-IDS, un framework federato per l'intrusion detection che integra più componenti. La selezione delle feature è multi-obiettivo con NSGA-II, per ottenere un sottoinsieme Pareto-ottimale, seguita da un secondo filtro basato su SHAP. Ogni client addestra localmente un modello ibrido CNN-BiLSTM-Attention da 962.181 parametri. L'aggregazione usa sia FedAvg classico sia un'aggregazione adattiva pesata per F1. La spiegabilità è affidata a SHAP e LIME, e il sistema include il rilevamento di anomalie zero-day. La valutazione usa il dataset TON_IoT con 10 client federati e 20 round di comunicazione.",
+      "risultati": "Sul TON_IoT l'accuratezza globale è del 66,26% e l'F1-score di 0,6524. L'abstract dichiara una ROC-AUC superiore a 0,99 per gli attacchi principali (Normal 0,999, Backdoor 1,000, DDoS 0,997), ma indica per DoS 0,700, un valore incoerente con quell'affermazione, e il testo relativo a Password è troncato. Le simulazioni zero-day, secondo gli autori, mostrano che il sistema identifica minacce fuori distribuzione senza addestramento su firme, ma non vengono riportate cifre per questo punto.",
+      "parole_chiave": [
+        "federated learning",
+        "intrusion detection",
+        "explainable AI",
+        "NSGA-II feature selection",
+        "zero-day detection"
+      ]
+    }
+  },
+  {
+    "doi": "10.1007/s13748-026-00473-5",
+    "url": "https://doi.org/10.1007/s13748-026-00473-5",
+    "title": "Machine intelligence approaches for preventing adversarial malware attacks in intrusion detection systems: A systematic review",
+    "venue": "Progress in Artificial Intelligence",
+    "publisher": "Springer",
+    "authors": "Víctor Manuel González-Gorrín, Josep Prieto-Blázquez",
+    "date": "2026-08-27",
+    "type": "Rivista",
+    "abstract": "In academia, the epistemology of Adversarial Malware Attacks ( AMAs ) in the context of an Intrusion Detection System ( IDS ) has not been fully grasped. Using Machine Intelligence ( MI ), many attempts have been made to reproduce modeling techniques and methods within IDSs that can properly track, trace, and prevent AMAs from reappearing. However, there seems to be a lack of comprehensive and cohesive literature reviews in this area on which existing scholars can rely to pursue future research and broaden the field of Information Security and Networks ( ISN ) research. Motivated by the absence of a universal IDSs framework, termed a ’one-stop shop,’ this systematic review hopes to serve the research community by aligning thinking and firmly consolidating the historical knowledge and progress made in MI approaches, thereby providing a better understanding of AMAs, including their prevention and the implementation of viable and efficient IDSs. No other systematic review of this kind has yet been produced. Starting with nearly 1,000 papers and applying rigorous analysis, this study covers 132 research papers in multiple bibliographic databases since January 2020, highlighting studies on IDSs deployed for AMA detection and classification using MI learning techniques such as Machine Learning ( ML ) and Deep Learning ( DL ); methods involving feature extraction; studies discussing static, dynamic, memory, and hybrid feature analysis; and finally, studies providing experimental results and accuracy metrics from these IDSs. Throughout this comprehensive review, the emphasis is placed on highlighting the differences, strengths, and shortcomings from each MI-IDS approach, as well as providing discussions and suggestions for further exploration in future research. Following the PRISMA protocol, this systematic literature review (SLR) provides a rigorous, transparent, and reproducible foundation for knowledge by synthesizing all available evidence on IDSs over recent years.",
+    "tldr": "",
+    "crossref_score": 11.856097,
+    "score": 36.856097,
+    "summary": {
+      "perche_importante": "Gli attacchi malware avversari (AMA) mirano a eludere gli IDS basati su apprendimento automatico, ma secondo gli autori la loro epistemologia non è ancora pienamente compresa in ambito accademico. Manca inoltre una rassegna sistematica e coesa che consolidi le conoscenze sugli approcci di Machine Intelligence per rilevare e prevenire gli AMA. Una sintesi di questo tipo può orientare la ricerca futura in Information Security and Networks e la progettazione di IDS efficaci.",
+      "riassunto": "Il lavoro è una revisione sistematica della letteratura (SLR) condotta seguendo il protocollo PRISMA, per garantire trasparenza e riproducibilità. Partendo da quasi 1.000 articoli, gli autori ne selezionano 132 provenienti da più database bibliografici e pubblicati da gennaio 2020. Gli studi considerati riguardano IDS per il rilevamento e la classificazione degli AMA tramite tecniche di ML e DL, metodi di estrazione delle feature (analisi statica, dinamica, di memoria e ibrida) e lavori che riportano risultati sperimentali e metriche di accuratezza. Per ogni approccio MI-IDS vengono confrontate differenze, punti di forza e limiti.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è una sintesi di 132 studi selezionati da circa 1.000 candidati, presentata come la prima revisione sistematica di questo tipo. Include inoltre la discussione dei limiti degli approcci esistenti e suggerimenti per ricerche future, nell'ottica di un framework IDS universale (\"one-stop shop\").",
+      "parole_chiave": [
+        "adversarial malware attacks",
+        "intrusion detection systems",
+        "machine learning",
+        "deep learning",
+        "systematic literature review"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/epec70149.2026.11816868",
+    "url": "https://doi.org/10.1109/epec70149.2026.11816868",
+    "title": "Federated Learning for Privacy-Preserving Monitoring in Distribution Networks",
+    "venue": "2026 IEEE Electrical Power and Energy Conference (EPEC)",
+    "publisher": "IEEE",
+    "authors": "Mehrnaz Ahmadi, Hamed Aly",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "Converter-dominated distribution networks require privacy-preserving analytics for fast event classification. These events include voltage disturbances, harmonics, switching transients, sensor anomalies, phase-locked-loop perturbations, while local waveform data remain private. This paper proposes a personalized federated learning framework for privacy-preserving event classification in inverter-rich distribution networks. Each grid-edge client extracts physics-informed features from local three-phase voltage and current windows without sharing raw data. The model combines shared softmax parameters with private client-calibration vectors to address non-independent and non-identically distributed feeder conditions. Norm clipping and Gaussian update perturbation reduce update leakage. A Simulink Simscape Electrical setup with 20 clients, 2800 training windows, and 1200 test windows is used for evaluation. FedAvg achieved 93.92% accuracy and 0.938 macro-F1, while the proposed method achieved 95.33% accuracy and 0.953 macro-F1. With privacy noise, it retained 95.00% accuracy and 0.949 macro-F1 while avoiding centralized raw waveform transfer.",
+    "tldr": "",
+    "crossref_score": 21.181929,
+    "score": 27.181929,
+    "summary": {
+      "perche_importante": "Le reti di distribuzione con forte presenza di convertitori e inverter richiedono una classificazione rapida degli eventi (disturbi di tensione, armoniche, transitori di commutazione, anomalie dei sensori, perturbazioni del PLL), ma le forme d'onda locali sono dati sensibili che non si vogliono centralizzare. Conciliare monitoraggio accurato e privacy è quindi un requisito pratico per l'analisi al grid edge. Le condizioni dei feeder sono inoltre eterogenee (dati non IID), e questo mette in difficoltà gli approcci federati standard.",
+      "riassunto": "Il lavoro propone un framework di federated learning personalizzato per la classificazione di eventi in reti di distribuzione ricche di inverter. Ogni client al grid edge estrae feature informate dalla fisica da finestre locali di tensione e corrente trifase, senza condividere i dati grezzi. Il modello combina parametri softmax condivisi con vettori di calibrazione privati per client, per gestire la distribuzione non IID tra feeder. Per ridurre la fuga di informazioni dagli aggiornamenti si usano norm clipping e perturbazione gaussiana. La valutazione è svolta in un setup Simulink Simscape Electrical.",
+      "risultati": "Con 20 client, 2800 finestre di training e 1200 di test, FedAvg raggiunge 93,92% di accuratezza e 0,938 di macro-F1, mentre il metodo proposto arriva a 95,33% e 0,953. Con il rumore per la privacy il metodo mantiene 95,00% di accuratezza e 0,949 di macro-F1, evitando il trasferimento centralizzato delle forme d'onda grezze. I risultati si basano su dati simulati.",
+      "parole_chiave": [
+        "federated learning",
+        "privacy-preserving analytics",
+        "distribution networks",
+        "event classification",
+        "non-IID data"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/milcom67113.2026.11820154",
+    "url": "https://doi.org/10.1109/milcom67113.2026.11820154",
+    "title": "Privacy-Preserving Federated Learning via Continual Distillation for Vehicular Networks",
+    "venue": "MILCOM 2026 - 2026 IEEE Military Communications Conference (MILCOM)",
+    "publisher": "IEEE",
+    "authors": "Tiange Xie, Feng Liu",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 21.117079,
+    "score": 27.117079,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1038/s41598-026-70907-6",
+    "url": "https://doi.org/10.1038/s41598-026-70907-6",
+    "title": "Graph neural network-based tail-risk pricing for cyber insurance against cyber-physical attacks in power systems",
+    "venue": "Scientific Reports",
+    "publisher": "Springer",
+    "authors": "Mohannad Alhazmi, Olivia P. Li",
+    "date": "2026-09-17",
+    "type": "Rivista",
+    "abstract": "Cyber insurance transfers the residual cyber risk that remains after technical controls are installed, yet conventional pricing models rarely condition losses on grid topology, operating state, communication dependencies, and physical consequences. We develop a graph neural network (GNN) framework for pricing false-data-injection, denial-of-service, relay-spoofing, and coordinated cyber-physical attacks in power systems. The study-specific contribution combines four elements: paired attack and no-attack consequence simulation; an attributed spatio-temporal graph model for the conditional claim distribution; explicit expected-loss, value-at-risk, conditional-value-at-risk, uncertainty, and capital loadings; and a safety-screened investment policy that links verified controls to premium reductions. The evaluation uses the public one-minute false-data-injection records and network data for the IEEE 30-bus and IEEE 118-bus systems, together with simulated communication and relay attacks. Monetary outcomes are reported in 2026 US dollars. The spatio-temporal GNN reduces the relative VaR95 and CVaR95 errors to 10% and 13%, respectively. Its tail-risk premium produces a 102% loss ratio against a 100% adequacy target. Coupling pricing with safe reinforcement learning lowers expected energy not served under coordinated attacks from 85 to 38 MWh per year. These results show how topology-conditioned cyber-physical losses can support auditable insurance prices and preventive investment decisions.",
+    "tldr": "",
+    "crossref_score": 10.394003,
+    "score": 35.394003,
+    "summary": {
+      "perche_importante": "L'assicurazione cyber trasferisce il rischio residuo che permane dopo l'adozione dei controlli tecnici, ma i modelli di pricing tradizionali raramente condizionano le perdite su topologia di rete, stato operativo, dipendenze di comunicazione e conseguenze fisiche. Per i sistemi elettrici questa lacuna è rilevante, perché gli attacchi cyber-fisici producono perdite a coda pesante che dipendono dalla struttura della rete. Premi basati su queste perdite, e verificabili, possono guidare anche le decisioni di investimento in prevenzione.",
+      "riassunto": "Gli autori sviluppano un framework basato su graph neural network (GNN) per prezzare attacchi di false data injection, denial-of-service, relay spoofing e attacchi cyber-fisici coordinati nei sistemi di potenza. Il metodo combina quattro elementi: simulazione accoppiata delle conseguenze con e senza attacco, un modello a grafo spazio-temporale con attributi per la distribuzione condizionata dei sinistri, componenti esplicite di perdita attesa, VaR, CVaR, incertezza e caricamento di capitale, e una politica di investimento filtrata per la sicurezza che collega i controlli verificati a riduzioni di premio. La valutazione usa i record pubblici a un minuto di false data injection e i dati di rete dei sistemi IEEE 30-bus e IEEE 118-bus, integrati da attacchi simulati alle comunicazioni e ai relè. Gli esiti monetari sono espressi in dollari USA 2026.",
+      "risultati": "La GNN spazio-temporale riduce gli errori relativi su VaR95 e CVaR95 rispettivamente al 10% e al 13%. Il premio basato sul rischio di coda ottiene un loss ratio del 102% rispetto a un obiettivo di adeguatezza del 100%. Combinando il pricing con il reinforcement learning sicuro, l'energia attesa non fornita sotto attacchi coordinati scende da 85 a 38 MWh all'anno.",
+      "parole_chiave": [
+        "cyber insurance",
+        "graph neural network",
+        "tail-risk pricing",
+        "cyber-physical attacks",
+        "safe reinforcement learning"
+      ]
+    }
+  }
+]
