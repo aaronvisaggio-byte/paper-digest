@@ -1,0 +1,120 @@
+[
+  {
+    "doi": "10.1007/s10791-026-10900-9",
+    "url": "https://doi.org/10.1007/s10791-026-10900-9",
+    "title": "A federated stacked LSTM framework for intrusion detection in IOT network infrastructure",
+    "venue": "Discover Computing",
+    "publisher": "Springer",
+    "authors": "Karthic Sundaram, Senthil Prakash P.N, Kamaraj Kanagaraj",
+    "date": "2026-12-11",
+    "type": "Rivista",
+    "abstract": "The exponential development of connectivity among gadgets has created a dramatic increase in vulnerabilities of modern cyber physical infrastructures, thus turning distributed networks into easy targets for sophisticated threats and multi-stage exploitation attacks. Conventionally, network traffic from various sources is collected to one central point to be used for model training in centralized learning frameworks. Although these methods are good at achieving high detection accuracy, they have major drawbacks such as privacy issues, high communication overhead, restricted scalability in geographically distributed environments. Federated learning (FL) is an emerging scheme for training models in the edge devices and preserving data at their end. On the other hand, current federated intrusion detection systems may face problems such as unstable convergence and significantly lowered performance as a result of heterogeneous and non-identical data distributions across IoT devices. A federated deep learning model (FedLSTM) is introduced that integrates a stacked LSTM architecture with FedProx optimization method for effective identification of attacks. The combination of multiple LSTM layers enables the extraction of the temporal patterns in the network data traffic, thus allowing the identification of sophisticated and multi-stage cyber-attacks. The FedProx aggregation procedure adds a proximal regularization term that stabilizes client updates and diminishes the effects of statistical heterogeneity in federated training. The FedLSTM approach is evaluated with the UNSW-NB15 and CICIoT23 datasets for binary class attack detection. The findings prove that the FedLSTM model reaches an accuracy of 97.63% and 97.85% for UNSW-NB15 and CICIoT23 dataset respectively. Moreover, the proposed approach was compared with different federated aggregation methods such as FedAvg, FedMA, FedAdam, FedYogi and FedProx. The FedProx based aggregation framework enhances detection accuracy by up to 4.62% and F1 score by 3.68%.",
+    "tldr": "",
+    "crossref_score": 18.74963,
+    "score": 46.749629999999996,
+    "summary": {
+      "perche_importante": "La crescente interconnessione dei dispositivi IoT amplia la superficie d'attacco delle infrastrutture ciber-fisiche e rende le reti distribuite bersagli di minacce sofisticate e attacchi multi-stadio. Gli IDS centralizzati raggiungono un'alta accuratezza, ma pongono problemi di privacy, overhead di comunicazione e scalabilità in ambienti geograficamente distribuiti. Il federated learning risolve in parte questi limiti, ma gli IDS federati attuali soffrono di convergenza instabile e di cali di prestazioni quando i dati dei dispositivi sono eterogenei e non IID.",
+      "riassunto": "Gli autori propongono FedLSTM, un modello di deep learning federato che combina un'architettura LSTM a più livelli (stacked) con l'ottimizzazione FedProx. I livelli LSTM sovrapposti estraggono i pattern temporali del traffico di rete, utili per riconoscere attacchi sofisticati e multi-stadio. FedProx aggiunge un termine di regolarizzazione prossimale che stabilizza gli aggiornamenti dei client e riduce l'effetto dell'eterogeneità statistica nell'addestramento federato. Il sistema è valutato sui dataset UNSW-NB15 e CICIoT23 per la rilevazione binaria degli attacchi e confrontato con altri metodi di aggregazione federata: FedAvg, FedMA, FedAdam, FedYogi e FedProx.",
+      "risultati": "FedLSTM raggiunge un'accuratezza del 97,63% su UNSW-NB15 e del 97,85% su CICIoT23. Rispetto agli altri metodi di aggregazione federata confrontati, l'aggregazione basata su FedProx migliora l'accuratezza fino al 4,62% e l'F1-score fino al 3,68%. L'abstract non specifica le condizioni sperimentali (ad esempio il livello di eterogeneità dei dati) né se i miglioramenti siano relativi o assoluti.",
+      "parole_chiave": [
+        "federated learning",
+        "intrusion detection",
+        "stacked LSTM",
+        "FedProx",
+        "IoT security"
+      ]
+    }
+  },
+  {
+    "doi": "10.1186/s12982-026-03391-y",
+    "url": "https://doi.org/10.1186/s12982-026-03391-y",
+    "title": "Leveraging machine learning (ML) and artificial intelligence (AI) to advance public health services",
+    "venue": "Discover Public Health",
+    "publisher": "Springer",
+    "authors": "Odero Collince Omondi, James Nyabuga Nyariki",
+    "date": "2026-12-11",
+    "type": "Rivista",
+    "abstract": "Artificial intelligence (AI) such as Machine learning (ML) and Deep Learning have enabled development of sophisticated narrow AI and Natural language processing (NLP) that are critical for making decision in many sectors including public health. ML applications including image recognition, medical diagnosis, product recommendations, fraud detection, language translation, and virtual assistant among others have made AI integration globally [1–3]. The study conducted a narrative review to examine how AI and ML can support preventive public-health functions, especially environmental inspections and epidemic surveillance. Research approach involved review of existing literature retrieved from PubMed and Science Direct and synthesizing recent developments in the use of AI in the enhancement of public health services. In essence, the research strategy included narrative review of articles published in recent years (2018 to 2024). Research articles on cybersecurity, artificial intelligence (AI) and healthcare that have been published in different databases such as PubMed and Science Direct were obtained and reviewed. The contextual role of ML and AI is discussed to establish their relevance to improving public health services in domains such as inspection, checklist development, inspection report writing, and premise compliance with statutory notices among premise owners. The findings reports wide-ranging applications (risk prediction, pollution control, and disaster management) and highlights cybersecurity, ethics, and workforce skills as adoption barriers. Public health profession can resolve the challenges using AI that has been transforming the sector. It is imperative that tailored AI tools and stronger collaboration between developers and public-health officers are needed to close the implementation gap.",
+    "tldr": "",
+    "crossref_score": 9.654285,
+    "score": 37.654285,
+    "summary": {
+      "perche_importante": "L'integrazione di AI e ML nei servizi di sanità pubblica è un tema rilevante perché queste tecnologie supportano decisioni in funzioni preventive come le ispezioni ambientali e la sorveglianza epidemica. L'abstract segnala però barriere all'adozione, tra cui cybersecurity, etica e competenze della forza lavoro. Esiste quindi un divario di implementazione tra gli strumenti disponibili e il loro uso effettivo da parte degli operatori di sanità pubblica.",
+      "riassunto": "Lo studio è una revisione narrativa della letteratura sull'uso di AI e ML a supporto di funzioni preventive di sanità pubblica, in particolare ispezioni ambientali e sorveglianza epidemica. Gli articoli, pubblicati tra il 2018 e il 2024, sono stati recuperati da PubMed e Science Direct e sintetizzati qualitativamente. L'abstract indica che la ricerca ha considerato anche lavori su cybersecurity, AI e sanità. Il ruolo di ML e AI viene discusso in ambiti come ispezioni, sviluppo di checklist, redazione di rapporti ispettivi e conformità dei proprietari dei locali alle notifiche di legge.",
+      "risultati": "L'abstract non riporta risultati quantitativi. La revisione segnala un'ampia gamma di applicazioni (previsione del rischio, controllo dell'inquinamento, gestione dei disastri) e identifica cybersecurity, etica e competenze della forza lavoro come ostacoli all'adozione. Gli autori concludono che servono strumenti di AI su misura e una collaborazione più stretta tra sviluppatori e operatori di sanità pubblica per colmare il divario di implementazione.",
+      "parole_chiave": [
+        "artificial intelligence",
+        "machine learning",
+        "public health",
+        "epidemic surveillance",
+        "cybersecurity"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/vcris72801.2026.11818133",
+    "url": "https://doi.org/10.1109/vcris72801.2026.11818133",
+    "title": "Hybrid Quantum-Classical Convolutional Neural Network for IoT Intrusion Detection",
+    "venue": "2026 3rd International Conference On Cryptography And Information Security (VCRIS)",
+    "publisher": "IEEE",
+    "authors": "Trong Binh Hoang, Manh Tuan Pham, Quoc Viet Pham, et al.",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 21.070328,
+    "score": 30.070328,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/vcris72801.2026.11818180",
+    "url": "https://doi.org/10.1109/vcris72801.2026.11818180",
+    "title": "Adversarial Robustness of Machine Learning Classifiers for Phishing URL Detection: A Comparative Study with SHAP-Based Explainability",
+    "venue": "2026 3rd International Conference On Cryptography And Information Security (VCRIS)",
+    "publisher": "IEEE",
+    "authors": "Minh Thanh Pham",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 14.58406,
+    "score": 29.58406,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1145/3843202",
+    "url": "https://doi.org/10.1145/3843202",
+    "title": "A Survey on Clustered Federated Learning: Taxonomy, Analysis and Applications",
+    "venue": "ACM Computing Surveys",
+    "publisher": "ACM",
+    "authors": "Michael Ben Ali, Omar El Rifai, Imen Megdiche, et al.",
+    "date": "2026-09-26",
+    "type": "Rivista",
+    "abstract": "As Federated Learning (FL) expands, the challenge of non-independent and identically distributed (non-IID) data becomes critical. Clustered Federated Learning (CFL) addresses this by training multiple specialized models, each representing a group of clients with similar data distributions. However, the term “CFL” has increasingly been applied to operational strategies unrelated to data heterogeneity, creating significant ambiguity. This survey provides a systematic review of the CFL literature and introduces a principled taxonomy that classifies algorithms into Server-side, Client-side, and Metadata-based approaches. Our analysis reveals a distinct dichotomy: while theoretical research prioritizes privacy-preserving Server/Client-side methods, applied papers overwhelmingly favor Metadata-based approaches, prioritizing efficiency over privacy. Furthermore, we explicitly distinguish “Core CFL” (grouping clients for non-IID data) from “Clustered X FL” (operational variants for system heterogeneity). Finally, we outline lessons learned and future directions to bridge the gap between theoretical privacy and practical efficiency.",
+    "tldr": "",
+    "crossref_score": 11.345243,
+    "score": 24.345243,
+    "summary": {
+      "perche_importante": "Con la diffusione del Federated Learning, i dati non-IID tra i client sono una delle sfide principali, perché degradano le prestazioni di un singolo modello globale. Il Clustered Federated Learning (CFL) risponde addestrando più modelli specializzati, uno per ciascun gruppo di client con distribuzioni simili. Il termine \"CFL\" viene però usato anche per strategie operative che nulla hanno a che vedere con l'eterogeneità dei dati, e questa ambiguità ostacola la comparazione e la sistematizzazione della letteratura.",
+      "riassunto": "Gli autori conducono una revisione sistematica della letteratura sul CFL. Propongono una tassonomia che classifica gli algoritmi in tre categorie: approcci Server-side, Client-side e Metadata-based. Distinguono inoltre in modo esplicito il \"Core CFL\", cioè il raggruppamento di client per gestire dati non-IID, dal \"Clustered X FL\", cioè le varianti operative pensate per l'eterogeneità di sistema. Su questa base analizzano come ricerca teorica e ricerca applicata si collocano rispetto alle categorie.",
+      "risultati": "L'abstract non riporta risultati quantitativi. L'analisi evidenzia una dicotomia: la ricerca teorica privilegia metodi Server/Client-side che preservano la privacy, mentre i lavori applicati favoriscono in larga maggioranza approcci Metadata-based, che danno priorità all'efficienza rispetto alla privacy. Il contributo dichiarato comprende la tassonomia, la distinzione tra Core CFL e Clustered X FL, e un insieme di lezioni apprese e direzioni future per colmare il divario tra privacy teorica ed efficienza pratica.",
+      "parole_chiave": [
+        "Clustered Federated Learning",
+        "non-IID data",
+        "taxonomy",
+        "privacy-preserving learning",
+        "survey"
+      ]
+    }
+  }
+]
