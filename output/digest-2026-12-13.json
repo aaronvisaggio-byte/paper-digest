@@ -1,0 +1,126 @@
+[
+  {
+    "doi": "10.1057/s41261-026-00377-3",
+    "url": "https://doi.org/10.1057/s41261-026-00377-3",
+    "title": "Bridging innovation and regulation: artificial intelligence-based cybersecurity challenges and mitigation strategies in Pakistan’s banking sector",
+    "venue": "Journal of Banking Regulation",
+    "publisher": "Springer",
+    "authors": "Adeel Ali, Mansour Nasar Alraja, Monika Foster, Mahmood Hussain Shah",
+    "date": "2026-12-12",
+    "type": "Rivista",
+    "abstract": "The use of artificial intelligence (AI) could improve cybersecurity for the banking sector. But adoption remains difficult in highly regulated environments. There is a lack of literature explaining why regulatory barriers persist and how they impact organisations’ governance when adopting AI-enabled cybersecurity solutions, particularly in developing economies. This study addresses this gap through institutional theory, IT governance, and regulatory compliance/enforcement. Interviews were conducted with 25 cybersecurity professionals at 15 banks in Pakistan; thematic analysis was performed using NVivo 15. The study finds that regulatory challenges are embedded in a broader governance and institutional context marked by regulatory ambiguity, political influence, weak communication, and limited managerial alignment. These conditions constrain AI implementation despite its strategic value. The study also identifies enabling mechanisms, including clearer regulation, stronger governance structures, better coordination between regulators and banks, and proactive managerial support. The findings contribute to research on AI governance, technology adoption, and digital transformation.",
+    "tldr": "",
+    "crossref_score": 16.598616,
+    "score": 38.598616,
+    "summary": {
+      "perche_importante": "L'intelligenza artificiale può rafforzare la cybersecurity bancaria, ma la sua adozione resta difficile in ambienti fortemente regolamentati. La letteratura spiega poco perché le barriere normative persistano e come incidano sulla governance delle organizzazioni che adottano soluzioni di sicurezza basate su AI, in particolare nelle economie in via di sviluppo. Colmare questa lacuna ha un impatto pratico per regolatori e banche, e un impatto scientifico sugli studi di AI governance e adozione tecnologica.",
+      "riassunto": "Lo studio è qualitativo e si basa su interviste a 25 professionisti della cybersecurity di 15 banche pakistane. I dati sono stati analizzati con analisi tematica tramite NVivo 15. Il quadro teorico combina teoria istituzionale, IT governance e compliance/enforcement normativa. L'obiettivo è collocare le sfide regolatorie nel più ampio contesto di governance e istituzioni in cui operano le banche.",
+      "risultati": "Le sfide regolatorie risultano inserite in un contesto di governance e istituzionale caratterizzato da ambiguità normativa, influenza politica, comunicazione debole e scarso allineamento manageriale, che limitano l'implementazione dell'AI nonostante il suo valore strategico. Lo studio individua anche meccanismi abilitanti: regolamentazione più chiara, strutture di governance più solide, migliore coordinamento tra regolatori e banche e supporto proattivo del management. L'abstract non riporta risultati quantitativi oltre alle dimensioni del campione (25 intervistati, 15 banche); il contributo dichiarato riguarda la ricerca su AI governance, adozione tecnologica e trasformazione digitale.",
+      "parole_chiave": [
+        "AI-enabled cybersecurity",
+        "banking sector",
+        "regulatory compliance",
+        "IT governance",
+        "institutional theory"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3862902",
+    "url": "https://doi.org/10.1145/3862902",
+    "title": "From Discovery to Defense and Attack: Understanding the Commonality of Adversarial Examples",
+    "venue": "ACM Transactions on Sensor Networks",
+    "publisher": "ACM",
+    "authors": "Hongtai Lv, Ruiwen He, Xinyan Zhou, et al.",
+    "date": "2026-12-12",
+    "type": "Rivista",
+    "abstract": "Speech recognition systems convert audio into text using deep learning models, yet they remain highly vulnerable to adversarial example (AE) attacks, in which imperceptible perturbations can induce incorrect transcriptions. Rather than merely characterizing such adversarial phenomena, this work leverages the phonetic properties underlying adversarial audio to strengthen automatic speech recognition (ASR) robustness and improve attack stealthiness. We present a property-guided adversarial framework that translates phonetic observations into practical defense and attack strategies. Through a large-scale analysis of 612,000 acoustic–statistical feature vectors extracted from 2,400 audio samples, we identify and utilize four fundamental properties—filling energy gap, speech-like morphology, disordered signal, and abnormal linguistic pattern—to construct a unified property-based security framework. Specifically, we develop a property-guided detector that achieves an average detection accuracy of 91.0% across seven adversarial attacks, as well as a Naturalness Score–driven attack generator that produces adversarial examples with substantially improved perceptual naturalness. Experimental results demonstrate that the proposed detector generalizes across diverse adversarial attacks, while user studies confirm that the generated adversarial examples are more natural-sounding and less perceptible. Together, these findings demonstrate the effectiveness of leveraging phonetic properties to advance adversarial audio defense and attack research.",
+    "tldr": "",
+    "crossref_score": 14.61893,
+    "score": 36.61893,
+    "summary": {
+      "perche_importante": "I sistemi di riconoscimento vocale (ASR) basati su deep learning sono vulnerabili ad adversarial example audio, cioè perturbazioni impercettibili che inducono trascrizioni errate. Questo rappresenta un rischio concreto per le applicazioni che dipendono dai comandi vocali. Lo studio non si limita a descrivere il fenomeno, ma ne sfrutta le proprietà fonetiche per migliorare sia la difesa sia la furtività degli attacchi.",
+      "riassunto": "Gli autori propongono un framework adversarial guidato da proprietà, che traduce osservazioni di natura fonetica in strategie pratiche di difesa e di attacco. Partono da un'analisi su larga scala di 612.000 vettori di feature acustico-statistiche estratti da 2.400 campioni audio. Da questa analisi individuano quattro proprietà fondamentali degli adversarial example: riempimento del gap energetico (filling energy gap), morfologia simile al parlato (speech-like morphology), segnale disordinato (disordered signal) e pattern linguistico anomalo (abnormal linguistic pattern). Su queste proprietà costruiscono un framework di sicurezza unificato, con un rilevatore guidato dalle proprietà e un generatore di attacchi guidato da un Naturalness Score.",
+      "risultati": "Il rilevatore raggiunge un'accuratezza media di rilevamento del 91,0% su sette attacchi adversarial diversi, e secondo gli autori generalizza bene tra attacchi differenti. Il generatore guidato dal Naturalness Score produce adversarial example con una naturalezza percettiva sensibilmente migliore. Gli studi con utenti confermano che questi esempi risultano più naturali e meno percepibili. L'abstract non fornisce altre cifre sul grado di miglioramento della naturalezza.",
+      "parole_chiave": [
+        "adversarial examples",
+        "automatic speech recognition",
+        "adversarial audio detection",
+        "phonetic properties",
+        "stealthy attacks"
+      ]
+    }
+  },
+  {
+    "doi": "10.1007/s44163-026-02045-x",
+    "url": "https://doi.org/10.1007/s44163-026-02045-x",
+    "title": "Trustworthy and privacy-preserving decentralized federated learning with multi-layer defense for secure collaborative AI",
+    "venue": "Discover Artificial Intelligence",
+    "publisher": "Springer",
+    "authors": "Durga Sivan, Uma Maheshwari Shanmugam, Sachnev Vasily, Mohan Sellappa Gounder",
+    "date": "2026-09-04",
+    "type": "Rivista",
+    "abstract": "Decentralized Federated Learning (DFL) enables collaborative artificial intelligence model training without centralizing sensitive data, making it suitable for privacy-critical and distributed intelligent systems such as healthcare, Industrial IoT, and smart digital infrastructure. Despite its advantages, DFL remains vulnerable to privacy leakage through shared model updates and to model poisoning and backdoor attacks that compromise system reliability, robustness, and trustworthiness. Existing defense mechanisms primarily address either privacy preservation or poisoning robustness independently and often exhibit limited effectiveness under adaptive or high-ratio adversarial settings. This work proposes a trustworthy and privacy-preserving decentralized federated learning framework that jointly addresses these challenges through two integrated components: (i) a hybrid privacy mechanism based on public dataset pretraining followed by differentially private fine-tuning, and (ii) a multi-layer model defense architecture designed to mitigate poisoning and backdoor attacks across decentralized peer-to-peer environments. The framework integrates local data sanitization, peer-side model verification, robust trimmed-mean aggregation, and runtime inference protection to provide defense-in-depth across both training-time and inference-time attack surfaces. An adversary model and operational assumptions are formally defined, and the framework is evaluated under strong adversarial conditions, including a 20% poisoning ratio. Experimental results demonstrate consistent robustness improvements over a vanilla DFL baseline. While the baseline model achieves a clean accuracy of 83.10%, the proposed framework improves clean performance to 86.12%. Under adversarial conditions, accuracy improves from 37.71% to 53.88% for Fast Gradient Sign Method (FGSM) attacks, from 21.75% to 46.40% for Projected Gradient Descent (PGD) attacks, and from 40.62% to 67.35% for Carlini–Wagner (CW) attacks. For backdoor-based poisoning attacks such as BadNets and Blended attacks, the defense pipeline restores model accuracy to above 86% while maintaining stable benign performance. These findings demonstrate that the proposed framework provides an effective balance between privacy preservation, adversarial robustness, and trustworthy decentralized collaborative learning for secure AI-driven systems.",
+    "tldr": "These findings demonstrate that the proposed framework provides an effective balance between privacy preservation, adversarial robustness, and trustworthy decentralized collaborative learning for secure AI-driven systems.",
+    "crossref_score": 18.266161,
+    "score": 32.266161,
+    "summary": {
+      "perche_importante": "Il Decentralized Federated Learning (DFL) permette di addestrare modelli in modo collaborativo senza centralizzare dati sensibili, ed è quindi adatto ad ambiti critici come sanità, Industrial IoT e infrastrutture digitali intelligenti. Resta però esposto alla fuga di informazioni dagli aggiornamenti condivisi e ad attacchi di model poisoning e backdoor che minano affidabilità e robustezza. Le difese esistenti trattano di solito privacy e robustezza al poisoning separatamente e sono poco efficaci con avversari adattivi o con alte percentuali di nodi malevoli.",
+      "riassunto": "Il lavoro propone un framework di DFL affidabile e a tutela della privacy, che affronta insieme privacy e poisoning. Il primo componente è un meccanismo di privacy ibrido: pretraining su un dataset pubblico seguito da fine-tuning con privacy differenziale. Il secondo è un'architettura di difesa multilivello per ambienti peer-to-peer, che integra sanitizzazione locale dei dati, verifica dei modelli lato peer, aggregazione robusta con trimmed-mean e protezione del modello a runtime in fase di inferenza. L'approccio mira alla difesa in profondità su superfici d'attacco sia di training sia di inferenza, con un modello di avversario e ipotesi operative definiti formalmente.",
+      "risultati": "In condizioni avverse, incluso un tasso di poisoning del 20%, il framework supera la baseline DFL standard. L'accuratezza su dati puliti sale dall'83,10% all'86,12%. Sotto attacchi avversari l'accuratezza passa dal 37,71% al 53,88% con FGSM, dal 21,75% al 46,40% con PGD e dal 40,62% al 67,35% con Carlini–Wagner. Contro i backdoor BadNets e Blended la pipeline riporta l'accuratezza sopra l'86%, mantenendo stabili le prestazioni su dati benigni.",
+      "parole_chiave": [
+        "decentralized federated learning",
+        "differential privacy",
+        "model poisoning",
+        "backdoor attacks",
+        "trimmed-mean aggregation"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3874554",
+    "url": "https://doi.org/10.1145/3874554",
+    "title": "VR-Gate: Your Behavior as a Key to Seamless User Authentication in Virtual Reality",
+    "venue": "ACM Transactions on Privacy and Security",
+    "publisher": "ACM",
+    "authors": "Paul Sansah Gyreyiri, Diksha Shukla",
+    "date": "2026-12-11",
+    "type": "Rivista",
+    "abstract": "As the Virtual Reality (VR) landscape extends beyond gaming to encompass various everyday activities, including conferences, business meetings, therapy sessions, education, and shopping, the need for more secure and unobtrusive authentication systems becomes crucial. Traditional password-based methods pose increasing risks in VR environments, where users’ complete immersion heightens susceptibility to observation attacks. This paper introduces VR-Gate, an innovative authentication approach that verifies users’ identities by monitoring their head and hand movements during a simple door-opening action presumed to grant access to the desired VR application. VR-Gate seamlessly integrates with VR applications, preserving the user experience while thwarting unauthorized access. In our experimental analysis involving 45 subjects, VR-Gate yielded promising results, achieving an average Equal Error Rate (EER) of 5.12% when users open the door by pulling with their right hand using Random Forest (RF) and maintains EERs below 10% with approximately 1 second of interaction data. VR-Gate offers a robust solution to the challenges of VR authentication, ensuring security and user immersion in this evolving technological landscape.",
+    "tldr": "",
+    "crossref_score": 6.8154497,
+    "score": 28.815449700000002,
+    "summary": {
+      "perche_importante": "Con la diffusione della VR in ambiti quotidiani come riunioni di lavoro, terapia, istruzione e shopping, cresce la necessità di meccanismi di autenticazione sicuri e poco invasivi. Le password tradizionali sono più rischiose in VR, perché la completa immersione dell'utente aumenta la vulnerabilità agli attacchi di osservazione. Un'autenticazione basata sul comportamento, integrata nell'esperienza d'uso, può proteggere l'accesso senza degradare l'immersione.",
+      "riassunto": "Il lavoro propone VR-Gate, un sistema di autenticazione che verifica l'identità dell'utente monitorandone i movimenti di testa e mani durante una semplice azione di apertura di una porta, presentata come passaggio per accedere all'applicazione VR desiderata. L'approccio si integra con le applicazioni VR in modo trasparente, preservando l'esperienza utente e contrastando gli accessi non autorizzati. La valutazione sperimentale coinvolge 45 soggetti e usa un classificatore Random Forest (RF), con l'Equal Error Rate (EER) come metrica. Tra le configurazioni considerate, l'abstract cita l'apertura della porta tirando con la mano destra.",
+      "risultati": "Nell'esperimento con 45 soggetti, VR-Gate ottiene un EER medio del 5,12% quando gli utenti aprono la porta tirando con la mano destra, usando RF. Gli EER restano inferiori al 10% con circa 1 secondo di dati di interazione. Gli autori concludono che il sistema offre una soluzione robusta all'autenticazione in VR, bilanciando sicurezza e immersione.",
+      "parole_chiave": [
+        "virtual reality",
+        "behavioral biometrics",
+        "user authentication",
+        "head and hand movements",
+        "random forest"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/cbdcom71890.2026.00031",
+    "url": "https://doi.org/10.1109/cbdcom71890.2026.00031",
+    "title": "Provenance-Gated Agent Collaboration for Multimodal IoT Intrusion Detection",
+    "venue": "2026 IEEE Conference on Cloud and Big Data Computing (CBDCom)",
+    "publisher": "IEEE",
+    "authors": "Yibin Zhou, Jianhua Li",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 14.008753,
+    "score": 20.008753,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  }
+]
