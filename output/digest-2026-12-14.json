@@ -1,0 +1,108 @@
+[
+  {
+    "doi": "10.1038/s41598-026-72211-9",
+    "url": "https://doi.org/10.1038/s41598-026-72211-9",
+    "title": "Privacy-preserving multimodal student well-being analytics via federated temporal transformers",
+    "venue": "Scientific Reports",
+    "publisher": "Springer",
+    "authors": "Hongjian Kuang, Fangrong Yu, Junying Yu",
+    "date": "2026-09-18",
+    "type": "Rivista",
+    "abstract": "Student well-being analytics may support timely educational assistance, but behavioural, psychological, and academic records are sensitive and difficult to pool. We present a federated temporal Transformer that combines smartphone sensing, ecological momentary assessment (EMA), academic records, and digital behavioural traces while retaining raw records on student clients. Because psychometric variables can overlap with a composite well-being target, evaluation is organized around a leakage-free multimodal protocol, a temporally separated forecasting protocol, and a full-feature diagnostic upper bound. On 48 StudentLife participants, student-level leave-one-student-out predictions yielded an area under the receiver operating characteristic curve (AUROC) of 0.834 for centralized training and 0.824 for FedProx ( $$p=0.21$$ ). Record-level differentially private training at $$\\varepsilon =4$$ achieved an AUROC of 0.791; the corresponding membership-inference AUROC decreased from 0.92 without privacy noise to 0.64. Including target-overlapping survey variables inflated AUROC by 0.094–0.107, demonstrating why the leakage-free protocol is used for the main claims. Directional findings were reproduced on 497 independent GLOBEM participants, where FedProx achieved an AUROC of 0.783. Cross-modal ablation, calibration, privacy attacks, external validation, and explanation-stability analyses jointly characterize predictive utility and deployment limits. The framework is intended for research and educational risk stratification, not clinical diagnosis or autonomous intervention.",
+    "tldr": "",
+    "crossref_score": 16.325703,
+    "score": 32.325703000000004,
+    "summary": {
+      "perche_importante": "L'analisi del benessere degli studenti può abilitare interventi di supporto tempestivi, ma i dati comportamentali, psicologici e accademici sono molto sensibili e difficili da centralizzare. Il lavoro affronta questo vincolo di privacy con un approccio federato, mantenendo i dati grezzi sui client. Un ulteriore problema è il rischio di data leakage: le variabili psicometriche possono sovrapporsi al target composito di benessere e gonfiare le prestazioni. Il lavoro propone quindi una valutazione più rigorosa.",
+      "riassunto": "Gli autori presentano un Transformer temporale federato che fonde quattro fonti: sensing da smartphone, valutazioni EMA (ecological momentary assessment), registri accademici e tracce comportamentali digitali. I dati grezzi restano sui client degli studenti. La valutazione si articola in tre protocolli: uno multimodale privo di leakage, uno di forecasting con separazione temporale e un limite superiore diagnostico con tutte le feature. Lo studio confronta addestramento centralizzato e FedProx, e include anche addestramento differentially private a livello di record, attacchi di membership inference, ablazioni cross-modali, calibrazione, validazione esterna e analisi di stabilità delle spiegazioni.",
+      "risultati": "Su 48 partecipanti StudentLife, con valutazione leave-one-student-out, l'AUROC è 0,834 per l'addestramento centralizzato e 0,824 per FedProx (p=0,21). Con privacy differenziale a ε=4 l'AUROC è 0,791, mentre l'AUROC dell'attacco di membership inference scende da 0,92 senza rumore a 0,64. L'inclusione di variabili di sondaggio sovrapposte al target gonfia l'AUROC di 0,094–0,107, a giustificazione del protocollo senza leakage. Su 497 partecipanti GLOBEM, indipendenti, FedProx raggiunge un AUROC di 0,783, riproducendo le tendenze osservate. Il framework è pensato per la stratificazione del rischio in contesti di ricerca ed educativi, non per la diagnosi clinica né per interventi autonomi.",
+      "parole_chiave": [
+        "federated learning",
+        "temporal transformer",
+        "differential privacy",
+        "membership inference",
+        "student well-being"
+      ]
+    }
+  },
+  {
+    "doi": "10.1186/s40066-026-00660-6",
+    "url": "https://doi.org/10.1186/s40066-026-00660-6",
+    "title": "When growing food is no longer enough: a study of indigenous food security in Bangladesh",
+    "venue": "Agriculture &amp; Food Security",
+    "publisher": "Springer",
+    "authors": "Ahnaf Adib, Nikhil Chakma, Ana Lorena Ruano, et al.",
+    "date": "2026-12-14",
+    "type": "Rivista",
+    "abstract": "Background Traditional slash-and-burn cultivation supports livelihoods and dietary diversity in upland Asia. However, shortened fallow periods can accelerate soil degradation, reduce crop productivity, and undermine household food security. This study examines how environmental change, livelihood transitions, and gender inequalities interact to shape Indigenous food security, contributing to broader debates on sustainable agriculture, livelihood resilience, and food access. Methodology We conducted four gender-separated focus group discussions, each involving six to eight participants. Discussions explored environmental change, food systems, livelihoods, nutrition, and food insecurity. Data were audio-recorded, transcribed, translated into English, and thematically analyzed using a multi-agent qualitative coding approach supported by large language models. The analysis identified convergent, divergent, and distinctive perspectives across participants’ accounts. Findings Participants described how land degradation and shortened fallow periods reduce agricultural productivity, shifting households from subsistence farming towards greater dependence on purchased food financed by horticultural cash crops. Seasonal crises intensify vulnerability, forcing households to sell assets or take on high-interest debt. Resource-poor households face persistent food insecurity and limited capacity to recover from shocks. Women experience disproportionate burdens, including increased physical workloads and reduced food intake during shortages. These findings demonstrate that agricultural production, purchasing power, environmental sustainability, and intrahousehold inequalities jointly shape food security. Conclusion Indigenous food insecurity in transitioning upland systems reflects not only declining subsistence production but also the risks of increasing market dependence without secure and resilient livelihoods. Policies should integrate food and cash-crop production, restore degraded environments, strengthen gender-responsive infrastructure, and support Indigenous customary governance. These lessons are relevant to other countries where environmental degradation and agricultural transitions threaten food security. Sustainable food-security strategies must address both food availability and households’ ability to access nutritious food equitably, offering a transferable perspective for research and policy on agriculture and food security.",
+    "tldr": "",
+    "crossref_score": 6.3982663,
+    "score": 31.3982663,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Background Traditional slash-and-burn cultivation supports livelihoods and dietary diversity in upland Asia. However, shortened fallow periods can accelerate soil degradation, reduce crop productivity, and undermine household food security. This study examines how environmental change, livelihood transitions, and gender inequalities interact to shape Indigenous food security, contributing to broader debates on sustainable agriculture, livelihood resilience, and food access. Methodology We conducted four gender-separated focus group discussions, each involving six to eight participants. Discussions explored environmental change, food systems, livelihoods, nutrition, and food insecurity. Data were audio-recorded, transcribed, translated into English, and thematically analyzed using a multi-agent qualitative coding approach supported by large language models. The analysis identified convergent, divergent, and distinctive perspectives across participants’ accounts. Findings Participants described how land degradation and shortened fallow periods reduce agricultural productivity, shifting households from subsistence farming towards greater dependence on purchased food financed by horticultural cash crops. Seasonal crises intensify vulnerability, forcing households to sell assets or take on high-interest debt. Resource-poor households face persistent food insecurity and limited capacity to recover from shocks. Women experience disproportionate burdens, including increased physical workloads and reduced food intake during shortages. These findings demonstrate that agricultural production, purchasing power, environmental sustainability, and intrahousehold inequalities jointly shape food security. Conclusion Indigenous food insecurity in transitioning upland systems reflects not only declining subsistence production but also the risks of increasing market dependence without secure and resilient livelihoods. Policies should integrate food and cash-crop production, restore degraded environments, strengthen gender-responsive infrastructure, and support Indigenous customary governance. These lessons are relevant to other countries where environmental degradation and agricultural transitions threaten food security. Sustainable food-security strategies must address both food availability and households’ ability to access nutritious food equitably, offering a transferable perspective for research and policy on agriculture and food security.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/vcris72801.2026.11818153",
+    "url": "https://doi.org/10.1109/vcris72801.2026.11818153",
+    "title": "SemByte: LLM-Guided Heterogeneous Graph Neural Networks for Ethereum Bytecode Security",
+    "venue": "2026 3rd International Conference On Cryptography And Information Security (VCRIS)",
+    "publisher": "IEEE",
+    "authors": "Quang Vu Nguyen Minh, Toan Tran Khanh, Tuan-Dung Tran, et al.",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 6.9143133,
+    "score": 18.9143133,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/vcris72801.2026.11818263",
+    "url": "https://doi.org/10.1109/vcris72801.2026.11818263",
+    "title": "OpenMAIR: An LLM-as-a-Judge Multi-Agent System for Automated Security Incident Response",
+    "venue": "2026 3rd International Conference On Cryptography And Information Security (VCRIS)",
+    "publisher": "IEEE",
+    "authors": "VanDung Nguyen, Nguyen Van Tien Dung, Phan Van Tri",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 7.134003,
+    "score": 16.134003,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1145/3862739.3863375",
+    "url": "https://doi.org/10.1145/3862739.3863375",
+    "title": "Less is More: Ambiguity-Aware Dynamic Watermarking for Large Language Models",
+    "venue": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "publisher": "ACM",
+    "authors": "Yutong Wu, Li Zheng, Wenyue Li, et al.",
+    "date": "2026-12-13",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 8.95611,
+    "score": 14.95611,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  }
+]
