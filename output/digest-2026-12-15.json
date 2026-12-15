@@ -1,0 +1,114 @@
+[
+  {
+    "doi": "10.1007/s44443-026-01573-x",
+    "url": "https://doi.org/10.1007/s44443-026-01573-x",
+    "title": "Spike density divergence attribution: a baseline-relative explainability framework for spiking neural network autoencoders in IoT anomaly detection",
+    "venue": "Journal of King Saud University Computer and Information Sciences",
+    "publisher": "Springer",
+    "authors": "Abdul Rahim, Deris Stiawan, Hadipurnawan Satria, et al.",
+    "date": "2026-12",
+    "type": "Rivista",
+    "abstract": "Spiking Neural Network Autoencoders (SNN-AEs) support reconstruction-based anomaly detection in Internet of Things (IoT) networks, but SNN explanation methods mainly target classification and lack a normal-traffic reference. This study proposes Spike Density Divergence Attribution (SDDA), which attributes the deviation of encoder spike density from a validation-normal baseline to input features, together with Reconstruction-Weighted SDDA (SDDA-RW) and Spike-Aware Reconstruction Error Diagnostics (SARED). With a normalized projection, SDDA conserves the total encoder deviation up to a small numerical residual and assigns zero attribution at the baseline. It was evaluated on Edge-IIoTset and CICIoT2023 (30 seed-fold units each) against spike-aware, error-based, model-agnostic, and random baselines. A difference was supported only when the Wilcoxon signed-rank and corrected resampled t -tests agreed after Holm correction. SDDA-z had the highest mean controlled precision-at-3 (0.7993 on Edge-IIoTset, 0.7320 on CICIoT2023), but none of its comparisons with TSA-adapted, the closest spike-aware baseline, was supported. A signal–projection ablation showed no supported ranking gain from the baseline. The baseline instead made SDDA sensitive to suppressed firing, which carried 43–49% of the encoder deviation, and kept it defined for 14 detected attacks with a silent encoder. SDDA-RW had supported deletion and insertion advantages over TSA-adapted on CICIoT2023 only. RawError ranked first under empirical-donor perturbation on CICIoT2023, mainly on perturbations the detector missed. SDDA-z was more stable than KernelSHAP and required about 1/26 of its latency. SARED produced validation-normal false-flag rates of 1.25% and 1.73%. The results support SDDA as a mass-conserving, low-cost, baseline-relative explanation of SNN-AE anomalies, without a demonstrated ranking advantage over activity-based attribution.",
+    "tldr": "",
+    "crossref_score": 11.744655,
+    "score": 33.744655,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Spiking Neural Network Autoencoders (SNN-AEs) support reconstruction-based anomaly detection in Internet of Things (IoT) networks, but SNN explanation methods mainly target classification and lack a normal-traffic reference. This study proposes Spike Density Divergence Attribution (SDDA), which attributes the deviation of encoder spike density from a validation-normal baseline to input features, together with Reconstruction-Weighted SDDA (SDDA-RW) and Spike-Aware Reconstruction Error Diagnostics (SARED). With a normalized projection, SDDA conserves the total encoder deviation up to a small numerical residual and assigns zero attribution at the baseline. It was evaluated on Edge-IIoTset and CICIoT2023 (30 seed-fold units each) against spike-aware, error-based, model-agnostic, and random baselines. A difference was supported only when the Wilcoxon signed-rank and corrected resampled t -tests agreed after Holm correction. SDDA-z had the highest mean controlled precision-at-3 (0.7993 on Edge-IIoTset, 0.7320 on CICIoT2023), but none of its comparisons with TSA-adapted, the closest spike-aware baseline, was supported. A signal–projection ablation showed no supported ranking gain from the baseline. The baseline instead made SDDA sensitive to suppressed firing, which carried 43–49% of the encoder deviation, and kept it defined for 14 detected attacks with a silent encoder. SDDA-RW had supported deletion and insertion advantages over TSA-adapted on CICIoT2023 only. RawError ranked first under empirical-donor perturbation on CICIoT2023, mainly on perturbations the detector missed. SDDA-z was more stable than KernelSHAP and required about 1/26 of its latency. SARED produced validation-normal false-flag rates of 1.25% and 1.73%. The results support SDDA as a mass-conserving, low-cost, baseline-relative explanation of SNN-AE anomalies, without a demonstrated ranking advantage over activity-based attribution.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1007/s41635-026-00200-5",
+    "url": "https://doi.org/10.1007/s41635-026-00200-5",
+    "title": "ARMU: A Secure Model Update Mechanism for Resource-Constrained TinyML Devices",
+    "venue": "Journal of Hardware and Systems Security",
+    "publisher": "Springer",
+    "authors": "Abdulrahman Albaiz, Fathi Amsaad",
+    "date": "2026-12",
+    "type": "Rivista",
+    "abstract": "Distributed TinyML deployments increasingly rely on portable machine learning model reuse and remote model dissemination across resource-constrained embedded devices. However, transferring serialized TinyML model artifacts introduces security risks, including unauthorized modification, replay, rollback, and corrupted update deployment. Existing secure over-the-air (OTA) update mechanisms primarily target full firmware images and may not directly address the artifact-specific requirements of portable TinyML model updates. This paper presents ARMU (Adversarial-Resilient Model Update), a lightweight secure model update mechanism designed for resource-constrained TinyML devices. In this paper, “adversarial-resilient” refers specifically to resilience against unauthorized model modification, forgery, replay, rollback, and corruption under the stated threat model. ARMU protects serialized embedded model artifacts through Hash-based Message Authentication Code (HMAC)-SHA256 authentication, version-based replay and rollback protection, checksum-based consistency checking, temporary staging, and fail-safe deployment. ARMU was implemented on an STM32-based embedded prototype integrated with an ESP32 communication module and evaluated using predefined invalid-update validation cases and sequential valid model-update trials within a cloud-assisted TinyML model-sharing workflow. Across 41 controlled test executions, all 24 valid-update tests were accepted and all 17 invalid-update tests were rejected. The valid-update tests included 20 consecutive authenticated model updates. Performance and resource measurements quantified validation and deployment latency as well as the Flash and SRAM overhead introduced by ARMU. These results demonstrate the feasibility of integrating authenticated model-update validation into resource-constrained TinyML deployments while identifying the prototype’s platform, model, and trust-model limitations.",
+    "tldr": "",
+    "crossref_score": 9.342709,
+    "score": 31.342709,
+    "summary": {
+      "perche_importante": "Le implementazioni TinyML distribuite fanno sempre più affidamento sul riuso portabile di modelli di machine learning e sulla loro distribuzione remota verso dispositivi embedded con risorse limitate. Il trasferimento di artefatti di modello serializzati espone a rischi come modifica non autorizzata, replay, rollback e distribuzione di aggiornamenti corrotti. I meccanismi OTA sicuri esistenti sono pensati soprattutto per immagini firmware complete e potrebbero non coprire i requisiti specifici degli aggiornamenti di modelli TinyML portabili.",
+      "riassunto": "Gli autori presentano ARMU (Adversarial-Resilient Model Update), un meccanismo leggero di aggiornamento sicuro dei modelli per dispositivi TinyML a risorse limitate. Il termine «adversarial-resilient» indica qui solo la resilienza a modifica non autorizzata, contraffazione, replay, rollback e corruzione, nel threat model dichiarato. ARMU protegge gli artefatti di modello embedded serializzati con autenticazione HMAC-SHA256, protezione da replay e rollback basata sulle versioni, controllo di coerenza tramite checksum, staging temporaneo e deployment fail-safe. Il meccanismo è stato implementato su un prototipo embedded basato su STM32 con modulo di comunicazione ESP32 e valutato in un flusso di condivisione di modelli TinyML assistito dal cloud, con casi di test di aggiornamenti non validi predefiniti e prove sequenziali di aggiornamenti validi.",
+      "risultati": "Su 41 esecuzioni di test controllate, tutti i 24 test di aggiornamento valido sono stati accettati e tutti i 17 test di aggiornamento non valido sono stati rifiutati; i test validi includevano 20 aggiornamenti autenticati consecutivi. Sono state misurate la latenza di validazione e di deployment e l'overhead di Flash e SRAM introdotto da ARMU, ma l'abstract non ne riporta i valori. I risultati dimostrano la fattibilità di integrare la validazione autenticata degli aggiornamenti di modello in deployment TinyML vincolati, evidenziando al contempo i limiti del prototipo in termini di piattaforma, modello e trust model.",
+      "parole_chiave": [
+        "TinyML",
+        "secure model update",
+        "HMAC-SHA256",
+        "rollback protection",
+        "embedded security"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/idicaihei70421.2026.11820503",
+    "url": "https://doi.org/10.1109/idicaihei70421.2026.11820503",
+    "title": "High-Fidelity Network Intrusion Detection: Evaluation of Machine Learning, Deep Learning, and Ensemble Stacking Paradigms for Enterprise Security Operations",
+    "venue": "2026 4th DMIHER International Conference on Artificial Intelligence in Healthcare, Education and Industry (IDICAIHEI)",
+    "publisher": "IEEE",
+    "authors": "Sameer Tembhurney, Tripti Arjariya",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 16.186895,
+    "score": 28.186895,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/idicaihei70421.2026.11820518",
+    "url": "https://doi.org/10.1109/idicaihei70421.2026.11820518",
+    "title": "Adversarial Machine Learning in Network Intrusion Detection: A Domain-Constrained Experimental Analysis of Attacks and Defenses",
+    "venue": "2026 4th DMIHER International Conference on Artificial Intelligence in Healthcare, Education and Industry (IDICAIHEI)",
+    "publisher": "IEEE",
+    "authors": "Praveen Kumar, Vaishnavi Gatkine, Palash Gourshettiwar, et al.",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 15.862282,
+    "score": 27.862282,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1145/3857973",
+    "url": "https://doi.org/10.1145/3857973",
+    "title": "CerviDent: Privacy-Preserving Cervical Health Intervention in Dental Practice via Multimodal Structure-Borne Sensing",
+    "venue": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
+    "publisher": "ACM",
+    "authors": "Xiaoteng Yang, Guanyu Chen, Lichuan Ma, Qingqi Pei",
+    "date": "2026-12-11",
+    "type": "Rivista",
+    "abstract": "Dental practitioners face significant risks of work-related musculoskeletal disorders (MSDs) due to prolonged static cervical flexion during clinical procedures. While wearables can monitor posture, their deployment in dentistry is hindered by strict infection control protocols, which preclude the use of traditional wrist-worn devices. We present CerviDent, a system mounted on protective equipment that enables privacy-preserving cervical health intervention and posture tracking without compromising sterile zones. Accurate assessment of static muscular load requires identifying fine-grained clinical contexts, such as cavity preparation versus routine examination. To avoid privacy risks associated with recording dentist-patient dialogues, CerviDent leverages the rigid protective visor as a vibro-acoustic medium to capture structure-borne vibrations from dental handpieces, while inertial sensing provides complementary motion cues. By incorporating a Fisher Information Matrix (FIM)-guided masking mechanism and a spatiotemporal graph neural network (ST-GNN), the system achieves high task classification accuracy under strict privacy constraints while elevating the word error rate of potential speech recognition attacks to over 80.5%. A reinforcement learning-based scheduler dynamically allocates edge-device resources based on instantaneous physiological risk, constraining 95% of intervention latency below 19.3 ms and maintaining contact temperature below 36.8°C. A four-week real-world deployment indicates that continuous feedback is associated with a measurable reduction in high-risk cervical flexion from 28.6% to 4.2%, followed by an increase to 6.5% during the feedback-withdrawal week; the Week 3-Week 4 difference was not statistically significant ( p = 0.31). The system is not evaluated as a medical treatment, and longer-term clinical outcomes remain to be established.",
+    "tldr": "",
+    "crossref_score": 5.8098555,
+    "score": 27.8098555,
+    "summary": {
+      "perche_importante": "I dentisti sono molto esposti a disturbi muscolo-scheletrici legati alla flessione cervicale statica prolungata. I protocolli di controllo delle infezioni impediscono però di usare i wearable tradizionali, come i dispositivi da polso, per monitorare la postura. Il lavoro è rilevante perché propone un monitoraggio applicabile in ambito clinico che riconosce il contesto della procedura senza registrare i dialoghi tra dentista e paziente, riducendo così il rischio per la privacy.",
+      "riassunto": "CerviDent è un sistema montato sui dispositivi di protezione, che usa la visiera rigida come mezzo vibro-acustico per catturare le vibrazioni trasmesse per via solida dai manipoli dentali. Queste vengono combinate con la sensoristica inerziale, che fornisce indizi complementari sul movimento, per distinguere contesti clinici fini, come la preparazione di una cavità rispetto a un esame di routine. Per tutelare la privacy il sistema impiega un meccanismo di mascheramento guidato dalla Fisher Information Matrix (FIM) e una rete neurale a grafo spaziotemporale (ST-GNN). Uno scheduler basato su reinforcement learning assegna dinamicamente le risorse del dispositivo edge in funzione del rischio fisiologico istantaneo.",
+      "risultati": "Il sistema raggiunge un'elevata accuratezza nella classificazione dei compiti sotto vincoli stringenti di privacy, portando il word error rate di potenziali attacchi di riconoscimento vocale oltre l'80,5%. Lo scheduler mantiene il 95% della latenza di intervento sotto 19,3 ms e la temperatura di contatto sotto 36,8°C. In un'implementazione reale di quattro settimane, la flessione cervicale ad alto rischio passa dal 28,6% al 4,2% con il feedback continuo, per poi salire al 6,5% nella settimana senza feedback; la differenza tra settimana 3 e 4 non è statisticamente significativa (p = 0,31). Gli autori precisano che il sistema non è valutato come trattamento medico e che gli esiti clinici a lungo termine restano da stabilire.",
+      "parole_chiave": [
+        "structure-borne sensing",
+        "privacy-preserving sensing",
+        "wearable posture monitoring",
+        "spatiotemporal graph neural network",
+        "reinforcement learning scheduling"
+      ]
+    }
+  }
+]
