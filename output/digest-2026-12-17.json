@@ -1,0 +1,120 @@
+[
+  {
+    "doi": "10.1007/s10462-026-11697-1",
+    "url": "https://doi.org/10.1007/s10462-026-11697-1",
+    "title": "Artificial intelligence in litigation: a systematic review of applications, challenges, and future directions",
+    "venue": "Artificial Intelligence Review",
+    "publisher": "Springer",
+    "authors": "Zehui Zhao, Mohammed Abdulazeez Jebur, Laith Alzubaidi",
+    "date": "2026-09-28",
+    "type": "Rivista",
+    "abstract": "The integration of artificial intelligence (AI) into litigation has accelerated in recent years, driven by advances in natural language processing, deep learning, and large language models. While AI promises to enhance judicial efficiency, decision consistency, and access to justice, its deployment in litigation raises substantial technical, institutional, and trust-related challenges. This paper presents a systematic review of AI applications in litigation, analyzing 90 peer-reviewed studies published from January 2020 to 3rd of December 2025 and following the PRISMA 2020 guidelines. We categorize existing legal AI systems into five key application domains, including AI-based online dispute resolution systems, legal information and knowledge retrieval systems, document analysis and text-mining systems, expert and consultation systems, and judgment and outcome prediction systems. The review synthesizes dominant model architectures, datasets, and evaluation practices, highlighting a clear transition from rule-based approaches to transformer-based and large language models. Despite these advances, we identify persistent challenges related to data scarcity, limited generalizability, explainability, regulatory uncertainty, cybersecurity, and the risk of hallucination in legal AI systems. Based on the evidence reviewed, we argue that future progress in AI-assisted litigation depends on the development of domain-specific, multimodal models; robust explainability mechanisms; privacy-preserving learning frameworks; and clearer regulatory guidance. This review provides a structured reference for researchers, legal practitioners, and policymakers seeking to design, evaluate, and govern trustworthy AI systems for litigation. The limitations of the review are mainly about the search bias in the search, retrieval, and selection strategy, and potential bias in database and language selection.",
+    "tldr": "",
+    "crossref_score": 14.155809,
+    "score": 42.155809,
+    "summary": {
+      "perche_importante": "L'adozione dell'IA nei procedimenti giudiziari, favorita dai progressi in NLP, deep learning e LLM, promette maggiore efficienza giudiziaria, coerenza delle decisioni e accesso alla giustizia. Allo stesso tempo solleva criticità tecniche, istituzionali e di fiducia (spiegabilità, allucinazioni, cybersecurity, incertezza normativa) che incidono sull'affidabilità e sulla governabilità di sistemi usati in un contesto ad alto rischio. Una mappatura sistematica dello stato dell'arte è utile a ricercatori, operatori del diritto e decisori politici per progettare, valutare e regolamentare sistemi affidabili.",
+      "riassunto": "Gli autori conducono una revisione sistematica seguendo le linee guida PRISMA 2020, analizzando 90 studi peer-reviewed pubblicati tra gennaio 2020 e il 3 dicembre 2025. I sistemi di IA legale vengono classificati in cinque domini applicativi: risoluzione online delle controversie (ODR), recupero di informazioni e conoscenza giuridica, analisi documentale e text mining, sistemi esperti e di consulenza, e predizione di sentenze ed esiti. La revisione sintetizza architetture di modelli, dataset e pratiche di valutazione dominanti. Su questa base individua le sfide aperte e propone le direzioni future.",
+      "risultati": "La sintesi evidenzia una chiara transizione dagli approcci basati su regole a modelli basati su transformer e LLM. Restano sfide persistenti: scarsità di dati, generalizzabilità limitata, spiegabilità, incertezza regolatoria, cybersecurity e rischio di allucinazioni. Gli autori sostengono che il progresso richieda modelli multimodali specifici di dominio, meccanismi robusti di spiegabilità, framework di apprendimento che preservino la privacy e indicazioni normative più chiare; tra i limiti dichiarati figurano bias nella strategia di ricerca, recupero e selezione, e nella scelta di database e lingue.",
+      "parole_chiave": [
+        "legal AI",
+        "systematic review",
+        "large language models",
+        "judgment prediction",
+        "explainability"
+      ]
+    }
+  },
+  {
+    "doi": "10.1038/s41598-026-72275-7",
+    "url": "https://doi.org/10.1038/s41598-026-72275-7",
+    "title": "Federated privacy-preserving facial paralysis severity classification using hybrid deep learning and pufferfish optimization",
+    "venue": "Scientific Reports",
+    "publisher": "Springer",
+    "authors": "S. Kiruthiga, C. Anbuananth, V. Dhilipkumar",
+    "date": "2026-09-23",
+    "type": "Rivista",
+    "abstract": "Facial paralysis (FP) severity assessment requires accurate identification of subtle facial asymmetry while maintaining the confidentiality of sensitive patient information. Conventional centralized deep learning approaches require patient images to be transferred to a central repository, which can increase privacy risks and limit collaborative learning across healthcare institutions. To address these challenges, this study proposes a Federated Learning-based Secure and Privacy-Preserving Hybrid Deep Learning with Pufferfish Optimization (FLSDPP-HDLPO) framework for automated FP severity classification. The proposed framework first performs image preprocessing and augmentation to improve facial-image quality and class representation. A hybrid feature extraction strategy integrating Capsule Network (CapsNet), ResNet50, and LeViT is then employed to learn complementary spatial, hierarchical, and attention-based facial representations. The extracted features are classified using a CNN-BiGRU architecture, while the Pufferfish Optimization Algorithm (POA) is employed to optimize the relevant model parameters. To preserve data confidentiality during distributed learning, homomorphic encryption is incorporated into the federated learning process so that sensitive model information can be securely exchanged without exposing the original patient data. The framework is evaluated using combined MEEI and YFP facial paralysis datasets containing six severity classes. Experimental evaluation under different training and testing configurations demonstrates that the proposed FLSDPP-HDLPO framework achieves a maximum classification accuracy of 97.56%, with precision, sensitivity, specificity, and F1-score of 92.48%, 92.53%, 98.54%, and 92.50%, respectively. Repeated experiments further produced an accuracy of 97.56% ± 0.42%, demonstrating consistent performance. The proposed framework therefore provides an accurate and privacy-preserving approach for distributed FP severity assessment. Future work will focus on larger multi-center datasets, stronger robustness evaluation, computational optimization, and real-world clinical validation.",
+    "tldr": "",
+    "crossref_score": 19.875183,
+    "score": 41.875183,
+    "summary": {
+      "perche_importante": "La valutazione della gravità della paralisi facciale richiede di cogliere asimmetrie facciali sottili e di trattare immagini di pazienti, dati altamente sensibili. Gli approcci di deep learning centralizzati impongono il trasferimento delle immagini in un repository unico, con maggiori rischi per la privacy, e ostacolano l'apprendimento collaborativo tra istituzioni sanitarie. Un approccio federato con protezione crittografica può quindi favorire modelli diagnostici condivisi senza esporre i dati originali.",
+      "riassunto": "Gli autori propongono il framework FLSDPP-HDLPO, che parte da preprocessing e data augmentation per migliorare la qualità delle immagini e la rappresentazione delle classi. L'estrazione delle feature è ibrida e combina CapsNet, ResNet50 e LeViT, per ottenere rappresentazioni complementari spaziali, gerarchiche e basate su attenzione. La classificazione è affidata a un'architettura CNN-BiGRU, i cui parametri rilevanti sono ottimizzati con il Pufferfish Optimization Algorithm (POA). Per la riservatezza nell'apprendimento distribuito, il federated learning integra la cifratura omomorfa, così da scambiare in modo sicuro le informazioni del modello senza esporre i dati dei pazienti.",
+      "risultati": "Il framework è stato valutato sull'unione dei dataset MEEI e YFP, con sei classi di gravità, in diverse configurazioni di training e test. Raggiunge un'accuratezza massima del 97,56%, con precisione 92,48%, sensibilità 92,53%, specificità 98,54% e F1-score 92,50%. Su esperimenti ripetuti l'accuratezza è 97,56% ± 0,42%, indicata come prestazione consistente.",
+      "parole_chiave": [
+        "federated learning",
+        "homomorphic encryption",
+        "facial paralysis",
+        "hybrid deep learning",
+        "pufferfish optimization algorithm"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/netcrypt70801.2026.11822856",
+    "url": "https://doi.org/10.1109/netcrypt70801.2026.11822856",
+    "title": "FedXIDS: Explainable Federated Learning for Privacy-Preserving Intrusion Detection in Cloud Environments",
+    "venue": "2026 4th International Conference on Networks and Cryptology (NETCRYPT)",
+    "publisher": "IEEE",
+    "authors": "Soumya Shrivastava, Hari Om",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 20.225235,
+    "score": 32.225235,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/admit71905.2026.11833105",
+    "url": "https://doi.org/10.1109/admit71905.2026.11833105",
+    "title": "Federated Learning for Multimodal Crop Stress Detection: A Unified Framework Integrating LLMs, Vision Transformers, and Retrieval-Augmented Generation with Privacy Preservation",
+    "venue": "2026 International Conference on Algorithms, Data Mining, and Information Technology (ADMIT)",
+    "publisher": "IEEE",
+    "authors": "Rakesh Kumar Reddy Ambati",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 17.678564,
+    "score": 29.678564,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1145/3874855",
+    "url": "https://doi.org/10.1145/3874855",
+    "title": "System Log Parsing with Large Language Models: A Review",
+    "venue": "ACM Computing Surveys",
+    "publisher": "ACM",
+    "authors": "Viktor Beck, Max Landauer, Markus Wurzenberger, et al.",
+    "date": "2026-12-16",
+    "type": "Rivista",
+    "abstract": "Log data provides crucial insights for tasks like monitoring, root cause analysis, and anomaly detection. Due to the vast volume of logs, automated log parsing is essential to transform semi-structured log messages into structured representations. Recent advances in large language models (LLMs) have introduced the new research field of LLM-based log parsing. Despite promising results, there is no structured overview of the approaches in this relatively new research field with the earliest advances published in late 2023. This work systematically reviews 29 LLM-based log parsing methods. We benchmark seven of them on public datasets and critically assess their comparability and the reproducibility of their reported results. Our findings summarize the advances of this new research field, with insights on how to report results, which data sets, metrics and which terminology to use, and which inconsistencies to avoid, with code and results made publicly available for transparency.",
+    "tldr": "",
+    "crossref_score": 10.574116,
+    "score": 26.574116,
+    "summary": {
+      "perche_importante": "I log sono una fonte essenziale per monitoraggio, analisi delle cause radice e rilevamento di anomalie. Dato il loro volume enorme, il parsing automatico che trasforma messaggi semi-strutturati in rappresentazioni strutturate è un passaggio indispensabile a monte di queste attività. Il parsing basato su LLM è un campo nuovo, con i primi lavori della fine del 2023, ancora privo di una panoramica strutturata: ciò rende difficile confrontare i metodi e valutarne l'affidabilità.",
+      "riassunto": "Il lavoro è una rassegna sistematica che esamina 29 metodi di log parsing basati su LLM. Oltre alla revisione della letteratura, gli autori effettuano un benchmark di sette di questi metodi su dataset pubblici. Valutano criticamente la comparabilità degli approcci e la riproducibilità dei risultati riportati negli articoli originali. Codice e risultati sono resi pubblici per garantire trasparenza.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è una sintesi dei progressi del campo, con indicazioni su come riportare i risultati, quali dataset, metriche e terminologia utilizzare e quali incoerenze evitare. Il benchmark su sette metodi e la pubblicazione di codice e risultati supportano la verifica della comparabilità e della riproducibilità.",
+      "parole_chiave": [
+        "log parsing",
+        "large language models",
+        "systematic review",
+        "benchmarking",
+        "reproducibility"
+      ]
+    }
+  }
+]
