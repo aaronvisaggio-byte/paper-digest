@@ -1,0 +1,120 @@
+[
+  {
+    "doi": "10.1007/s44163-026-01955-0",
+    "url": "https://doi.org/10.1007/s44163-026-01955-0",
+    "title": "A systematic review of artificial intelligence and internet of things applications in precision agriculture",
+    "venue": "Discover Artificial Intelligence",
+    "publisher": "Springer",
+    "authors": "Anita Veerappa Karkikatti, R. H. Goudar, Vijayalaxmi N. Rathod, et al.",
+    "date": "2026-08-21",
+    "type": "Rivista",
+    "abstract": "Precision agriculture is increasingly leveraging advancements in artificial intelligence (AI) and machine learning (ML) to address global food demands sustainably. Previous literature on smart agriculture may have considered AI, IoT, and 5G but has not integrated the technology synergies or may overlook the newer trends, including XAI and edge-ready lightweight AI models. This paper addresses those gaps by synthesizing new trends, socio-economic challenges, and relevant policy frameworks that shape the future of AI-enabled agricultural practices. A structured literature review methodology was adopted using Scopus, IEEE Xplore, ScienceDirect, and SpringerLink databases. A total of 78 high-quality studies published between 2018 and 2025 were systematically analyzed.In particular, this review paper synthesizes insights from literature to argue that AI-ML integration improves productivity in agriculture in terms of crop yield prediction, disease prediction and optimization of resources, amongst others. However, there are several adoption barriers such as data privacy issues, costly infrastructural setup, and lack of digital literacy skills among small-scale farmers. We emphasize the importance of using edge computing for faster decision-making and robotics in scaling up precision solutions and also highlight the use of XAI to foster trust via interpretability in AI. Finally, we propose a comprehensive strategy for future work in designing sustainable agrifood systems based on: (1) interoperable systems using standards and protocols, (2) affordable and cyber-resilient systems, and (3) policy initiatives to democratize AI technologies. By addressing technical, ethical, and scalability challenges, this work advocates for a balanced convergence of human expertise and automated systems, ensuring equitable progress toward sustainability goals.",
+    "tldr": "",
+    "crossref_score": 13.295256,
+    "score": 38.295256,
+    "summary": {
+      "perche_importante": "L'agricoltura di precisione è chiamata a rispondere in modo sostenibile alla crescente domanda alimentare globale, e l'integrazione di AI, ML e IoT è una delle leve principali. La letteratura precedente sulla smart agriculture ha trattato AI, IoT e 5G senza integrarne le sinergie e senza considerare tendenze recenti come XAI e modelli di AI leggeri adatti all'edge. Per un lettore esperto di sicurezza, rilevano anche i temi di privacy dei dati e di sistemi agricoli cyber-resilienti, indicati come barriere e direzioni future.",
+      "riassunto": "Gli autori hanno condotto una revisione sistematica della letteratura interrogando Scopus, IEEE Xplore, ScienceDirect e SpringerLink. Sono stati analizzati 78 studi di qualità pubblicati tra il 2018 e il 2025. La sintesi riguarda le nuove tendenze tecnologiche (edge computing, robotica, XAI), le sfide socio-economiche e i quadri di policy rilevanti per l'agricoltura abilitata dall'AI. Sulla base dell'analisi viene proposta una strategia per lo sviluppo di sistemi agroalimentari sostenibili.",
+      "risultati": "Dalla letteratura emerge che l'integrazione AI-ML migliora la produttività agricola, in particolare nella previsione della resa, nella previsione delle malattie e nell'ottimizzazione delle risorse. Le principali barriere all'adozione sono i problemi di privacy dei dati, i costi elevati dell'infrastruttura e la scarsa alfabetizzazione digitale dei piccoli agricoltori. Il contributo dichiarato è una strategia futura basata su tre pilastri: sistemi interoperabili con standard e protocolli, sistemi economici e cyber-resilienti, e iniziative di policy per democratizzare le tecnologie AI. L'abstract sottolinea inoltre il ruolo dell'edge computing per decisioni più rapide, della robotica per la scalabilità e della XAI per la fiducia tramite interpretabilità.",
+      "parole_chiave": [
+        "precision agriculture",
+        "artificial intelligence",
+        "internet of things",
+        "explainable AI",
+        "edge computing"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/mnet.2026.3687911",
+    "url": "https://doi.org/10.1109/mnet.2026.3687911",
+    "title": "Toward Agentic AI Intrusion Detection and Self-Healing Security for UAV Network in Next-Generation Wireless Systems",
+    "venue": "IEEE Network",
+    "publisher": "IEEE",
+    "authors": "Hafiz Muhammad Attaullah, Muhammad Ehsan, Mohammad Tabrez Quasim, et al.",
+    "date": "2026-11",
+    "type": "Rivista",
+    "abstract": "Unmanned Aerial Vehicles (UAVs) are emerging as key enablers of next-generation wireless networks, supporting flexible connectivity, cooperative sensing, and edge intelligence in envisioned 6G systems. However, the open, highly dynamic, and resource-constrained nature of UAV networks introduces significant security challenges that are poorly addressed by conventional centralized or static intrusion detection mechanisms. This article explores an Agentic AI-driven intrusion detection and self-healing security architecture; featuring autonomous agents with local perception-decision-action loops tailored for UAV-enabled wireless networks. By embedding autonomous intelligence, trust-aware collaboration, and adaptive decision-making across sensing, detection, and response layers, the proposed architecture enables localized anomaly detection, proportional mitigation, and autonomous recovery without continuous centralized control, achieving energy efficiency through localized inference and reduced communication overhead. A simulation-driven case study evaluates metrics like detection latency and accuracy, illustrating how agentic behavior evolves across interaction cycles, demonstrating adaptive trust degradation, bounded collaboration, timely mitigation, and effective self-healing while preserving mission continuity. Comparative performance characteristics further highlight the advantages of agentic security over static rule-based and centralized AI approaches in terms of responsiveness, adaptability, and energy efficiency. Rather than focusing on algorithm-specific optimization, this work emphasizes architectural design principles and system-level behavior, offering practical insights toward resilient, explainable, and scalable security solutions for UAV-enabled 6G networks.",
+    "tldr": "",
+    "crossref_score": 18.667229,
+    "score": 32.667229,
+    "summary": {
+      "perche_importante": "Le reti di UAV sono un elemento chiave per le reti wireless di nuova generazione (6G), con funzioni di connettività flessibile, sensing cooperativo ed edge intelligence. La loro natura aperta, dinamica e con risorse limitate le rende difficili da proteggere con sistemi di intrusion detection centralizzati o statici. Servono quindi soluzioni di sicurezza resilienti, spiegabili e scalabili che mantengano la continuità della missione anche senza un controllo centrale continuo.",
+      "riassunto": "L'articolo propone un'architettura di sicurezza basata su Agentic AI per il rilevamento delle intrusioni e il self-healing in reti wireless con UAV. Gli agenti autonomi operano con cicli locali di percezione-decisione-azione e integrano intelligenza autonoma, collaborazione basata sulla fiducia (trust-aware) e decisioni adattive lungo i livelli di sensing, detection e response. Ciò consente rilevamento locale delle anomalie, mitigazione proporzionale e recupero autonomo senza controllo centralizzato continuo, con efficienza energetica ottenuta tramite inferenza locale e minore overhead di comunicazione. Il lavoro si concentra su principi architetturali e comportamento a livello di sistema, non sull'ottimizzazione di algoritmi specifici.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Un caso di studio basato su simulazione valuta metriche come latenza e accuratezza di rilevamento e mostra come il comportamento degli agenti evolva nei cicli di interazione, con degradazione adattiva della fiducia, collaborazione limitata, mitigazione tempestiva e self-healing efficace che preserva la continuità della missione. Le caratteristiche di prestazione comparate indicano vantaggi dell'approccio agentico rispetto ad approcci statici rule-based e AI centralizzati in termini di reattività, adattabilità ed efficienza energetica.",
+      "parole_chiave": [
+        "Agentic AI",
+        "intrusion detection",
+        "self-healing security",
+        "UAV networks",
+        "6G"
+      ]
+    }
+  },
+  {
+    "doi": "10.1038/s41598-026-70584-5",
+    "url": "https://doi.org/10.1038/s41598-026-70584-5",
+    "title": "Local versus central differential privacy under final-model privacy attacks in low-client-count cross-silo federated learning",
+    "venue": "Scientific Reports",
+    "publisher": "Springer",
+    "authors": "Hlib Kokin, Oleksandr Lytvyn, Giang Nguyen",
+    "date": "2026-09-26",
+    "type": "Rivista",
+    "abstract": "Federated learning reduces the need to centralize raw data, but does not prevent privacy leakage from client updates, aggregation messages, or the final released model. This work compares local differential privacy (LDP), central differential privacy (CDP), record-level differentially private stochastic gradient descent (DP-SGD), and secure aggregation (SecAgg) in a low-client-count cross-silo setting with full client participation, across four datasets spanning image classification, tabular binary classification, and two time-series forecasting tasks. The study separates training-time confidentiality from final-model leakage and evaluates the released models under two final-model privacy attacks, membership inference and targeted reconstruction. Under these attacks, SecAgg leaves final-model leakage essentially unchanged: it protects the confidentiality of per-client updates during training but provides no \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$(\\varepsilon ,\\delta )$$\\end{document} guarantee for the released model, and is therefore evaluated as a complementary training-time mechanism whose principal cost is a training-time overhead of approximately 49% to 106%, varying by dataset and client count. Differential privacy constrains final-model leakage more directly, but its practical value depends on the balance between privacy protection and retained utility. Across the evaluated configurations, record-level DP-SGD, implemented locally on each client by clipping and perturbing per-example gradients, preserved utility best, staying closest to the non-private baseline on every task and remaining usable on image classification, where both client-contribution-level mechanisms collapsed to chance-level accuracy. Among the client-level mechanisms, CDP matched or exceeded LDP at equal privacy budget, because under a single consistent accountant the two share the same noise calibration and LDP carries \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\sqrt{M}$$\\end{document} more aggregate noise; the advantage of DP-SGD in turn follows from privacy amplification by subsampling, which lets it reach a given budget at roughly a tenth of the client-level noise. Under both final-model attacks the released models leaked little: membership inference stayed close to random guessing on the classification tasks, with a modest, temporally confounded elevation on the time-series tasks, and targeted reconstruction never improved on an uninformed baseline. These findings support selecting privacy-enhancing mechanisms according to the attacker model, trust assumptions, privacy unit, and acceptable utility loss, rather than by mechanism label alone.",
+    "tldr": "The study separates training-time confidentiality from final-model leakage and evaluates the released models under two final-model privacy attacks, membership inference and targeted reconstruction, which support selecting privacy-enhancing mechanisms according to the attacker model, trust assumptions, privacy unit, and acceptable utility loss.",
+    "crossref_score": 21.540022,
+    "score": 32.540022,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Federated learning reduces the need to centralize raw data, but does not prevent privacy leakage from client updates, aggregation messages, or the final released model. This work compares local differential privacy (LDP), central differential privacy (CDP), record-level differentially private stochastic gradient descent (DP-SGD), and secure aggregation (SecAgg) in a low-client-count cross-silo setting with full client participation, across four datasets spanning image classification, tabular binary classification, and two time-series forecasting tasks. The study separates training-time confidentiality from final-model leakage and evaluates the released models under two final-model privacy attacks, membership inference and targeted reconstruction. Under these attacks, SecAgg leaves final-model leakage essentially unchanged: it protects the confidentiality of per-client updates during training but provides no \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$(\\varepsilon ,\\delta )$$\\end{document} guarantee for the released model, and is therefore evaluated as a complementary training-time mechanism whose principal cost is a training-time overhead of approximately 49% to 106%, varying by dataset and client count. Differential privacy constrains final-model leakage more directly, but its practical value depends on the balance between privacy protection and retained utility. Across the evaluated configurations, record-level DP-SGD, implemented locally on each client by clipping and perturbing per-example gradients, preserved utility best, staying closest to the non-private baseline on every task and remaining usable on image classification, where both client-contribution-level mechanisms collapsed to chance-level accuracy. Among the client-level mechanisms, CDP matched or exceeded LDP at equal privacy budget, because under a single consistent accountant the two share the same noise calibration and LDP carries \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\sqrt{M}$$\\end{document} more aggregate noise; the advantage of DP-SGD in turn follows from privacy amplification by subsampling, which lets it reach a given budget at roughly a tenth of the client-level noise. Under both final-model attacks the released models leaked little: membership inference stayed close to random guessing on the classification tasks, with a modest, temporally confounded elevation on the time-series tasks, and targeted reconstruction never improved on an uninformed baseline. These findings support selecting privacy-enhancing mechanisms according to the attacker model, trust assumptions, privacy unit, and acceptable utility loss, rather than by mechanism label alone.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/cars70730.2026.11826966",
+    "url": "https://doi.org/10.1109/cars70730.2026.11826966",
+    "title": "Privacy-Preserving Modulation Classification: Comparing Differential Privacy, Federated Learning, and Homomorphic Encryption",
+    "venue": "2026 Cyber Awareness and Research Symposium (CARS)",
+    "publisher": "IEEE",
+    "authors": "Minara Sooriyaarachchi, Ahmed Abdelhadi",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 23.229649,
+    "score": 32.229648999999995,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1145/3872815",
+    "url": "https://doi.org/10.1145/3872815",
+    "title": "LLMVulFinder: Letting Large Language Models Tell All",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "publisher": "ACM",
+    "authors": "Wang Yan, Fu Dehang, Zheng Yanan, et al.",
+    "date": "2026-12-18",
+    "type": "Rivista",
+    "abstract": "In recent years, extensive research has been conducted on vulnerability detection using Machine Learning (ML) and Large Language Models (LLMs). A significant challenge is the absence of an effective paradigm for training LLMs to achieve high accuracy in vulnerability detection while providing clear root-cause explanations in natural language. This paper presents LLMVulFinder, a methodology that enables small LLMs (parameter size < 10B) to effectively identify vulnerable code while providing root-cause explanations. It consists of a specialized labeler and vulnerability detector. The labeler uses CWE and CVE content with LLMs’ reasoning capabilities to label code pairs, identifying both vulnerabilities and their corresponding fixes to build root-cause explanations for training. The training dataset is distilled from GPT-4o by transforming vulnerability detection from an identification task into a verification task. The detector is trained using a dataset with those explanations alongside a testing-time scaling strategy called Random-forest Verifier Best-of-N Search (RVBS). Our evaluation of LLMVulFinder, using multiple code LLMs and benchmarks, shows that it marginally exceeds CSLS in in-domain BM, with larger advantages in P-C and on PrimeVul, while generating natural-language explanations. Its in-domain BM exceeds GPT-4o’s by 58.4 points.",
+    "tldr": "",
+    "crossref_score": 9.601126,
+    "score": 31.601126,
+    "summary": {
+      "perche_importante": "Il rilevamento automatico di vulnerabilità con ML e LLM è molto studiato, ma manca un paradigma efficace per addestrare i modelli a ottenere alta accuratezza e, allo stesso tempo, a spiegare in linguaggio naturale la causa radice della vulnerabilità. Le spiegazioni sono essenziali per la triage e la remediation da parte degli analisti. Rendere possibile questo risultato con LLM piccoli (<10B parametri) ha un impatto pratico sul dispiegamento in contesti con risorse limitate.",
+      "riassunto": "LLMVulFinder è una metodologia composta da un labeler specializzato e da un detector di vulnerabilità. Il labeler sfrutta contenuti CWE e CVE insieme alle capacità di ragionamento degli LLM per etichettare coppie di codice, individuando sia le vulnerabilità sia le relative correzioni, così da costruire spiegazioni di root cause per l'addestramento. Il dataset di training è distillato da GPT-4o, trasformando il rilevamento da compito di identificazione a compito di verifica. Il detector viene addestrato su questi dati con spiegazioni e usa una strategia di scaling al momento del test chiamata Random-forest Verifier Best-of-N Search (RVBS).",
+      "risultati": "La valutazione, condotta con più code LLM e benchmark, mostra che LLMVulFinder supera di poco CSLS nel BM in-domain, con vantaggi maggiori su P-C e su PrimeVul, producendo in più spiegazioni in linguaggio naturale. Il suo BM in-domain supera quello di GPT-4o di 58,4 punti.",
+      "parole_chiave": [
+        "vulnerability detection",
+        "large language models",
+        "root-cause explanation",
+        "knowledge distillation",
+        "test-time scaling"
+      ]
+    }
+  }
+]
