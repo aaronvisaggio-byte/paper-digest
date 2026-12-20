@@ -1,0 +1,108 @@
+[
+  {
+    "doi": "10.1007/s43926-026-00523-3",
+    "url": "https://doi.org/10.1007/s43926-026-00523-3",
+    "title": "A systematic review of deep learning based intrusion detection for Internet of Things networks",
+    "venue": "Discover Internet of Things",
+    "publisher": "Springer",
+    "authors": "Chhakchhuak Laldinsanga, Jamal Hussain, Verónica Vargas-Alejo",
+    "date": "2026-12-19",
+    "type": "Rivista",
+    "abstract": "Internet of Things (IoT) devices now outnumber the security measures meant to protect them, and each new device is a potential entry point for attackers. Automated intrusion detection systems (IDS) that run without constant human oversight have become necessary. Deep learning (DL) is among the strongest tools for this task, learning spatial and temporal patterns from raw traffic and removing manual feature engineering. We reviewed 173 studies published between 2020 and 2026 following Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. The dominant trend is a shift toward hybrid architectures: CNN-LSTM combinations, Graph Neural Networks (GNNs), and transformer models, which routinely exceed 99% accuracy on benchmarks such as CICIoT2023, Edge-IIoTset, and BoT-IoT. Those numbers hide a deeper tension we formalise as the IDS Trilemma: no method delivers strong detection, fast inference, and a small enough footprint for real edge hardware at once. We define the trilemma, operationalise it with measurable indicators, and position representative studies on its three axes, finding that only one reports hardware-validated measurements on all three. Recent work responds in three ways: lightweight architectures (quantised TCNs, EdgeBERT, CNN-LSTM hybrids), GAN-generated traffic to correct class imbalance, and Federated Learning (FL) to train without centralising data. A meta-analysis shows reported accuracy depends more on dataset and evaluation protocol than architecture, and fewer than one in ten studies report any latency, memory, or on-device metric. Key gaps remain: little hardware-in-the-loop testing, fragility to adversarial evasion and poisoning, and Explainable AI (XAI) overhead. The field should prioritise deployable, privacy-respecting, transparent systems over marginal accuracy gains.",
+    "tldr": "",
+    "crossref_score": 12.721462,
+    "score": 43.721462,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Internet of Things (IoT) devices now outnumber the security measures meant to protect them, and each new device is a potential entry point for attackers. Automated intrusion detection systems (IDS) that run without constant human oversight have become necessary. Deep learning (DL) is among the strongest tools for this task, learning spatial and temporal patterns from raw traffic and removing manual feature engineering. We reviewed 173 studies published between 2020 and 2026 following Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. The dominant trend is a shift toward hybrid architectures: CNN-LSTM combinations, Graph Neural Networks (GNNs), and transformer models, which routinely exceed 99% accuracy on benchmarks such as CICIoT2023, Edge-IIoTset, and BoT-IoT. Those numbers hide a deeper tension we formalise as the IDS Trilemma: no method delivers strong detection, fast inference, and a small enough footprint for real edge hardware at once. We define the trilemma, operationalise it with measurable indicators, and position representative studies on its three axes, finding that only one reports hardware-validated measurements on all three. Recent work responds in three ways: lightweight architectures (quantised TCNs, EdgeBERT, CNN-LSTM hybrids), GAN-generated traffic to correct class imbalance, and Federated Learning (FL) to train without centralising data. A meta-analysis shows reported accuracy depends more on dataset and evaluation protocol than architecture, and fewer than one in ten studies report any latency, memory, or on-device metric. Key gaps remain: little hardware-in-the-loop testing, fragility to adversarial evasion and poisoning, and Explainable AI (XAI) overhead. The field should prioritise deployable, privacy-respecting, transparent systems over marginal accuracy gains.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1007/s11416-026-00664-7",
+    "url": "https://doi.org/10.1007/s11416-026-00664-7",
+    "title": "Reliability auditing of explanations for machine-learning-based intrusion detection systems",
+    "venue": "Journal of Computer Virology and Hacking Techniques",
+    "publisher": "Springer",
+    "authors": "Elijah M. Maseno, Yanxia Sun, Zenghui Wang",
+    "date": "2026-08-24",
+    "type": "Rivista",
+    "abstract": "Machine-learning-based intrusion detection systems can learn nonlinear and interaction-based traffic patterns that are difficult to capture using static rules, but their predictions remain difficult to interpret reliably in analyst-facing cybersecurity workflows. This paper proposes a unified quantitative framework for auditing the reliability of Explainable Artificial Intelligence (XAI) in intrusion detection systems. The framework combines SHAP attributions with permutation-based functional importance, SHAP-permutation rank agreement, sufficiency and comprehensiveness retraining tests, retraining-stability analysis, spurious-feature injection, and a composite XAI reliability radar profile. The framework is evaluated on UNSW-NB15 and IoT-ToN using XGBoost, Logistic Regression, and Random Forest. Final performance is reported on untouched test dataset after training-only cross-validation and model selection. On UNSW-NB15, Random Forest and XGBoost achieved comparable held-out performance, with ROC AUC, PR AUC, and F1-scores of 0.9862, 0.9934, and 0.9231 for Random Forest, and 0.9858, 0.9932, and 0.9217 for XGBoost. Logistic Regression performed lower, with scores of 0.9695, 0.9774, and 0.9037. On IoT-ToN, XGBoost and Random Forest achieved near-ceiling performance, with ROC AUC values of 0.9994 and F1-scores of 0.9867 and 0.9879, respectively, while Logistic Regression degraded substantially, with ROC AUC of 0.8502 and F1-score of 0.6081. The reliability results show that high predictive performance does not automatically imply trustworthy explanations. Logistic Regression produced the most stable explanations, but its weaker detection performance limited its practical suitability. Among the high-performing models, XGBoost provided the strongest balance on IoT-ToN, while Random Forest provided the strongest balance on UNSW-NB15. These findings demonstrate the need to evaluate XAI-enabled intrusion detection using both predictive metrics and quantitative explanation-reliability diagnostics.",
+    "tldr": "",
+    "crossref_score": 12.38657,
+    "score": 40.38657,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Machine-learning-based intrusion detection systems can learn nonlinear and interaction-based traffic patterns that are difficult to capture using static rules, but their predictions remain difficult to interpret reliably in analyst-facing cybersecurity workflows. This paper proposes a unified quantitative framework for auditing the reliability of Explainable Artificial Intelligence (XAI) in intrusion detection systems. The framework combines SHAP attributions with permutation-based functional importance, SHAP-permutation rank agreement, sufficiency and comprehensiveness retraining tests, retraining-stability analysis, spurious-feature injection, and a composite XAI reliability radar profile. The framework is evaluated on UNSW-NB15 and IoT-ToN using XGBoost, Logistic Regression, and Random Forest. Final performance is reported on untouched test dataset after training-only cross-validation and model selection. On UNSW-NB15, Random Forest and XGBoost achieved comparable held-out performance, with ROC AUC, PR AUC, and F1-scores of 0.9862, 0.9934, and 0.9231 for Random Forest, and 0.9858, 0.9932, and 0.9217 for XGBoost. Logistic Regression performed lower, with scores of 0.9695, 0.9774, and 0.9037. On IoT-ToN, XGBoost and Random Forest achieved near-ceiling performance, with ROC AUC values of 0.9994 and F1-scores of 0.9867 and 0.9879, respectively, while Logistic Regression degraded substantially, with ROC AUC of 0.8502 and F1-score of 0.6081. The reliability results show that high predictive performance does not automatically imply trustworthy explanations. Logistic Regression produced the most stable explanations, but its weaker detection performance limited its practical suitability. Among the high-performing models, XGBoost provided the strongest balance on IoT-ToN, while Random Forest provided the strongest balance on UNSW-NB15. These findings demonstrate the need to evaluate XAI-enabled intrusion detection using both predictive metrics and quantitative explanation-reliability diagnostics.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/aipeg72053.2026.11824375",
+    "url": "https://doi.org/10.1109/aipeg72053.2026.11824375",
+    "title": "Privacy-Preserving Federated Learning Architectures for Cross-Institutional Fraud Detection",
+    "venue": "2026 International Conference on Artificial Intelligence and Project Engineering Governance (AIPEG)",
+    "publisher": "IEEE",
+    "authors": "Dharam Pal Singh",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 20.447556,
+    "score": 29.447556,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/cars70730.2026.11826566",
+    "url": "https://doi.org/10.1109/cars70730.2026.11826566",
+    "title": "Structural Attack Vectors in Adversarial LLM Prompts: A Topic Modeling Analysis of the WildJailbreak Corpus",
+    "venue": "2026 Cyber Awareness and Research Symposium (CARS)",
+    "publisher": "IEEE",
+    "authors": "Dominic Wilson",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 16.770924,
+    "score": 28.770924,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1145/3848640",
+    "url": "https://doi.org/10.1145/3848640",
+    "title": "Consistent Explainers or Unreliable Narrators: Systematic Differences in Consistency and Sensitivity Across Large Language Models for Group Recommendations",
+    "venue": "ACM Transactions on Recommender Systems",
+    "publisher": "ACM",
+    "authors": "Cedric Waterschoot, Nava Tintarev, Francesco Barile",
+    "date": "2026-12-18",
+    "type": "Rivista",
+    "abstract": "Group Recommender Systems (GRS) face the challenge of combining conflicting individual preferences. While Large Language Models (LLMs) are increasingly integrated into GRS, they may introduce risks regarding output inconsistency or sensitivity to group characteristics. In this article, we analyze LLMs acting as both decision-makers and explanation generators for group recommendations. We contribute a novel dataset featuring fictitious group preferences, top-10 recommendations, and natural language explanations. Explanations are generated across multiple LLMs, testing differences between model families ( GPT-OSS vs. Mistral ) and model sizes. Our methodology evaluates recommendations and explanations against traditional social choice-based aggregation strategies across domains (abstract, low-stakes, and high-stakes) and group configurations (uniform, divergent, coalitional, or minority). Findings reveal that the choice of LLM backbone is the primary driver of variance in recommendation quality and recommendation procedures detailed in the explanations. We found a clear divergence across model families. GPT-OSS provided consistent rankings, while Mistral exhibited more sensitivity to domain and group configurations. While main effects for domain and group configuration were not found, significant higher-order interactions suggest performance effects persist in specific combinations of configuration, domain, and aggregation strategy. We further discuss LLM roles in mitigating cold-start issues and group moderation, alongside drawbacks like transparency and privacy.",
+    "tldr": "",
+    "crossref_score": 9.368937,
+    "score": 28.368937000000003,
+    "summary": {
+      "perche_importante": "I sistemi di raccomandazione di gruppo devono conciliare preferenze individuali in conflitto, e l'integrazione sempre più diffusa degli LLM introduce rischi di incoerenza degli output e di sensibilità alle caratteristiche del gruppo. Gli LLM fungono sia da decisori sia da generatori di spiegazioni, quindi la loro affidabilità incide direttamente su trasparenza e fiducia degli utenti. Capire quanto la scelta del modello condizioni qualità e procedure descritte è rilevante per chi progetta questi sistemi in contesti a bassa e ad alta posta in gioco.",
+      "riassunto": "Gli autori analizzano LLM che producono raccomandazioni di gruppo (top-10) e le relative spiegazioni in linguaggio naturale. Introducono un nuovo dataset con preferenze di gruppo fittizie, raccomandazioni top-10 e spiegazioni. Le spiegazioni sono generate con più LLM, confrontando famiglie di modelli (GPT-OSS vs. Mistral) e dimensioni diverse. Raccomandazioni e spiegazioni sono valutate rispetto alle strategie di aggregazione tradizionali basate sulla social choice, in tre domini (astratto, a basso rischio, ad alto rischio) e quattro configurazioni di gruppo (uniforme, divergente, coalizionale, di minoranza).",
+      "risultati": "L'abstract riporta che la scelta del backbone LLM è il principale fattore di varianza nella qualità delle raccomandazioni e nelle procedure di raccomandazione descritte nelle spiegazioni. GPT-OSS ha fornito ranking coerenti, mentre Mistral è risultato più sensibile a dominio e configurazione del gruppo. Non emergono effetti principali di dominio e configurazione, ma interazioni di ordine superiore significative tra configurazione, dominio e strategia di aggregazione. L'abstract non fornisce cifre specifiche; discute inoltre il ruolo degli LLM nel cold-start e nella moderazione di gruppo, e i limiti su trasparenza e privacy.",
+      "parole_chiave": [
+        "group recommender systems",
+        "large language models",
+        "explainability",
+        "social choice aggregation",
+        "consistency"
+      ]
+    }
+  }
+]
