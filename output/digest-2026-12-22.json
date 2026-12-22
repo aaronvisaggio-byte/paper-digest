@@ -1,0 +1,114 @@
+[
+  {
+    "doi": "10.1007/s44163-026-02363-0",
+    "url": "https://doi.org/10.1007/s44163-026-02363-0",
+    "title": "An integrative theoretical model of AI-supported cybersecurity governance and organizational resilience",
+    "venue": "Discover Artificial Intelligence",
+    "publisher": "Springer",
+    "authors": "Irlenys Tersek",
+    "date": "2026-09-26",
+    "type": "Rivista",
+    "abstract": "This paper develops an integrative theoretical model explaining how and when AI-supported cybersecurity governance may contribute to organizational resilience. Using a theory-synthesis design and an integrative literature review, it connects scholarship on organizational resilience, cybersecurity governance, artificial intelligence governance, human-AI decision-making, adversarial machine learning, risk governance, organizational learning, and dynamic capabilities. AI-supported cybersecurity governance is conceptualized as a formal organizational arrangement through which heterogeneous AI-generated evidence–including predictive scores, anomaly signals, generative summaries, and semi-autonomous recommendations—is institutionally translated into cybersecurity direction, oversight, prioritization, coordination, reporting, accountability, and learning. The model identifies an AI-specific positive pathway: continuous processing at scale, heterogeneous-data fusion, nonlinear and cross-system pattern detection, probabilistic forecasting, rapid updating, and automated synthesis may create incremental governance value beyond periodic rule-based business intelligence or exclusively human analysis. These affordances are converted into organizational resilience through five governance mechanisms: enhanced visibility, improved prioritization, stronger coordination, more informed oversight, and structured organizational learning. Dynamic capabilities explain how these mechanisms support sensing, seizing, and reconfiguring, while organizational resilience is represented through anticipation, coping, and adaptation. The same pathway may be weakened or reversed by automation bias, model opacity, adversarial manipulation, vendor opacity, false prioritization, data-quality failure, and accountability gaps. The paper makes three contributions. First, it defines AI-supported cybersecurity governance as a distinct organizational construct and separates it from conventional cybersecurity governance, cybersecurity maturity, firm-wide AI capability, and isolated operational AI use. Second, it explains what AI changes in the positive pathway while explicitly recognizing heterogeneity across model classes and deployment arrangements. Third, it specifies external scope conditions, internal boundary conditions, and failure modes that make the proposed relationships testable and non-deterministic.",
+    "tldr": "",
+    "crossref_score": 19.966503,
+    "score": 47.966503,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "This paper develops an integrative theoretical model explaining how and when AI-supported cybersecurity governance may contribute to organizational resilience. Using a theory-synthesis design and an integrative literature review, it connects scholarship on organizational resilience, cybersecurity governance, artificial intelligence governance, human-AI decision-making, adversarial machine learning, risk governance, organizational learning, and dynamic capabilities. AI-supported cybersecurity governance is conceptualized as a formal organizational arrangement through which heterogeneous AI-generated evidence–including predictive scores, anomaly signals, generative summaries, and semi-autonomous recommendations—is institutionally translated into cybersecurity direction, oversight, prioritization, coordination, reporting, accountability, and learning. The model identifies an AI-specific positive pathway: continuous processing at scale, heterogeneous-data fusion, nonlinear and cross-system pattern detection, probabilistic forecasting, rapid updating, and automated synthesis may create incremental governance value beyond periodic rule-based business intelligence or exclusively human analysis. These affordances are converted into organizational resilience through five governance mechanisms: enhanced visibility, improved prioritization, stronger coordination, more informed oversight, and structured organizational learning. Dynamic capabilities explain how these mechanisms support sensing, seizing, and reconfiguring, while organizational resilience is represented through anticipation, coping, and adaptation. The same pathway may be weakened or reversed by automation bias, model opacity, adversarial manipulation, vendor opacity, false prioritization, data-quality failure, and accountability gaps. The paper makes three contributions. First, it defines AI-supported cybersecurity governance as a distinct organizational construct and separates it from conventional cybersecurity governance, cybersecurity maturity, firm-wide AI capability, and isolated operational AI use. Second, it explains what AI changes in the positive pathway while explicitly recognizing heterogeneity across model classes and deployment arrangements. Third, it specifies external scope conditions, internal boundary conditions, and failure modes that make the proposed relationships testable and non-deterministic.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1186/s12958-026-01628-8",
+    "url": "https://doi.org/10.1186/s12958-026-01628-8",
+    "title": "Artificial intelligence and research integrity in reproductive medicine: reproducibility, transparency, accountability, and responsible translation",
+    "venue": "Reproductive Biology and Endocrinology",
+    "publisher": "Springer",
+    "authors": "Amir Masoud Firouzabadi, Farzaneh Fesahat",
+    "date": "2026-10-26",
+    "type": "Rivista",
+    "abstract": "Artificial intelligence (AI) is increasingly being investigated across reproductive medicine, including semen analysis, sperm detection and selection, oocyte and embryo assessment, prediction of assisted reproductive technology outcomes, clinical decision support, and integration of multi-omics data. Large language models and generative AI are also emerging as tools for scientific writing, education, documentation, and research support. This review critically examines the current applications, clinical readiness, and research-integrity implications of AI in reproductive medicine. Although many models demonstrate promising performance in classification, ranking, or outcome prediction, the available evidence remains predominantly retrospective, task-specific, and derived from single-center or internally validated datasets. High technical performance does not necessarily translate into improved cumulative live birth, patient safety, cost-effectiveness, workflow efficiency, or equitable clinical outcomes. Important barriers include dataset heterogeneity, limited external and prospective validation, inadequate calibration assessment, data leakage, algorithmic bias, limited interpretability, privacy and cybersecurity risks, and vulnerability to performance drift. Generative AI introduces additional concerns, including fabricated references, inaccurate scientific summaries, undisclosed contributions, confidentiality breaches, and the generation or alteration of images that may be misrepresented as empirical evidence. Responsible translation therefore requires transparent reporting, independent temporal and geographic validation, subgroup and fairness analyses, prospective clinical-impact evaluation, preservation of data and model provenance, and continuous post-deployment surveillance. Current international guidance further emphasizes that AI systems cannot qualify as authors and that accountable human researchers must verify generated content and disclose material AI use. AI should presently be regarded as an assistive technology that augments, rather than replaces, embryologists, clinicians, and researchers. Future progress will depend on multicenter prospective studies using patient-important outcomes, design-appropriate reporting frameworks, risk-based regulatory oversight, and clearly defined human accountability throughout the AI lifecycle.",
+    "tldr": "",
+    "crossref_score": 10.31127,
+    "score": 41.31127,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Artificial intelligence (AI) is increasingly being investigated across reproductive medicine, including semen analysis, sperm detection and selection, oocyte and embryo assessment, prediction of assisted reproductive technology outcomes, clinical decision support, and integration of multi-omics data. Large language models and generative AI are also emerging as tools for scientific writing, education, documentation, and research support. This review critically examines the current applications, clinical readiness, and research-integrity implications of AI in reproductive medicine. Although many models demonstrate promising performance in classification, ranking, or outcome prediction, the available evidence remains predominantly retrospective, task-specific, and derived from single-center or internally validated datasets. High technical performance does not necessarily translate into improved cumulative live birth, patient safety, cost-effectiveness, workflow efficiency, or equitable clinical outcomes. Important barriers include dataset heterogeneity, limited external and prospective validation, inadequate calibration assessment, data leakage, algorithmic bias, limited interpretability, privacy and cybersecurity risks, and vulnerability to performance drift. Generative AI introduces additional concerns, including fabricated references, inaccurate scientific summaries, undisclosed contributions, confidentiality breaches, and the generation or alteration of images that may be misrepresented as empirical evidence. Responsible translation therefore requires transparent reporting, independent temporal and geographic validation, subgroup and fairness analyses, prospective clinical-impact evaluation, preservation of data and model provenance, and continuous post-deployment surveillance. Current international guidance further emphasizes that AI systems cannot qualify as authors and that accountable human researchers must verify generated content and disclose material AI use. AI should presently be regarded as an assistive technology that augments, rather than replaces, embryologists, clinicians, and researchers. Future progress will depend on multicenter prospective studies using patient-important outcomes, design-appropriate reporting frameworks, risk-based regulatory oversight, and clearly defined human accountability throughout the AI lifecycle.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1145/3799693",
+    "url": "https://doi.org/10.1145/3799693",
+    "title": "A Systematic Literature Review on Large Language Models for Automated Program Repair",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "publisher": "ACM",
+    "authors": "Quanjun Zhang, Chunrong Fang, Yang Xie, et al.",
+    "date": "2026-12-16",
+    "type": "Rivista",
+    "abstract": "Automated Program Repair (APR) attempts to patch software bugs and reduce manual debugging efforts. Very recently, with the advances in Large Language Models (LLMs), a rapidly increasing number of APR techniques have been proposed, significantly facilitating software development and maintenance and demonstrating remarkable performance. However, due to ongoing explorations in the LLM-based APR field, it is challenging for researchers to understand the current achievements, challenges, and potential opportunities. This work provides the first systematic literature review to summarize the applications of LLMs in APR between 2020 and 2025. We analyze 189 relevant articles from LLMs, APR and their integration perspectives. First, we categorize existing popular LLMs that are applied to support APR and outline four types of utilization strategies for their deployment. Besides, we detail some specific repair scenarios that benefit from LLMs, e.g., semantic bugs and security vulnerabilities. Furthermore, we discuss several critical aspects of integrating LLMs into APR research, e.g., input forms and open science. Finally, we highlight a set of challenges remaining to be investigated and the potential guidelines for future research. Overall, our article provides a systematic overview of the research landscape to the APR community, helping researchers gain a comprehensive understanding of achievements and promote future research. Our artifacts are publicly available at the GitHub repository: https://github.com/iSEngLab/AwesomeLLM4APR .",
+    "tldr": "",
+    "crossref_score": 8.581268,
+    "score": 27.581268,
+    "summary": {
+      "perche_importante": "Il Automated Program Repair (APR) mira a correggere automaticamente i bug del software e a ridurre il lavoro manuale di debugging. Con l'avvento dei Large Language Models (LLM) il numero di tecniche APR proposte è cresciuto rapidamente, ma l'esplorazione ancora in corso rende difficile per i ricercatori capire risultati raggiunti, sfide aperte e opportunità. Una sintesi sistematica del settore, che include anche la riparazione di vulnerabilità di sicurezza, offre una mappa utile per orientare la ricerca futura.",
+      "riassunto": "Il lavoro è una revisione sistematica della letteratura sull'uso degli LLM nell'APR, relativa al periodo 2020-2025, che analizza 189 articoli rilevanti da tre prospettive: LLM, APR e la loro integrazione. Gli autori classificano gli LLM più diffusi impiegati a supporto dell'APR e individuano quattro tipi di strategie di utilizzo per il loro dispiegamento. Descrivono poi scenari di riparazione specifici che beneficiano degli LLM, come i bug semantici e le vulnerabilità di sicurezza. Infine discutono aspetti critici dell'integrazione, tra cui le forme di input e l'open science.",
+      "risultati": "L'abstract non riporta risultati quantitativi, a parte il numero di articoli analizzati (189, periodo 2020-2025). Il contributo dichiarato è la prima revisione sistematica sull'applicazione degli LLM all'APR, con una tassonomia degli LLM e delle quattro strategie di utilizzo, l'analisi di scenari di riparazione e aspetti di integrazione, e l'individuazione di sfide aperte e linee guida per la ricerca futura. Gli artefatti sono pubblicamente disponibili in un repository GitHub (iSEngLab/AwesomeLLM4APR).",
+      "parole_chiave": [
+        "automated program repair",
+        "large language models",
+        "systematic literature review",
+        "vulnerability repair",
+        "software maintenance"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/eeae71468.2026.11829384",
+    "url": "https://doi.org/10.1109/eeae71468.2026.11829384",
+    "title": "A Differentiated Methodology for Teaching Artificial Intelligence and Cybersecurity to Students in Engineering, Technical, and Humanities Specialties",
+    "venue": "2026 11th International Conference on Energy Efficiency and Agricultural Engineering (EE&amp;AE)",
+    "publisher": "IEEE",
+    "authors": "Teodora Hristova",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 17.566212,
+    "score": 26.566212,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/cicon71191.2026.11822950",
+    "url": "https://doi.org/10.1109/cicon71191.2026.11822950",
+    "title": "SecureIoT: A Zero Trust and Machine Learning Driven Multi Layer Security Framework for IoT Systems",
+    "venue": "2026 International Conference on Converging Intelligence (CICON)",
+    "publisher": "IEEE",
+    "authors": "Jay Parmar, Shradhha Solanki, Parva Kumar, Pravina K. Parmar",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "With the emergence of IoT in critical infrastructures, the shortcomings of traditional perimeter security tend to become increasingly apparent. This paper presents SecureIoT, a multi-layer structure providing a unique ability to combine Zero Trust Architecture (ZTA) with cutting-edge systems of intrusion detection based on machine learning to create a continuous and flexible model of security. SecureIoT consists of five layers: ESP32 devices secured through TLS, a Zero Trust gateway utilizing token based authentication and policy defined role based access controls (RLS), a network security layer leveraging Isolation Forest and Random Forest classifiers via Scapy, a cloud based backend powered by Supabase, and a front end display built using React. Utilizing a composite risk score, SecureIoT enables a unified assessment of potential threats by collating device-level anomaly signals with network traffic features into a single risk metric. In simulated testing of ARP spoofing, port scanning and DDoS attack scenarios, SecureIoT demonstrated 96.9% detection rates with less than 2.4% false positive rates and sub-60 ms total latency. Consequently, SecureIoT integrates ZTA with edge executable machine learning technologies to provide a production-level cloud-native threat visibility solution for heterogeneous IoT ecosystems.",
+    "tldr": "",
+    "crossref_score": 14.458988,
+    "score": 26.458987999999998,
+    "summary": {
+      "perche_importante": "L'adozione dell'IoT nelle infrastrutture critiche mette in evidenza i limiti della sicurezza perimetrale tradizionale, poco adatta ad ambienti eterogenei e distribuiti. Un modello che unisca Zero Trust e rilevamento delle intrusioni basato su machine learning punta a una sicurezza continua e adattiva. L'impatto pratico è la possibilità di avere visibilità sulle minacce in modo cloud-native e con latenze contenute.",
+      "riassunto": "Gli autori propongono SecureIoT, un framework a cinque livelli che integra Zero Trust Architecture e IDS basati su ML. I livelli sono: dispositivi ESP32 protetti con TLS; un gateway Zero Trust con autenticazione a token e controllo degli accessi basato su ruoli definito da policy (RLS); un livello di sicurezza di rete che usa classificatori Isolation Forest e Random Forest con Scapy; un backend cloud basato su Supabase; un front end in React. Un punteggio di rischio composito combina le anomalie rilevate a livello di dispositivo con le caratteristiche del traffico di rete in un'unica metrica di rischio, per una valutazione unificata delle minacce.",
+      "risultati": "In test simulati con scenari di ARP spoofing, port scanning e DDoS, SecureIoT ha ottenuto un tasso di rilevamento del 96,9%, con falsi positivi inferiori al 2,4% e una latenza totale inferiore a 60 ms. Gli autori sostengono che l'integrazione di ZTA e ML eseguibile sull'edge offra una soluzione di visibilità delle minacce di livello produttivo per ecosistemi IoT eterogenei. Si tratta però di risultati ottenuti in simulazione, come indicato nell'abstract.",
+      "parole_chiave": [
+        "IoT security",
+        "Zero Trust Architecture",
+        "intrusion detection",
+        "Isolation Forest",
+        "Random Forest"
+      ]
+    }
+  }
+]
