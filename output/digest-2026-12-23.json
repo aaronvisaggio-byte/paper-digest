@@ -1,0 +1,120 @@
+[
+  {
+    "doi": "10.1145/3874854",
+    "url": "https://doi.org/10.1145/3874854",
+    "title": "Privacy-Preserving Federated Learning Supporting Efficient Training and Secure Aggregation",
+    "venue": "ACM Transactions on Intelligent Systems and Technology",
+    "publisher": "ACM",
+    "authors": "Chun-I Fan, Ming-Feng Tsai, En-Chi Chung, et al.",
+    "date": "2026-12-22",
+    "type": "Rivista",
+    "abstract": "Recent privacy regulations have imposed significant constraints on the use of personal data for machine learning. Federated learning (FL) mitigates the direct exposure of local training data by enabling users to train models locally, but information may still be inferred from model updates, and client dropout can further affect the efficiency and reliability of the training process. To address these challenges, we propose a Hybrid Noise Mechanism that coordinates randomized partial differential privacy (DP) protection with inter-client parameter sharing and mixing to reduce the exposure of client-specific model information while preserving model utility. Specifically, each client model update is partitioned into multiple parameter segments, where a randomly selected subset is protected using DP and the remaining segments are protected through inter-client parameter sharing and mixing under the adopted non-colluding honest-but-curious setting. The resulting protected model updates are subsequently transmitted to the central server for aggregation, thereby supporting secure aggregation of protected client updates as defined in this work. Unlike applying DP to the complete model update, the proposed mechanism reduces the amount of DP perturbation while maintaining competitive model utility and supporting training under client dropout. Experimental results on CIFAR-10 and CIFAR-100 with multiple neural network architectures show that the proposed mechanism maintains model performance close to standard FL in most evaluated settings while generally reducing the success of membership inference attacks. The results demonstrate a competitive trade-off between privacy protection, model utility, and training efficiency under the considered experimental settings.",
+    "tldr": "",
+    "crossref_score": 16.976105,
+    "score": 41.976105000000004,
+    "summary": {
+      "perche_importante": "Le normative sulla privacy limitano l'uso di dati personali nel machine learning. Il federated learning evita l'esposizione diretta dei dati locali, ma gli aggiornamenti dei modelli possono comunque far trapelare informazioni, e l'abbandono dei client (dropout) compromette efficienza e affidabilità dell'addestramento. Trovare un compromesso tra privacy, utilità del modello ed efficienza è quindi un problema pratico rilevante per le implementazioni reali di FL.",
+      "riassunto": "Gli autori propongono un Hybrid Noise Mechanism che combina una protezione parziale e randomizzata tramite differential privacy (DP) con la condivisione e il mescolamento di parametri tra client. L'aggiornamento di ogni client viene suddiviso in più segmenti di parametri: un sottoinsieme scelto casualmente è protetto con DP, mentre i segmenti restanti sono protetti tramite condivisione e mixing tra client, nel modello di minaccia honest-but-curious senza collusione. Gli aggiornamenti protetti sono poi inviati al server centrale, che li aggrega, realizzando la secure aggregation nel senso definito nel lavoro. A differenza dell'applicazione di DP all'intero aggiornamento, il meccanismo riduce la quantità di rumore DP introdotto e supporta l'addestramento in presenza di dropout dei client.",
+      "risultati": "Gli esperimenti su CIFAR-10 e CIFAR-100, con diverse architetture di reti neurali, mostrano che il meccanismo mantiene prestazioni vicine a quelle del FL standard nella maggior parte dei contesti valutati. In generale riduce anche il successo degli attacchi di membership inference. L'abstract non riporta cifre specifiche; gli autori concludono che il compromesso tra privacy, utilità del modello ed efficienza di addestramento è competitivo nelle condizioni sperimentali considerate.",
+      "parole_chiave": [
+        "federated learning",
+        "differential privacy",
+        "secure aggregation",
+        "membership inference attack",
+        "client dropout"
+      ]
+    }
+  },
+  {
+    "doi": "10.1038/s41598-026-69924-2",
+    "url": "https://doi.org/10.1038/s41598-026-69924-2",
+    "title": "Anomaly detection of internet of medical things cyberattacks using federated learning",
+    "venue": "Scientific Reports",
+    "publisher": "Springer",
+    "authors": "Sarah Alfayz, Sarah Alrasheed, Maha AlMarri, Ahmed Aljughaiman",
+    "date": "2026-09-30",
+    "type": "Rivista",
+    "abstract": "Devices connected to the Internet of Medical Things (IoMT) handle sensitive patient data under strict privacy and resource constraints. Centralized intrusion detection introduces privacy risks and communication bottlenecks, while existing Federated Learning (FL) solutions struggle with class imbalance and data heterogeneity. This paper proposes One-Shot Federated Anomaly Detection (OneShot-FedAD), which completes feature selection and model training in a single communication round, eliminating iterative weight exchange. It integrates Federated Differential Privacy Mutual Information (DP-MI) for feature selection, local Synthetic Minority Oversampling Technique (SMOTE) to reduce false alarms without sharing raw data, and Adaptive Weighted Aggregation (AWA) based on each client’s local validation F1-score. Across seven experiments on CICIoMT2024 and WUSTL-EHMS-2020, LightGBM achieves 99.75% accuracy and 99.87% F1-score on CICIoMT2024, stable across five random seeds (99.88% ± 0.01%, 95% CI), and 93.77% accuracy with 55.70% attack recall on WUSTL-EHMS-2020, reflecting severe class imbalance on this smaller dataset. DP-MI reduces the feature space by 28.57–44.44%. With per-client uploads under 350 KB, a 1.7 MB aggregated model, and 9.01–24.14 µs inference latency (72–193 µs under an 8 $$\\times $$ hardware slowdown), OneShot-FedAD is feasible on 512 MB edge devices.",
+    "tldr": "",
+    "crossref_score": 12.833155,
+    "score": 34.833155,
+    "summary": {
+      "perche_importante": "I dispositivi dell'Internet of Medical Things gestiscono dati sensibili dei pazienti con forti vincoli di privacy e di risorse. Il rilevamento centralizzato delle intrusioni crea rischi per la privacy e colli di bottiglia nella comunicazione. Le soluzioni di Federated Learning esistenti, inoltre, faticano con lo sbilanciamento delle classi e l'eterogeneità dei dati, limitando la protezione pratica di questi ambienti.",
+      "riassunto": "Gli autori propongono OneShot-FedAD, un framework di rilevamento di anomalie federato che esegue selezione delle feature e addestramento in un solo round di comunicazione, evitando lo scambio iterativo dei pesi. La selezione delle feature si basa su Federated Differential Privacy Mutual Information (DP-MI). Ogni client applica localmente SMOTE per gestire lo sbilanciamento delle classi e ridurre i falsi allarmi senza condividere dati grezzi. L'aggregazione avviene con Adaptive Weighted Aggregation (AWA), che pesa i client in base all'F1-score di validazione locale. La valutazione comprende sette esperimenti sui dataset CICIoMT2024 e WUSTL-EHMS-2020.",
+      "risultati": "Su CICIoMT2024, LightGBM raggiunge un'accuratezza del 99,75% e un F1-score del 99,87%, stabile su cinque seed casuali (99,88% ± 0,01%, IC al 95%). Su WUSTL-EHMS-2020 ottiene un'accuratezza del 93,77% ma un recall sugli attacchi del 55,70%, a riflesso del forte sbilanciamento di questo dataset più piccolo. DP-MI riduce lo spazio delle feature del 28,57–44,44%; gli upload per client sono sotto i 350 KB, il modello aggregato è di 1,7 MB e la latenza di inferenza è di 9,01–24,14 µs (72–193 µs con un rallentamento hardware di 8×), il che rende il metodo fattibile su dispositivi edge da 512 MB.",
+      "parole_chiave": [
+        "federated learning",
+        "Internet of Medical Things",
+        "anomaly detection",
+        "differential privacy",
+        "SMOTE"
+      ]
+    }
+  },
+  {
+    "doi": "10.1007/s10791-026-10664-2",
+    "url": "https://doi.org/10.1007/s10791-026-10664-2",
+    "title": "A dataset-centric survey of IoT intrusion detection datasets for benchmark realism label ambiguity and Cross-Domain generalization",
+    "venue": "Discover Computing",
+    "publisher": "Springer",
+    "authors": "Bishal Chhetry, Rajdeep Kumar Dutta, Rakesh Matam, et al.",
+    "date": "2026-12-22",
+    "type": "Rivista",
+    "abstract": "Machine learning-based intrusion detection systems (IDS) for the Internet of Things (IoT) routinely report accuracies above 99% on public benchmarks, yet these figures are rarely tested against how the underlying datasets were constructed. This survey examines IoT intrusion detection from a dataset-centric perspective, treating dataset design as a determinant of model reliability rather than a fixed evaluation resource. We review most widely used IoT and IoT-related network intrusion datasets released over the past decade, mapping their attack coverage to a hierarchical taxonomy of six IoT attack categories reconnaissance, brute force, DoS/DDoS, malware, injection, and MitM/spoofing and assessing them along protocol diversity, deployment environment, traffic realism, labeling strategy, and malware-lifecycle coverage. To test two of the resulting concerns empirically rather than only descriptively, we (i) train four classical ML models on CICIoT-2023 and evaluate them without retraining on CICIoMT-2024, and (ii) measure feature-level label ambiguity across five datasets using near-duplicate feature-vector analysis. In-domain accuracy exceeds 99% for all four models, but cross-domain accuracy on the unseen healthcare IoMT environment falls to 60.5–72.4%, despite the two datasets sharing more than 98% of their feature schema. Ambiguity analysis finds conflicting labels on near-identical feature vectors in every dataset examined, at rates that, while numerically small (0.005–0.014%), concentrate in regions most likely to affect minority-class and boundary-case detection. These results indicate that near-perfect benchmark accuracy is a poor proxy for deployment-ready generalization.We use this evidence, together with the taxonomy-based dataset audit, to identify recurring weaknesses, including environment skewness, incomplete attack-lifecycle representation, and labeling uncertainty, and to outline requirements for future IoT IDS benchmarks.",
+    "tldr": "",
+    "crossref_score": 11.698026,
+    "score": 33.698026,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Machine learning-based intrusion detection systems (IDS) for the Internet of Things (IoT) routinely report accuracies above 99% on public benchmarks, yet these figures are rarely tested against how the underlying datasets were constructed. This survey examines IoT intrusion detection from a dataset-centric perspective, treating dataset design as a determinant of model reliability rather than a fixed evaluation resource. We review most widely used IoT and IoT-related network intrusion datasets released over the past decade, mapping their attack coverage to a hierarchical taxonomy of six IoT attack categories reconnaissance, brute force, DoS/DDoS, malware, injection, and MitM/spoofing and assessing them along protocol diversity, deployment environment, traffic realism, labeling strategy, and malware-lifecycle coverage. To test two of the resulting concerns empirically rather than only descriptively, we (i) train four classical ML models on CICIoT-2023 and evaluate them without retraining on CICIoMT-2024, and (ii) measure feature-level label ambiguity across five datasets using near-duplicate feature-vector analysis. In-domain accuracy exceeds 99% for all four models, but cross-domain accuracy on the unseen healthcare IoMT environment falls to 60.5–72.4%, despite the two datasets sharing more than 98% of their feature schema. Ambiguity analysis finds conflicting labels on near-identical feature vectors in every dataset examined, at rates that, while numerically small (0.005–0.014%), concentrate in regions most likely to affect minority-class and boundary-case detection. These results indicate that near-perfect benchmark accuracy is a poor proxy for deployment-ready generalization.We use this evidence, together with the taxonomy-based dataset audit, to identify recurring weaknesses, including environment skewness, incomplete attack-lifecycle representation, and labeling uncertainty, and to outline requirements for future IoT IDS benchmarks.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1145/3875643",
+    "url": "https://doi.org/10.1145/3875643",
+    "title": "Persuasion with Large Language Models: A Survey of Empirical Evidence, Study Methodologies, and Ethical Implications",
+    "venue": "ACM Computing Surveys",
+    "publisher": "ACM",
+    "authors": "Sander Noels, Alexander Rogiers, Maarten Buyl, Tijl De Bie",
+    "date": "2026-12-22",
+    "type": "Rivista",
+    "abstract": "The rapid rise of Large Language Models (LLMs) has created new disruptive possibilities for persuasive communication, enabling fully-automated, personalized, and interactive content generation at an unprecedented scale. In this paper, we survey the emerging field of LLM-based persuasion , reviewing empirical studies that measure the influence of LLM Systems on human attitudes and behaviors. We categorize applications across domains such as politics, marketing, public health, e-commerce, and charitable giving, finding that such systems match or exceed human-authored persuasion in most direct comparisons, although slightly more than half of the reported advantages concern perceived rather than measured persuasion and few were observed when the audience knew that the text was AI-generated. Synthesizing recent evidence, we identify key factors influencing this effectiveness, including the interaction approach, model scale and capability, prompt design, personalization, and AI source disclosure. Furthermore, we critically examine the experimental designs and success metrics used to evaluate these Systems, distinguishing between direct behavioral outcomes and proxy indicators. Our survey suggests that the current capabilities of LLM-based persuasion pose profound ethical and societal risks, including to information integrity, fairness and inclusion, privacy, and individual autonomy. These risks underscore the urgent need for ethical guidelines and updated regulatory frameworks.",
+    "tldr": "",
+    "crossref_score": 9.939481,
+    "score": 31.939481,
+    "summary": {
+      "perche_importante": "Gli LLM permettono di generare contenuti persuasivi in modo completamente automatico, personalizzato e interattivo, e su una scala che prima non era possibile. Capire quanto questi sistemi influenzino davvero atteggiamenti e comportamenti è decisivo per ambiti sensibili come politica, marketing, sanità pubblica, e-commerce e raccolta fondi. Le implicazioni toccano l'integrità dell'informazione, l'equità e l'inclusione, la privacy e l'autonomia individuale, e rendono urgente una riflessione su linee guida etiche e quadri normativi.",
+      "riassunto": "Il lavoro è una survey che passa in rassegna gli studi empirici che misurano l'influenza dei sistemi basati su LLM su atteggiamenti e comportamenti umani. Gli studi sono classificati per dominio applicativo: politica, marketing, sanità pubblica, e-commerce e beneficenza. Gli autori sintetizzano le evidenze per individuare i fattori che incidono sull'efficacia: approccio di interazione, scala e capacità del modello, progettazione del prompt, personalizzazione e dichiarazione della fonte AI. Esaminano inoltre in modo critico i disegni sperimentali e le metriche di successo, distinguendo tra esiti comportamentali diretti e indicatori proxy.",
+      "risultati": "Nella maggior parte dei confronti diretti i sistemi basati su LLM eguagliano o superano la persuasione scritta da esseri umani. Tuttavia, poco più della metà dei vantaggi riportati riguarda la persuasione percepita e non quella misurata, e pochi vantaggi emergono quando il pubblico sa che il testo è generato da AI. L'abstract non fornisce altre cifre; la survey conclude che le capacità attuali comportano rischi etici e sociali rilevanti per integrità dell'informazione, equità e inclusione, privacy e autonomia individuale.",
+      "parole_chiave": [
+        "LLM persuasion",
+        "AI-generated content",
+        "personalization",
+        "AI disclosure",
+        "ethical and regulatory risks"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/nca-workshops72443.2026.00059",
+    "url": "https://doi.org/10.1109/nca-workshops72443.2026.00059",
+    "title": "Agent-Based Autonomous Intrusion Detection for Zero-Day Cyber Threats Using Deep Autoencoder and Microservice Architecture",
+    "venue": "2026 24th IEEE International Symposium on Network Computing and Applications Workshops (NCA-Workshops)",
+    "publisher": "IEEE",
+    "authors": "Pranav Sahu, Aamod Vyas, Kotesh Boniya, et al.",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 14.777512,
+    "score": 29.777512,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  }
+]
