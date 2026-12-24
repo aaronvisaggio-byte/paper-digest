@@ -1,0 +1,126 @@
+[
+  {
+    "doi": "10.1007/s10462-026-11683-7",
+    "url": "https://doi.org/10.1007/s10462-026-11683-7",
+    "title": "Graph neural networks for network intrusion detection systems: a comprehensive survey, taxonomy, and empirical evaluation",
+    "venue": "Artificial Intelligence Review",
+    "publisher": "Springer",
+    "authors": "Mohammad Reza Ismaeli Taba, Hadi Zare, Saeed Rakhshani",
+    "date": "2026-09-07",
+    "type": "Rivista",
+    "abstract": "Graph neural networks (GNNs) have emerged as a transformative paradigm for intrusion detection systems (IDSs), addressing limitations of traditional flat-data approaches that fail to capture complex network structures and attack patterns. This survey systematically reviews GNN-driven IDS solutions and introduces a comprehensive taxonomy spanning problem domain specialization, graph construction, feature encoding, learning paradigms, and evaluation methodologies. We analyze existing literature across seven key dimensions, examining node- and edge-level detection tasks, static versus dynamic graph models, and supervised, semi-supervised, and unsupervised learning settings. The review critically evaluates well-known GNN architectures across diverse network environments such as IoT, smart grids, and vehicular networks. To strengthen the quantitative component, we conduct a leakage-controlled study using the UNSW-NB15 dataset and perform a comprehensive performance evaluation of ten representative IDS baselines. Empirical results reveal that graph-based IDS models offer stronger practical advantages in detection rate stability, inference efficiency, and near-real-time applicability compared to conventional tree-based models. These findings suggest that the value of GNN-based IDS should be assessed not solely through aggregate accuracy but also through operational metrics such as detection rate, running time, scalability, and graph construction feasibility.",
+    "tldr": "Empirical results reveal that graph-based IDS models offer stronger practical advantages in detection rate stability, inference efficiency, and near-real-time applicability compared to conventional tree-based models.",
+    "crossref_score": 22.552792,
+    "score": 33.552792,
+    "summary": {
+      "perche_importante": "Gli IDS tradizionali lavorano su dati \"piatti\" (flussi o record tabellari) e non riescono a catturare le strutture complesse della rete né i pattern di attacco che emergono dalle relazioni tra entità. Le GNN offrono un paradigma che modella esplicitamente queste relazioni, con possibili ricadute su ambienti eterogenei come IoT, smart grid e reti veicolari. Il lavoro è utile perché organizza un campo in rapida crescita e invita a valutare questi sistemi anche con metriche operative, non solo con l'accuratezza aggregata.",
+      "riassunto": "Il lavoro è una survey sistematica delle soluzioni di IDS basate su GNN, accompagnata da una tassonomia che copre specializzazione del dominio del problema, costruzione del grafo, codifica delle feature, paradigmi di apprendimento e metodologie di valutazione. La letteratura è analizzata lungo sette dimensioni: compiti di rilevamento a livello di nodo e di arco, modelli di grafo statici e dinamici, apprendimento supervisionato, semi-supervisionato e non supervisionato. Le architetture GNN più note sono valutate criticamente in diversi ambienti di rete. Per rafforzare la componente quantitativa, gli autori conducono uno studio con controllo del data leakage sul dataset UNSW-NB15, confrontando dieci baseline IDS rappresentative.",
+      "risultati": "Secondo l'abstract, i modelli IDS basati su grafi offrono vantaggi pratici maggiori, rispetto ai modelli tradizionali basati su alberi, in termini di stabilità del detection rate, efficienza dell'inferenza e applicabilità quasi in tempo reale. Gli autori concludono che il valore delle GNN per gli IDS andrebbe giudicato anche tramite metriche operative come detection rate, tempo di esecuzione, scalabilità e fattibilità della costruzione del grafo. L'abstract non riporta cifre specifiche sulle prestazioni.",
+      "parole_chiave": [
+        "graph neural networks",
+        "intrusion detection",
+        "survey and taxonomy",
+        "UNSW-NB15",
+        "data leakage"
+      ]
+    }
+  },
+  {
+    "doi": "10.1038/s41598-026-66695-8",
+    "url": "https://doi.org/10.1038/s41598-026-66695-8",
+    "title": "Deep learning-based multi-class misbehavior classification in fog-enabled vehicular ad hoc networks",
+    "venue": "Scientific Reports",
+    "publisher": "Springer",
+    "authors": "Hadeer Kamal, Amira Y. Haikal, Mahmoud M. Saafan",
+    "date": "2026-09-05",
+    "type": "Rivista",
+    "abstract": "Traffic collisions and congestion represent significant challenges within intelligent transportation systems (ITS). Consequently, a vehicular ad-hoc network (VANET) has been established. Numerous architectures have been incorporated into VANETs to manage the extensive data generated by vehicles. Collaboration with fog computing is vital, particularly for applications requiring real-time processing. In addition, there is a growing demand for advanced intrusion detection methods. These techniques are employed to identify the optimal response that the fog server should provide based on data received from a vehicle. As the network continues to grow, the amount of data needing analysis also increases. Thus, deep learning approaches become increasingly efficient. The requirement for feature selection is reduced when leveraging deep learning techniques. This work uses two deep learning-based misbehavior classification schemes for intrusion detection in VANETs: Long Short-Term Memory (LSTM) and Convolutional Neural Networks (CNN). The vehicular data that the Roadside Units (RSUs) obtain is initially sent to the fog server for preprocessing and classification. This study suggests four classification methods, which include 4 LSTM, 2 LSTM-2 CNN, 3 CNN-1 LSTM, and 2 CNN-1 LSTM within two main classifiers. The first classifier uses them to classify each type of vehicle, while the second uses them to classify generic behavior categories. The results of the first classifier were higher than those of the existing work. The precision ranges from 94% to 98%. The recall ranges from 92% to 97%. The F1 scores range from 94% to 97%. The second classifier also scores the best results compared to other works. The precision, recall, and F1-score range from 99% to 99.66%. The time and space complexity are calculated for each model in each classifier.",
+    "tldr": "",
+    "crossref_score": 9.663922,
+    "score": 31.663922,
+    "summary": {
+      "perche_importante": "Collisioni e congestione stradale sono problemi centrali per gli ITS, e le VANET con supporto di fog computing devono gestire grandi volumi di dati dei veicoli con requisiti di elaborazione in tempo reale. Con la crescita della rete servono sistemi di intrusion detection più efficaci, capaci di individuare comportamenti anomali (misbehavior) e di guidare la risposta del fog server. Il deep learning è interessante perché riduce la necessità di feature selection manuale.",
+      "riassunto": "Il lavoro propone schemi di classificazione del misbehavior per l'intrusion detection nelle VANET, basati su LSTM e CNN. I dati veicolari raccolti dalle RSU sono inviati al fog server, che esegue preprocessing e classificazione. Sono proposte quattro architetture (4 LSTM, 2 LSTM-2 CNN, 3 CNN-1 LSTM e 2 CNN-1 LSTM), usate all'interno di due classificatori principali. Il primo classificatore distingue ciascun tipo di veicolo, mentre il secondo classifica categorie generali di comportamento. Per ogni modello e per ogni classificatore vengono calcolate la complessità temporale e quella spaziale.",
+      "risultati": "Per il primo classificatore, gli autori dichiarano risultati superiori ai lavori esistenti, con precision tra 94% e 98%, recall tra 92% e 97% e F1-score tra 94% e 97%. Il secondo classificatore ottiene, secondo gli autori, i migliori risultati rispetto ad altri lavori, con precision, recall e F1-score tra 99% e 99,66%. L'abstract non indica dataset né lavori di confronto specifici.",
+      "parole_chiave": [
+        "VANET",
+        "fog computing",
+        "intrusion detection",
+        "misbehavior classification",
+        "LSTM-CNN"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3857770.3858284",
+    "url": "https://doi.org/10.1145/3857770.3858284",
+    "title": "Converging Cybersecurity and Artificial Intelligence: CyAI Professional Competencies",
+    "venue": "Proceedings of the 27th Annual ACM Conference on Cybersecurity and Information Technology Education",
+    "publisher": "ACM",
+    "authors": "Elizabeth K Hawthorne, Mihaela Sabin",
+    "date": "2026-11-12",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 21.796162,
+    "score": 30.796162,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/jbhi.2026.3679499",
+    "url": "https://doi.org/10.1109/jbhi.2026.3679499",
+    "title": "Federated Learning Framework for Privacy-Preserving Explainable AI-Driven Clinical Decision-Making",
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "publisher": "IEEE",
+    "authors": "Emad-ul-Haq Qazi, Waleed Khalid AL-Ghanem, Muhammad Hamza Faheem, Hanif Ullah",
+    "date": "2026-12",
+    "type": "Rivista",
+    "abstract": "The application of artificial intelligence (AI) in clinical diagnostics has shown substantial potential; however, conventional centralized learning frameworks often encounter critical limitations related to patient data privacy, data heterogeneity, and limited generalizability. To address these challenges, we propose a novel Federated Deep Learning (FDL) framework tailored for privacy-preserving, AI-driven clinical decision support. The proposed architecture integrates Vision Transformers (ViT) with DINOv2-based self-supervised learning to enable effective representation learning in the absence of extensive labeled datasets. Furthermore, personalized model updates are facilitated using Federated Self-Supervised Learning (FedSSL) in conjunction with FedProx, ensuring client-specific adaptation in non-identically distributed (non-IID) data environments. Privacy preservation is ensured through the application of differential privacy mechanisms at the model update level, coupled with Elliptic Curve Cryptography (ECC) for secure communication. To enhance clinical transparency and interpretability, the framework incorporates Grad-CAM and LIME for sample-level explainability. The proposed system is evaluated on three publicly available medical imaging datasets encompassing Tuberculosis (TB) detection from chest X-rays, Diabetic Retinopathy (DR) from fundus images, and Brain Tumor (BT) classification from MRI scans. The federated model achieved an accuracy and F1-score of 99.80% for Tuberculosis, 89.0% for Diabetic Retinopathy (DR), and 97.1% for Brain Tumors (BTs), reflecting high overall diagnostic performance across all tasks. These findings validate the efficacy, scalability, and privacy-resilience of the proposed method, positioning it as a robust candidate for real-world clinical deployment in distributed healthcare environments.",
+    "tldr": "A novel Federated Deep Learning framework tailored for privacy-preserving, AI-driven clinical decision support and evaluated on three publicly available medical imaging datasets, positioning it as a robust candidate for real-world clinical deployment in distributed healthcare environments.",
+    "crossref_score": 16.311924,
+    "score": 30.311924,
+    "summary": {
+      "perche_importante": "L'IA per la diagnostica clinica si scontra con i limiti dell'apprendimento centralizzato: privacy dei dati dei pazienti, eterogeneità dei dati e scarsa generalizzabilità. Un approccio federato che unisca protezione della privacy e spiegabilità affronta ostacoli concreti all'adozione in ambienti sanitari distribuiti, dove i dati non possono essere condivisi e i clinici richiedono trasparenza nelle decisioni.",
+      "riassunto": "Gli autori propongono un framework di Federated Deep Learning basato su Vision Transformer con apprendimento auto-supervisionato DINOv2, per apprendere rappresentazioni efficaci senza grandi dataset etichettati. Gli aggiornamenti personalizzati dei modelli sfruttano Federated Self-Supervised Learning (FedSSL) combinato con FedProx, per adattarsi ai singoli client in scenari con dati non-IID. La privacy è tutelata con differential privacy applicata agli aggiornamenti del modello e con Elliptic Curve Cryptography (ECC) per la comunicazione sicura. La spiegabilità a livello di singolo campione è fornita da Grad-CAM e LIME.",
+      "risultati": "La valutazione su tre dataset medici pubblici (tubercolosi da radiografie toraciche, retinopatia diabetica da immagini del fondo oculare, tumori cerebrali da MRI) riporta accuratezza e F1-score del 99,80% per la tubercolosi, 89,0% per la retinopatia diabetica e 97,1% per i tumori cerebrali. Gli autori concludono che i risultati validano efficacia, scalabilità e resilienza alla privacy del metodo. L'abstract non fornisce confronti con baseline né dettagli sul budget di privacy o sull'impatto della differential privacy sulle prestazioni.",
+      "parole_chiave": [
+        "federated learning",
+        "differential privacy",
+        "explainable AI",
+        "vision transformer",
+        "medical imaging"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3857792",
+    "url": "https://doi.org/10.1145/3857792",
+    "title": "Federated Distillation: A Survey",
+    "venue": "ACM Computing Surveys",
+    "publisher": "ACM",
+    "authors": "Lin Li, Jianping Gou, Baosheng Yu, et al.",
+    "date": "2026-11-20",
+    "type": "Rivista",
+    "abstract": "Federated learning (FL) enables collaborative model training without centralizing clients’ raw data, but parameter exchange can impose substantial communication costs and usually requires compatible model architectures. Federated distillation (FD) instead transfers predictive or intermediate knowledge through knowledge distillation (KD), which can support heterogeneous models and reduce communication in suitable settings. These benefits are not automatic: their magnitude depends on the transmitted knowledge, reference data, communication schedule, and threat model. This survey provides a challenge-centered synthesis of FD. We first formalize a representative public-data, response-based FD protocol and then organize existing methods by the FL challenges they address, including data, system, and model heterogeneity, client drift, catastrophic forgetting, communication cost, and privacy risk. We further review applications in industrial engineering, computer vision, natural language processing, and healthcare, including recent federated adaptation of large language models. Finally, we identify five research priorities: richer transferred knowledge, joint treatment of interacting forms of heterogeneity, communication-aware distillation, threat-model-driven privacy protection, and standardized theory, benchmarks, and evaluation.",
+    "tldr": "",
+    "crossref_score": 7.9946632,
+    "score": 26.994663199999998,
+    "summary": {
+      "perche_importante": "Il federated learning (FL) classico evita di centralizzare i dati grezzi, ma lo scambio dei parametri comporta costi di comunicazione elevati e richiede architetture di modello compatibili tra i client. Il federated distillation (FD) trasferisce invece conoscenza predittiva o intermedia tramite knowledge distillation (KD), così da supportare modelli eterogenei e, in contesti adatti, ridurre la comunicazione. I benefici non sono però automatici: dipendono dalla conoscenza trasmessa, dai dati di riferimento, dalla schedulazione delle comunicazioni e dal threat model. Una sintesi sistematica aiuta quindi a capire quando FD è davvero vantaggioso, anche per la privacy.",
+      "riassunto": "Si tratta di una survey che propone una sintesi centrata sulle sfide del FD. Gli autori formalizzano prima un protocollo FD rappresentativo, basato su dati pubblici e su conoscenza response-based. Poi organizzano i metodi esistenti in base alle sfide del FL che affrontano: eterogeneità di dati, sistema e modello, client drift, catastrophic forgetting, costo di comunicazione e rischi per la privacy. Rassegnano infine le applicazioni in ingegneria industriale, computer vision, NLP e sanità, incluso l'adattamento federato recente di large language model.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è una tassonomia centrata sulle sfide, con la formalizzazione di un protocollo FD rappresentativo e una rassegna delle applicazioni. Vengono inoltre individuate cinque priorità di ricerca: conoscenza trasferita più ricca, trattamento congiunto di forme di eterogeneità interagenti, distillazione attenta alla comunicazione, protezione della privacy guidata dal threat model, e teoria, benchmark e valutazione standardizzati.",
+      "parole_chiave": [
+        "federated distillation",
+        "federated learning",
+        "knowledge distillation",
+        "model heterogeneity",
+        "privacy"
+      ]
+    }
+  }
+]
