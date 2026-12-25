@@ -1,0 +1,108 @@
+[
+  {
+    "doi": "10.1145/3877602",
+    "url": "https://doi.org/10.1145/3877602",
+    "title": "PromptPPM: Prompt Privacy Protection Method Using Differential Privacy for Large Language Models",
+    "venue": "ACM Transactions on Privacy and Security",
+    "publisher": "ACM",
+    "authors": "Junchang Jing, Shuaiyang Zhao, Dong Liu, Zhiyong Zhang",
+    "date": "2026-12-24",
+    "type": "Rivista",
+    "abstract": "Prompt information plays a crucial role in the interaction between users and large language models (LLMs), significantly influencing the performance of LLMs on downstream tasks. However, prompt information can pose potential privacy leakage risks, such as unauthorized collection of personal information. Existing solutions primarily employ word-by-word sanitization based on similarity metrics, leading to high computational overhead and degraded performance on downstream tasks. To address this issue, a dynamic prompt privacy protection method for LLMs is proposed, called PromptPPM. PromptPPM comprises three key modules: a privacy entity identification module, a privacy entity sanitization module, and a response restoration module. In the first module, a Graph of Thoughts (GoT)-based instruction fine-tuning data construction workflow for online LLMs is presented and used to fine-tune local LLMs. Moreover, to enhance the privacy entity identification capabilities of local LLMs, we design an Iterative Retrieval-Augmented Generation (IRAG) strategy that integrates topic-consistency awareness with a cache-enabled batch verification speculation mechanism. In the second module, we introduce a context-aware mechanism that concatenates the original prompt with its masked version. At the same time, we propose a novel hybrid scoring function for differential privacy that jointly considers the probability distribution predicted by the masked language model (MLM), the semantic similarity between privacy entities and candidate replacement entities, and the post-replacement prompt readability to select appropriate replacement entities for privacy entities. To produce responses aligned with those generated from the original prompt, we construct a response restoration module for sanitized prompts by combining the original prompts, sanitized prompts, and corresponding responses generated from sanitized prompts. Finally, extensive experiments on four benchmark datasets demonstrate that PromptPPM consistently achieves strong downstream task performance across varying privacy budgets, attaining average accuracies of 0.960, 0.836, and 0.868 on IMDB, MedQA, and QNLI, respectively. Compared with the five state-of-the-art baselines—HaS, CusText, CusText+, InferDPT, and DP-MLM—PromptPPM achieves average accuracy improvements of 4.33%, 12.75%, and 3.59% on IMDB, MedQA, and QNLI, respectively. On SAMSum, enabling response restoration increases the average Rouge-L score by 4.23%. Moreover, comprehensive empirical evaluations and theoretical analyses of inference and reconstruction attacks further demonstrate the robustness of PromptPPM against privacy leakage.",
+    "tldr": "",
+    "crossref_score": 15.1300335,
+    "score": 34.130033499999996,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Prompt information plays a crucial role in the interaction between users and large language models (LLMs), significantly influencing the performance of LLMs on downstream tasks. However, prompt information can pose potential privacy leakage risks, such as unauthorized collection of personal information. Existing solutions primarily employ word-by-word sanitization based on similarity metrics, leading to high computational overhead and degraded performance on downstream tasks. To address this issue, a dynamic prompt privacy protection method for LLMs is proposed, called PromptPPM. PromptPPM comprises three key modules: a privacy entity identification module, a privacy entity sanitization module, and a response restoration module. In the first module, a Graph of Thoughts (GoT)-based instruction fine-tuning data construction workflow for online LLMs is presented and used to fine-tune local LLMs. Moreover, to enhance the privacy entity identification capabilities of local LLMs, we design an Iterative Retrieval-Augmented Generation (IRAG) strategy that integrates topic-consistency awareness with a cache-enabled batch verification speculation mechanism. In the second module, we introduce a context-aware mechanism that concatenates the original prompt with its masked version. At the same time, we propose a novel hybrid scoring function for differential privacy that jointly considers the probability distribution predicted by the masked language model (MLM), the semantic similarity between privacy entities and candidate replacement entities, and the post-replacement prompt readability to select appropriate replacement entities for privacy entities. To produce responses aligned with those generated from the original prompt, we construct a response restoration module for sanitized prompts by combining the original prompts, sanitized prompts, and corresponding responses generated from sanitized prompts. Finally, extensive experiments on four benchmark datasets demonstrate that PromptPPM consistently achieves strong downstream task performance across varying privacy budgets, attaining average accuracies of 0.960, 0.836, and 0.868 on IMDB, MedQA, and QNLI, respectively. Compared with the five state-of-the-art baselines—HaS, CusText, CusText+, InferDPT, and DP-MLM—PromptPPM achieves average accuracy improvements of 4.33%, 12.75%, and 3.59% on IMDB, MedQA, and QNLI, respectively. On SAMSum, enabling response restoration increases the average Rouge-L score by 4.23%. Moreover, comprehensive empirical evaluations and theoretical analyses of inference and reconstruction attacks further demonstrate the robustness of PromptPPM against privacy leakage.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/atc72023.2026.11835304",
+    "url": "https://doi.org/10.1109/atc72023.2026.11835304",
+    "title": "Enhancing Network Intrusion Detection with Graph Neural Networks: A Leakage-Aware Cost-Benefit Analysis of Graph Representations",
+    "venue": "2026 International Conference on Advanced Technologies for Communications (ATC)",
+    "publisher": "IEEE",
+    "authors": "Hoang-Thanh Nguyen, De-Thu Huynh, Trong-Thua Huynh, et al.",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 20.474092,
+    "score": 29.474092,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/icodt272199.2026.11852188",
+    "url": "https://doi.org/10.1109/icodt272199.2026.11852188",
+    "title": "NetRadar: A Real-Time Network Intrusion Detection Framework Comparing a Supervised Machine Learning Pipeline with AnoGAN-Based Anomaly Detection",
+    "venue": "2026 6th International Conference on Digital Futures and Transformative Technologies (ICoDT2)",
+    "publisher": "IEEE",
+    "authors": "Samia Sultana, Areesha Aziz, Sania Arooj, et al.",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 17.569508,
+    "score": 26.569508,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1007/s10278-026-02241-2",
+    "url": "https://doi.org/10.1007/s10278-026-02241-2",
+    "title": "From Redaction to Restoration: Deep Learning for Medical Image Deidentification and Reconstruction",
+    "venue": "Journal of Imaging Informatics in Medicine",
+    "publisher": "Springer",
+    "authors": "Adrienne Kline, Abhijit Gaonkar, Daniel Pittman, et al.",
+    "date": "2026-08-31",
+    "type": "Rivista",
+    "abstract": "Removing patient-identifying information from medical images is a prerequisite for sharing image data directly, as in public dataset release and open benchmarks, where the images themselves, rather than only model updates must leave the originating institution. However, many methods currently used for de-identification, e.g., cropping or blacking out image regions to eliminate burned-in text, can have negative effects on downstream image analysis tasks because of removal of relevant but non-identifiable information. This work presents an end-to-end deep learning framework for transforming raw clinical image volumes into de-identified, analysis-ready datasets without compromising downstream utility. The methodology developed and tested in this work first detects and redacts regions likely to contain protected health information (PHI), such as burned-in text and metadata, and then uses a generative deep learning model to inpaint the redacted areas with anatomically and imaging-plausible content. The proposed pipeline leverages a lightweight hybrid architecture, combining CRNN-based redaction with a latent-diffusion inpainting restoration module (Stable Diffusion 2). We evaluate the approach using both privacy-oriented metrics, which quantify residual PHI and success of redaction, and image-quality and task-based metrics, which assess the fidelity of restored volumes for representative deep learning applications. The binary mask performance shows strong overall PHI identification (F1 score = 0.891 ± 0.037, recall of 0.912 ± 0.053, and precision of 0.875 ± 0.058, indicating accurate localization of PHI-containing regions with few missed detections or false-positive redactions. Downstream anatomy identification (segmentation) tasks remain markedly similar across after applying varied inpainting strategies (Diffusion with/without context and Telea with Dice ranging from 0.936 to 0.948 on one dataset and 0.955 to 0.959 on another. Our results suggest that the proposed method yields de-identified medical images that are visually coherent, maintaining fidelity for downstream models and clinical tasks, while substantially reducing the risk of patient re-identification. By automating de-identification and image reconstruction within a single workflow and disseminating large-scale medical imaging collections, thereby lowering a key barrier to data sharing and multi-institutional collaboration in medical imaging AI.",
+    "tldr": "",
+    "crossref_score": 9.061792,
+    "score": 25.061792,
+    "summary": {
+      "perche_importante": "La condivisione diretta di immagini mediche, ad esempio nel rilascio di dataset pubblici e benchmark aperti, richiede la rimozione delle informazioni identificative del paziente, perché a differenza dell'apprendimento federato sono le immagini stesse a lasciare l'istituzione. I metodi comuni, come il ritaglio o l'oscuramento delle regioni con testo incorporato (burned-in), possono eliminare informazioni utili ma non identificative e degradare le analisi a valle. Una de-identificazione che preservi l'utilità dei dati abbassa una barriera chiave alla collaborazione multi-istituzionale e alla diffusione di grandi collezioni di imaging per l'IA medica.",
+      "riassunto": "Gli autori propongono un framework deep learning end-to-end che trasforma volumi clinici grezzi in dataset de-identificati e pronti per l'analisi. In una prima fase individua e oscura le regioni probabilmente contenenti PHI (Protected Health Information), come testo burned-in e metadati, tramite un componente di redazione basato su CRNN. Nella seconda fase un modulo di restauro basato su latent diffusion (Stable Diffusion 2) esegue l'inpainting delle aree oscurate con contenuto plausibile dal punto di vista anatomico e di imaging. L'architettura ibrida è descritta come leggera e viene valutata con metriche di privacy (PHI residuo e successo della redazione), di qualità dell'immagine e basate su task a valle.",
+      "risultati": "Per la maschera binaria di identificazione del PHI l'abstract riporta F1 = 0,891 ± 0,037, recall = 0,912 ± 0,053 e precisione = 0,875 ± 0,058, indicando localizzazione accurata con pochi mancati rilevamenti e pochi falsi positivi. Nei task di segmentazione anatomica a valle le prestazioni restano molto simili con diverse strategie di inpainting (diffusion con/senza contesto e Telea): Dice tra 0,936 e 0,948 su un dataset e tra 0,955 e 0,959 su un altro. Gli autori concludono che le immagini risultano visivamente coerenti, mantengono la fedeltà per i modelli a valle e riducono sostanzialmente il rischio di re-identificazione; l'abstract non fornisce però cifre per quest'ultimo punto.",
+      "parole_chiave": [
+        "medical image de-identification",
+        "protected health information",
+        "latent diffusion inpainting",
+        "CRNN",
+        "data sharing"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3872188.3872222",
+    "url": "https://doi.org/10.1145/3872188.3872222",
+    "title": "Uncertainty-Aware Explainable Network Intrusion Detection with Selective Review",
+    "venue": "Proceedings of the 13th International Conference on Next Generation Computing, Communication, Systems and Security",
+    "publisher": "ACM",
+    "authors": "Rezaur Rahman Ratul, Mohammad Abu Obaida Mullick, Jannatun Noor",
+    "date": "2026-12-17",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 16.950886,
+    "score": 22.950886,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  }
+]
