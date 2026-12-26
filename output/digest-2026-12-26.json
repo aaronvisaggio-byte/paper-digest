@@ -1,0 +1,126 @@
+[
+  {
+    "doi": "10.1145/3849868",
+    "url": "https://doi.org/10.1145/3849868",
+    "title": "ChronoSteer: Bridging Large Language Model and Time Series Foundation Model via Synthetic Cross-Modal Alignment Dataset",
+    "venue": "ACM Transactions on Knowledge Discovery from Data",
+    "publisher": "ACM",
+    "authors": "Chengsen Wang, Qi Qi, Zhongwen Rao, et al.",
+    "date": "2026-10-11",
+    "type": "Rivista",
+    "abstract": "Conventional forecasting methods are trained end-to-end on unimodal time series, which limits their ability to exploit textual information and undermines their generalization in data-scarce scenarios. Recently, large language models (LLMs) and time series foundation models (TSFMs) have demonstrated powerful capabilities in complex textual reasoning and zero-shot temporal modeling, respectively. Integrating these strengths to construct a multimodal time series foundation model that jointly leverages temporal and textual information for zero-shot future inference has emerged as a promising research direction. However, the scarcity of large-scale, high-quality multimodal datasets remains a fundamental obstacle. To address this challenge, we propose ChronoSteer, a decoupled agentic framework that learns cross-modal alignment from synthetic paired supervision. Specifically, a pretrained LLM first converts textual events into revision instructions that steer the initial unimodal prediction produced by a frozen TSFM. These revision instructions form an intermediate instruction space that bridges the semantic gap between text and time series while fully leveraging pretrained knowledge. Technically, the instructions are discretized into a compact codebook of instruction anchors, effectively mitigating semantic divergence while reducing the cost of dataset construction. Finally, we adopt a two-stage training strategy to recover the fine-grained magnitude information lost during discretization. Furthermore, we release a leakage-controlled multimodal benchmark constructed with temporal separation and textual context available before the prediction window. When paired with an LLM and trained on synthetic cross-modal alignment data, ChronoSteer achieves a 25.8% improvement in zero-shot prediction accuracy over its unimodal backbone, and outperforms prior state-of-the-art unimodal and multimodal methods by 17.8% and 22.5%. These results suggest that synthetic paired supervision is a promising direction for multimodal time series analysis.",
+    "tldr": "",
+    "crossref_score": 14.316008,
+    "score": 36.316008,
+    "summary": {
+      "perche_importante": "I metodi di previsione convenzionali sono addestrati end-to-end su serie temporali unimodali. Per questo non sfruttano le informazioni testuali e generalizzano peggio quando i dati sono scarsi. Integrare la capacità degli LLM di ragionare sul testo con quella dei time series foundation model (TSFM) di modellare le serie in zero-shot è una direzione promettente. Il principale ostacolo pratico è la scarsità di dataset multimodali di alta qualità e su larga scala.",
+      "riassunto": "ChronoSteer è un framework agentico disaccoppiato che apprende l'allineamento cross-modale da supervisione sintetica in coppie. Un LLM preaddestrato converte gli eventi testuali in istruzioni di revisione, che correggono la previsione unimodale iniziale prodotta da un TSFM congelato. Queste istruzioni formano uno spazio intermedio che colma il divario semantico tra testo e serie temporali e sfrutta la conoscenza preaddestrata. Le istruzioni sono discretizzate in un codebook compatto di ancore, che attenua la divergenza semantica e riduce il costo di costruzione del dataset. Un addestramento in due stadi recupera poi l'informazione fine sull'ampiezza persa con la discretizzazione. Gli autori rilasciano inoltre un benchmark multimodale con controllo del data leakage, costruito con separazione temporale e con il contesto testuale disponibile prima della finestra di previsione.",
+      "risultati": "Abbinato a un LLM e addestrato su dati sintetici di allineamento cross-modale, ChronoSteer migliora del 25,8% l'accuratezza della previsione zero-shot rispetto al suo backbone unimodale. Supera inoltre i metodi state-of-the-art precedenti, unimodali e multimodali, rispettivamente del 17,8% e del 22,5%. Gli autori ne concludono che la supervisione sintetica in coppie sia una direzione promettente per l'analisi multimodale delle serie temporali.",
+      "parole_chiave": [
+        "time series forecasting",
+        "large language models",
+        "time series foundation models",
+        "multimodal alignment",
+        "synthetic data"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3811543",
+    "url": "https://doi.org/10.1145/3811543",
+    "title": "RAVEN: A Virtual Platform for RISC-V Microarchitectural Security",
+    "venue": "ACM Transactions on Modeling and Computer Simulation",
+    "publisher": "ACM",
+    "authors": "Mahreen Khan, Maria Mushtaq, Renaud Pacalet, Ludovic Apvrille",
+    "date": "2026-08-29",
+    "type": "Rivista",
+    "abstract": "The rise of the open-source RISC-V Instruction Set Architecture (ISA) has highlighted the critical need for a standardized framework for microarchitectural security evaluation, a gap that challenges the development of secure-by-design hardware. To address this, we present a novel virtual simulation platform, RAVEN, for evaluating the microarchitectural security of RISC-V processors. Built on the gem5 simulator, the proposed framework enables detailed modeling of cache hierarchies, integration of custom hardware performance counters, and fine-grained analysis of timing-based side-channel vulnerabilities. The platform is designed to support both attack emulation and automated detection, providing a flexible environment for architecture-level security evaluation. We validate the platform by implementing and analyzing five representative microarchitectural attacks: Spectre , Evict+Time , Evict+Spec+Time , Flush+Fault , and GhostRace . To detect these attacks, we integrate a machine learning-based detection pipeline that leverages hardware performance counter data to identify anomalous microarchitectural behavior. Our experimental results across multiple classifiers show high detection accuracy, demonstrating the platform’s effectiveness in distinguishing side-channel activity from benign execution. Overall, the extensible gem5-based platform provides a practical and scalable foundation for security research on the open RISC-V ISA, supporting both attack analysis and the development of secure-by-design hardware.",
+    "tldr": "",
+    "crossref_score": 8.717661,
+    "score": 33.717661,
+    "summary": {
+      "perche_importante": "La diffusione dell'ISA open-source RISC-V ha messo in evidenza la mancanza di un framework standardizzato per valutare la sicurezza microarchitetturale, una lacuna che ostacola lo sviluppo di hardware secure-by-design. Un ambiente di simulazione condiviso permette di analizzare in fase di progettazione le vulnerabilità legate ai side-channel temporali, prima della realizzazione in silicio. Questo ha un impatto pratico sia sulla ricerca sia sulla progettazione di processori più sicuri.",
+      "riassunto": "Gli autori presentano RAVEN, una piattaforma di simulazione virtuale costruita sul simulatore gem5 per valutare la sicurezza microarchitetturale dei processori RISC-V. La piattaforma consente di modellare in dettaglio le gerarchie di cache, di integrare contatori hardware di performance personalizzati e di analizzare in modo fine le vulnerabilità di tipo side-channel basate sul timing. È pensata per supportare sia l'emulazione di attacchi sia il rilevamento automatico. Per la detection viene integrata una pipeline di machine learning che sfrutta i dati dei contatori hardware per individuare comportamenti microarchitetturali anomali. La validazione avviene implementando e analizzando cinque attacchi rappresentativi: Spectre, Evict+Time, Evict+Spec+Time, Flush+Fault e GhostRace.",
+      "risultati": "L'abstract riporta che, testando più classificatori, la pipeline di rilevamento raggiunge un'elevata accuratezza nel distinguere l'attività di side-channel dall'esecuzione benigna. Non vengono indicate cifre specifiche nell'abstract. Il contributo dichiarato è una piattaforma estendibile, pratica e scalabile basata su gem5, utile sia per l'analisi degli attacchi sia per lo sviluppo di hardware secure-by-design su RISC-V.",
+      "parole_chiave": [
+        "RISC-V",
+        "gem5",
+        "microarchitectural security",
+        "side-channel attacks",
+        "hardware performance counters"
+      ]
+    }
+  },
+  {
+    "doi": "10.1007/s44163-026-02122-1",
+    "url": "https://doi.org/10.1007/s44163-026-02122-1",
+    "title": "A survey of world models for physical AI with uncertainty representation and control",
+    "venue": "Discover Artificial Intelligence",
+    "publisher": "Springer",
+    "authors": "Sven Kirchner, Nils Purschke, Alois Knoll",
+    "date": "2026-09-03",
+    "type": "Rivista",
+    "abstract": "Physical AI systems must reason about real-world dynamics in order to perceive, predict, and act safely under partial observability and uncertainty. World models–learned predictive representations of environment dynamics and action consequences–have emerged as a unifying framework for integrating perception, prediction, planning, and control in embodied agents. This survey provides a comprehensive and technically grounded review of learning-based world models for Physical AI, with particular emphasis on closed-loop decision-making. We organize existing approaches along six compositional design dimensions: state abstraction, temporal dynamics, uncertainty source and treatment, structural prior, observation modality, and decision coupling. Beyond this design-oriented taxonomy, we analyze how world models interact with optimization–highlighting compounding error, planner exploitation, rollout horizon management, and uncertainty calibration as central design tensions. We further examine evaluation methodologies, benchmark ecosystems, and sim-to-real transfer challenges, and synthesize open problems in long-horizon consistency, physical constraint enforcement, data efficiency, and safety. By clarifying recurring trade-offs across robotics and model-based reinforcement learning, this survey outlines principled directions for building reliable and scalable Physical AI systems.",
+    "tldr": "",
+    "crossref_score": 10.447514,
+    "score": 29.447513999999998,
+    "summary": {
+      "perche_importante": "I sistemi di Physical AI devono ragionare sulle dinamiche del mondo reale per percepire, prevedere e agire in sicurezza in condizioni di osservabilità parziale e incertezza. I world model, cioè rappresentazioni predittive apprese delle dinamiche ambientali e delle conseguenze delle azioni, si propongono come quadro unificante per integrare percezione, predizione, pianificazione e controllo in agenti embodied. Chiarire i compromessi progettuali ricorrenti è rilevante per costruire sistemi affidabili e scalabili, in particolare per quanto riguarda la sicurezza.",
+      "riassunto": "Il lavoro è una survey sui world model appresi per la Physical AI, con particolare attenzione al processo decisionale in anello chiuso. Gli approcci esistenti sono organizzati in una tassonomia basata su sei dimensioni di progetto componibili: astrazione dello stato, dinamica temporale, fonte e trattamento dell'incertezza, prior strutturale, modalità di osservazione e accoppiamento con la decisione. Oltre alla tassonomia, gli autori analizzano l'interazione tra world model e ottimizzazione, evidenziando come tensioni centrali l'errore composto, lo sfruttamento del modello da parte del planner (planner exploitation), la gestione dell'orizzonte di rollout e la calibrazione dell'incertezza. Vengono inoltre esaminati metodologie di valutazione, ecosistemi di benchmark e sfide del trasferimento sim-to-real, con un confronto trasversale tra robotica e reinforcement learning model-based.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è una revisione tecnica e completa con una tassonomia a sei dimensioni e un'analisi delle tensioni progettuali nell'interazione tra world model e ottimizzazione. La survey sintetizza inoltre problemi aperti su coerenza a lungo orizzonte, rispetto dei vincoli fisici, efficienza dei dati e sicurezza, indicando direzioni di ricerca fondate per sistemi di Physical AI affidabili e scalabili.",
+      "parole_chiave": [
+        "world models",
+        "physical AI",
+        "uncertainty quantification",
+        "model-based reinforcement learning",
+        "sim-to-real transfer"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/edkcon70011.2026.11840463",
+    "url": "https://doi.org/10.1109/edkcon70011.2026.11840463",
+    "title": "Energy-Efficient Intrusion Detection in WSN using Adaptive Swarm Optimization and Advanced Deep Neural Network",
+    "venue": "2026 IEEE International Conference of Electron Devices Society Kolkata Chapter (EDKCON)",
+    "publisher": "IEEE",
+    "authors": "Jeba Sangeetha Nadar, A. Shajin Nargunam",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 22.268713,
+    "score": 28.268713,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1007/s10462-026-11743-y",
+    "url": "https://doi.org/10.1007/s10462-026-11743-y",
+    "title": "Retrieval-augmented generation in biomedicine: a survey of technologies, datasets, and clinical applications",
+    "venue": "Artificial Intelligence Review",
+    "publisher": "Springer",
+    "authors": "Jiawei He, Boya Zhang, Hossein Rouhizadeh, et al.",
+    "date": "2026-10-23",
+    "type": "Rivista",
+    "abstract": "Large language models (LLMs) in biomedicine face a fundamental conflict between static parameter knowledge and the dynamic nature of clinical evidence. Retrieval-augmented generation (RAG) addresses this by grounding generation in external data, yet it introduces new complexities in latency and architecture. This survey synthesizes the biomedical RAG landscape from 2020 to 2025 through a structured literature mapping of 178 screened records, yielding 94 representative studies classified into naive RAG (38 studies, 40.4%), advanced RAG (46 studies, 48.9%), and modular RAG (10 studies, 10.7%). Beyond a technological taxonomy, we formalize the biomedical RAG trilemma, identifying the inherent trade-offs between reasoning depth, inference latency, and data privacy that constrain current clinical deployment. We analyze how recent agentic workflows enhance diagnostic reasoning but risk prohibitive latency, and how privacy constraints dictate the choice between powerful cloud-based models and local deployment. Finally, we outline the alignment gap in multimodal RAG and propose future directions for self-correcting, verifiable clinical agents.",
+    "tldr": "",
+    "crossref_score": 9.25107,
+    "score": 28.25107,
+    "summary": {
+      "perche_importante": "Gli LLM in ambito biomedico si basano su conoscenza statica codificata nei parametri, mentre l'evidenza clinica evolve di continuo: questo conflitto limita l'affidabilità dei modelli in contesti ad alto rischio. La RAG ancorare la generazione a dati esterni è una risposta diffusa, ma comporta nuove complessità in termini di latenza e architettura. Una mappatura sistematica del settore aiuta a capire quali vincoli (ragionamento, latenza, privacy) frenano oggi l'adozione clinica.",
+      "riassunto": "Il lavoro è una survey che sintetizza il panorama della RAG biomedica dal 2020 al 2025 attraverso una mappatura strutturata della letteratura. Da 178 record sottoposti a screening sono stati selezionati 94 studi rappresentativi, classificati in RAG naive, avanzata e modulare. Oltre alla tassonomia tecnologica, gli autori formalizzano il \"trilemma della RAG biomedica\", cioè i compromessi intrinseci tra profondità di ragionamento, latenza di inferenza e privacy dei dati. Analizzano inoltre come i workflow agentici influenzino il ragionamento diagnostico e come i vincoli di privacy orientino la scelta tra modelli cloud e deployment locale.",
+      "risultati": "Dei 94 studi rappresentativi, 38 (40,4%) ricadono nella RAG naive, 46 (48,9%) in quella avanzata e 10 (10,7%) in quella modulare. Gli autori riportano che i workflow agentici migliorano il ragionamento diagnostico ma rischiano una latenza proibitiva, e che la privacy determina la scelta tra modelli cloud potenti e soluzioni locali. Identificano inoltre un \"alignment gap\" nella RAG multimodale e propongono come direzione futura agenti clinici auto-correttivi e verificabili.",
+      "parole_chiave": [
+        "retrieval-augmented generation",
+        "biomedical LLMs",
+        "clinical agents",
+        "data privacy",
+        "multimodal RAG"
+      ]
+    }
+  }
+]
