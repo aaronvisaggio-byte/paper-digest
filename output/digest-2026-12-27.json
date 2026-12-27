@@ -1,0 +1,108 @@
+[
+  {
+    "doi": "10.1145/3807666",
+    "url": "https://doi.org/10.1145/3807666",
+    "title": "Navigating the Risks: A Survey of Security and Privacy Threats in LLM-Based Agents",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "publisher": "ACM",
+    "authors": "Yuyou Gan, Yong Yang, Zhe Ma, et al.",
+    "date": "2026-12-16",
+    "type": "Rivista",
+    "abstract": "Large Language Models (LLMs) are increasingly embedded into software engineering workflows as autonomous or semi-autonomous agents for code generation, test synthesis, tool orchestration, and end-to-end task automation. While these agentic capabilities promise substantial productivity and quality gains, they also introduce distinct security and privacy risks at the levels of artifacts, processes, and socio-technical deployment pipelines. These risks threaten the trustworthiness of LLM-powered software and complicate core engineering activities such as specification, design, verification, maintenance, and governance. This survey systematizes the threat landscape for LLM-based agents from a software engineering perspective. We propose a taxonomy organized by threat sources and their impacts across the software lifecycle, explicitly capturing cross-module and cross-stage attack surfaces (e.g., tool-use mediation, memory management, and environment interaction). We further distill six agent features grounded in information-flow and control-flow properties that shape risk exposure. We synthesize current mitigation techniques and their limitations for each feature, and conduct four case studies on web search, gaming, navigation, and software development to illustrate practical risks and failure modes. Building on these analyses, we outline research directions in data, methodology, and policy to guide the development of secure and trustworthy LLM-based agents.",
+    "tldr": "",
+    "crossref_score": 5.147938,
+    "score": 33.147937999999996,
+    "summary": {
+      "perche_importante": "Gli LLM sono sempre più integrati nei flussi di lavoro di ingegneria del software come agenti autonomi o semi-autonomi, ad esempio per generare codice, sintetizzare test, orchestrare strumenti e automatizzare task end-to-end. Questa integrazione introduce rischi di sicurezza e privacy che coinvolgono artefatti, processi e pipeline di deployment socio-tecniche. I rischi minano l'affidabilità del software basato su LLM e complicano attività ingegneristiche fondamentali come specifica, progettazione, verifica, manutenzione e governance.",
+      "riassunto": "Il lavoro è una survey che sistematizza il panorama delle minacce per gli agenti basati su LLM da una prospettiva di ingegneria del software. Gli autori propongono una tassonomia organizzata per fonti di minaccia e impatti lungo il ciclo di vita del software, che rende esplicite le superfici di attacco trasversali a moduli e fasi (ad esempio mediazione nell'uso di strumenti, gestione della memoria e interazione con l'ambiente). Vengono inoltre individuate sei caratteristiche degli agenti, fondate su proprietà di flusso informativo e di flusso di controllo, che determinano l'esposizione al rischio. Per ciascuna caratteristica si sintetizzano le tecniche di mitigazione esistenti e i loro limiti, e si conducono quattro casi di studio (ricerca web, gaming, navigazione e sviluppo software) per illustrare rischi pratici e modalità di fallimento.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è una tassonomia delle minacce lungo il ciclo di vita del software, l'identificazione di sei caratteristiche degli agenti legate a flusso informativo e di controllo, e una sintesi delle mitigazioni con relativi limiti. A questo si aggiungono quattro casi di studio e una serie di direzioni di ricerca su dati, metodologia e policy per lo sviluppo di agenti sicuri e affidabili.",
+      "parole_chiave": [
+        "LLM-based agents",
+        "security and privacy threats",
+        "threat taxonomy",
+        "software engineering",
+        "trustworthy AI"
+      ]
+    }
+  },
+  {
+    "doi": "10.1007/s11367-026-02761-7",
+    "url": "https://doi.org/10.1007/s11367-026-02761-7",
+    "title": "Artificial intelligence meets LCA: a critical analysis from technical, ethical, and organizational perspectives",
+    "venue": "The International Journal of Life Cycle Assessment",
+    "publisher": "Springer",
+    "authors": "Manish Kumar, Laure Patouillard, Artur Donaldson, et al.",
+    "date": "2026-10-27",
+    "type": "Rivista",
+    "abstract": "Purpose Artificial intelligence (AI) holds strong potential to automate repetitive and data-intensive life cycle assessment (LCA) tasks, thereby reducing costs, enabling scalability, and improving data access. This study critically analyzes the integration of AI into LCA from technical, ethical, and organizational perspectives. It aims to evaluate how AI can be implemented across LCA workflow steps to enhance efficiency without compromising effectiveness, inclusivity, and core LCA ethical values such as transparency and scientific integrity. Methods We conducted a literature review to identify and characterize the technical approaches of current AI-LCA applications across academic research and commercial tools, complemented by a survey assessing current AI uptake in LCA practice and perceived ethical risks. Ethical risks, like accountability or fairness, were derived from existing AI ethical principles and analyzed for their potential conflict with LCA ethical values. Organizational implications including changes in work practices and regional disparities were explored, with attention to the role of AI in social LCA. Identified applications were critically assessed against four categories: technical maturity, potential to enhance LCA practices, operational feasibility, and ethical risks, and used to qualitatively derive criticality of ethical risks. Results and discussion Most AI-LCA applications focus on predicting impact scores and estimating missing inventory data. Few are employing generative AI, while it is mainly used by practitioners for auxiliary tasks like compiling a literature review and report writing. Despite high automation potential, most publicly documented applications remain at proof-of-concept stage, and face operational barriers for inclusivity (coding skills, restricted access) resulting in low adoption. Most critical ethical risks relate to fairness, transparency, accountability and sustainability, driven by black-box models, poor documentation, and representation bias, threatening all core LCA values. Emerging commercial AI-LCA tools present a high potential to widen AI adoption in LCA, but present higher risks toward sustainability, transparency, safety and security. AI is expected to shift LCA stakeholders’ roles from manual tasks to supervising algorithms and validating outputs, while potentially reinforcing regional disparities due to unequal access to AI tools, data, and expertise. Conclusion AI can significantly enhance LCA efficiency and scalability, but without robust collaborative governance, it may undermine methodological rigor and ethical principles. Responsible integration requires need-based adoption, standardized protocols for evaluating AI models in LCA context, human-in-command validation for value choices, transparent documentation, and proactive attention to fairness and inclusivity. These findings provide a foundation for guidance toward effective, inclusive, and responsible use of AI in LCA.",
+    "tldr": "",
+    "crossref_score": 6.352408,
+    "score": 31.352408,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Purpose Artificial intelligence (AI) holds strong potential to automate repetitive and data-intensive life cycle assessment (LCA) tasks, thereby reducing costs, enabling scalability, and improving data access. This study critically analyzes the integration of AI into LCA from technical, ethical, and organizational perspectives. It aims to evaluate how AI can be implemented across LCA workflow steps to enhance efficiency without compromising effectiveness, inclusivity, and core LCA ethical values such as transparency and scientific integrity. Methods We conducted a literature review to identify and characterize the technical approaches of current AI-LCA applications across academic research and commercial tools, complemented by a survey assessing current AI uptake in LCA practice and perceived ethical risks. Ethical risks, like accountability or fairness, were derived from existing AI ethical principles and analyzed for their potential conflict with LCA ethical values. Organizational implications including changes in work practices and regional disparities were explored, with attention to the role of AI in social LCA. Identified applications were critically assessed against four categories: technical maturity, potential to enhance LCA practices, operational feasibility, and ethical risks, and used to qualitatively derive criticality of ethical risks. Results and discussion Most AI-LCA applications focus on predicting impact scores and estimating missing inventory data. Few are employing generative AI, while it is mainly used by practitioners for auxiliary tasks like compiling a literature review and report writing. Despite high automation potential, most publicly documented applications remain at proof-of-concept stage, and face operational barriers for inclusivity (coding skills, restricted access) resulting in low adoption. Most critical ethical risks relate to fairness, transparency, accountability and sustainability, driven by black-box models, poor documentation, and representation bias, threatening all core LCA values. Emerging commercial AI-LCA tools present a high potential to widen AI adoption in LCA, but present higher risks toward sustainability, transparency, safety and security. AI is expected to shift LCA stakeholders’ roles from manual tasks to supervising algorithms and validating outputs, while potentially reinforcing regional disparities due to unequal access to AI tools, data, and expertise. Conclusion AI can significantly enhance LCA efficiency and scalability, but without robust collaborative governance, it may undermine methodological rigor and ethical principles. Responsible integration requires need-based adoption, standardized protocols for evaluating AI models in LCA context, human-in-command validation for value choices, transparent documentation, and proactive attention to fairness and inclusivity. These findings provide a foundation for guidance toward effective, inclusive, and responsible use of AI in LCA.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1007/s10207-026-01326-x",
+    "url": "https://doi.org/10.1007/s10207-026-01326-x",
+    "title": "eBPF-based cybersecurity mechanisms: a systematic literature review",
+    "venue": "International Journal of Information Security",
+    "publisher": "Springer",
+    "authors": "Stamatios Kostopoulos, Panagiotis Tsakonas, Evangelos K. Markakis",
+    "date": "2026-08-29",
+    "type": "Rivista",
+    "abstract": "Extended Berkeley Packet Filter (eBPF) has emerged as a kernel-level programmable framework enabling dynamic security enforcement in modern operating systems. While eBPF’s potential for cybersecurity applications has attracted significant research attention, existing work remains fragmented across disparate domains, evaluation methodologies, and deployment contexts. This systematic literature review applies PRISMA methodology to identify, categorize, and synthesize peer-reviewed research on eBPF-based cybersecurity mechanisms. Following structured screening of 3735 records from six databases, 54 primary studies published between 2018-2026 were analyzed and organized into a seven-domain taxonomy spanning DDoS mitigation, intrusion detection, Internet-of-Things (IoT) security, container security, microservice protection, networking, and security tools and frameworks. Analysis reveals that eBPF enables low-overhead security enforcement (median 2.4% overhead [1.1–8.6%] of the average CPU usage, ranging from negligible nanosecond-scale costs for infrequently used hooks to higher 10–20% CPU percentages for kernel hot paths) with high detection accuracy (94–99%) across domains, particularly excelling in kernel-level monitoring, real-time packet processing, and cloud-native workload protection. However, significant challenges persist: verifier-imposed constraints limit algorithm complexity, 85.1% (46/54) of studies require low-level programming expertise, kernel version fragmentation hinders portability, and 96.2% (52/54) of research fails to address eBPF’s own security vulnerabilities. The review identifies critical research gaps in multi-tenant isolation, adversarial machine learning (ML) robustness, production validation, and standardized evaluation frameworks. By consolidating fragmented knowledge and highlighting architectural trade-offs between safety and expressiveness, this work provides a foundation for next-generation eBPF security systems and outlines actionable directions for kernel programmability research.",
+    "tldr": "",
+    "crossref_score": 8.381948,
+    "score": 30.381948,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Extended Berkeley Packet Filter (eBPF) has emerged as a kernel-level programmable framework enabling dynamic security enforcement in modern operating systems. While eBPF’s potential for cybersecurity applications has attracted significant research attention, existing work remains fragmented across disparate domains, evaluation methodologies, and deployment contexts. This systematic literature review applies PRISMA methodology to identify, categorize, and synthesize peer-reviewed research on eBPF-based cybersecurity mechanisms. Following structured screening of 3735 records from six databases, 54 primary studies published between 2018-2026 were analyzed and organized into a seven-domain taxonomy spanning DDoS mitigation, intrusion detection, Internet-of-Things (IoT) security, container security, microservice protection, networking, and security tools and frameworks. Analysis reveals that eBPF enables low-overhead security enforcement (median 2.4% overhead [1.1–8.6%] of the average CPU usage, ranging from negligible nanosecond-scale costs for infrequently used hooks to higher 10–20% CPU percentages for kernel hot paths) with high detection accuracy (94–99%) across domains, particularly excelling in kernel-level monitoring, real-time packet processing, and cloud-native workload protection. However, significant challenges persist: verifier-imposed constraints limit algorithm complexity, 85.1% (46/54) of studies require low-level programming expertise, kernel version fragmentation hinders portability, and 96.2% (52/54) of research fails to address eBPF’s own security vulnerabilities. The review identifies critical research gaps in multi-tenant isolation, adversarial machine learning (ML) robustness, production validation, and standardized evaluation frameworks. By consolidating fragmented knowledge and highlighting architectural trade-offs between safety and expressiveness, this work provides a foundation for next-generation eBPF security systems and outlines actionable directions for kernel programmability research.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/edkcon70011.2026.11840276",
+    "url": "https://doi.org/10.1109/edkcon70011.2026.11840276",
+    "title": "Federated Graph Neural Network Framework for Privacy-Preserving Industrial Internet of Things Cybersecurity",
+    "venue": "2026 IEEE International Conference of Electron Devices Society Kolkata Chapter (EDKCON)",
+    "publisher": "IEEE",
+    "authors": "M. Perarasi, S. D. Lalitha, G. Nirmala, et al.",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 13.127933,
+    "score": 28.127933,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/iceta72242.2026.11839314",
+    "url": "https://doi.org/10.1109/iceta72242.2026.11839314",
+    "title": "A Narrative Survey of Adversarial Robustness in Machine Learning Network Intrusion Detection",
+    "venue": "2026 International Conference on Emerging eLearning Technologies and Applications (ICETA)",
+    "publisher": "IEEE",
+    "authors": "Matúš Pohanka, Jozef Papán, Pavel Segeč, et al.",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 17.122742,
+    "score": 26.122742,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  }
+]
