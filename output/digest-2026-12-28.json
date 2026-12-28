@@ -1,0 +1,127 @@
+[
+  {
+    "doi": "10.1007/s00299-026-04022-1",
+    "url": "https://doi.org/10.1007/s00299-026-04022-1",
+    "title": "Next-generation seed priming in cereals and legumes: leveraging nanotechnology, physical modalities, and AI-driven machine learning for climate-resilient food security",
+    "venue": "Plant Cell Reports",
+    "publisher": "Springer",
+    "authors": "Dina S. Ghallab",
+    "date": "2026-11-28",
+    "type": "Rivista",
+    "abstract": "Key message Next-generation technologies like nanotechnology, magnetic fields, and cold plasma boost crop growth and stress resistance without using harmful chemicals. Also, combining biological data with AI machine learning will allow farmers to create precise, variety-specific seed treatments for better crop yields. Abstract Global food security is increasingly threatened by climate-driven abiotic and biotic stressors that impede the germination and crop establishment of staple cereals and legumes. While traditional seed priming techniques such as hydropriming and osmopriming offer pathways to stabilize yields by initiating pregerminative metabolic repairs and inducing stress memory, their large-scale adoption across agronomic systems is severely hindered by historical implementation barriers, specifically reduced seed longevity, high environmental sensitivity, and a lack of standardized protocols. Moving beyond conventional physiological descriptions of seed hydration, this review synthesizes the cutting-edge, cross-disciplinary innovations transforming seed priming into a high-precision, crop-specific agricultural tool. This review highlights that next-generation nanotechnological and physical interventions, including smart nanocarriers, magnetopriming, and cold plasma, successfully modify seed coat topography and stimulate mitochondrial activity to induce stress memory without leaving chemical residues. Although post-priming storability deficits remain a key operational constraint, targeted cell-cycle regulation via mimosine-induced G1/S-phase arrest helps preserve desiccation tolerance and sustain post-treatment viability in cereal and legume species, extending their shelf-life. This physiological control can be further complemented by integrating multi-omics frameworks to identify precision longevity markers, providing a theoretical foundation for prospective AI-driven machine learning models aimed at optimizing complex, variety-specific protocols. Collectively, these advanced modalities transform seed priming from a simple soaking technique into a high-precision agronomic technology. Successfully scaling these integrated approaches will be vital to mitigating climate-induced crop losses and securing resilient, high-quality food production for a growing global population.",
+    "tldr": "",
+    "crossref_score": 13.597494,
+    "score": 35.597494,
+    "summary": {
+      "perche_importante": "Gli stress abiotici e biotici legati al clima compromettono la germinazione e l'insediamento delle colture di cereali e legumi, mettendo a rischio la sicurezza alimentare globale. Il seed priming tradizionale (idropriming, osmopriming) potrebbe stabilizzare le rese, ma è poco adottato su larga scala per la ridotta longevità dei semi, l'elevata sensibilità ambientale e la mancanza di protocolli standardizzati. Superare questi limiti avrebbe un impatto agronomico diretto, perché permetterebbe trattamenti più precisi, specifici per varietà e privi di residui chimici.",
+      "riassunto": "Si tratta di una review che sintetizza innovazioni interdisciplinari per trasformare il seed priming da semplice immersione a tecnologia agronomica di precisione, andando oltre la descrizione fisiologica classica dell'idratazione dei semi. Vengono esaminati interventi nanotecnologici e fisici, tra cui nanocarrier intelligenti, magnetopriming e plasma freddo, che modificherebbero la topografia del tegumento e stimolerebbero l'attività mitocondriale per indurre memoria di stress. Per il problema della conservabilità post-priming viene discussa la regolazione mirata del ciclo cellulare tramite arresto in fase G1/S indotto da mimosina. Infine si propone l'integrazione di framework multi-omici per individuare marcatori di longevità, come base teorica per futuri modelli di machine learning che ottimizzino protocolli varietà-specifici.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è una sintesi critica secondo cui nanotecnologie e modalità fisiche inducono memoria di stress senza residui chimici, e l'arresto G1/S da mimosina aiuta a preservare la tolleranza alla disseccazione e la vitalità post-trattamento in cereali e legumi, estendendone la shelf-life. Il ruolo dell'AI è presentato come prospettico: le basi multi-omiche fornirebbero un fondamento teorico per modelli di ML ancora da sviluppare.",
+      "parole_chiave": [
+        "seed priming",
+        "nanotechnology",
+        "cold plasma",
+        "magnetopriming",
+        "machine learning",
+        "multi-omics"
+      ]
+    }
+  },
+  {
+    "doi": "10.1007/s10207-026-01340-z",
+    "url": "https://doi.org/10.1007/s10207-026-01340-z",
+    "title": "Multi-stage attack detection in IIoT supply chains using graph neural networks",
+    "venue": "International Journal of Information Security",
+    "publisher": "Springer",
+    "authors": "Williams Afrifah, Gregory Epiphaniou, Harjinder Singh Lallie, Carsten Maple",
+    "date": "2026-10-16",
+    "type": "Rivista",
+    "abstract": "Industrial internet of things (IIoT) environments connect devices, gateways, hosts, and services in ways that increase both operational visibility and cyber-attack exposure. Conventional intrusion-detection systems commonly produce flat attack labels and may underuse relational information between communicating assets. We investigate an ATT&CK-inspired stage-aware intrusion-detection framework that maps observed behaviour into four operational classes: Benign, Initial Access & Discovery (IAD), Lateral Movement, Execution & Persistence (LMEP), and Impact (IMP). Network-flow observations are represented using leakage-aware feature processing and an asset–time interaction graph, enabling comparison of feature-based, graph-based, temporal, and fusion models. To reduce dependence on a single benchmark, we evaluate the stage-aware formulation on both ToN-IoT and Edge-IIoTset. Following correction of the temporal-windowing pipeline, ToN-IoT contains 34,435 asset–window instances. GAT achieves the strongest ToN-IoT stage-detection performance with Macro-F1 $$0.687\\pm 0.041$$ 0.687 ± 0.041 , followed by GraphSAGE ( $$0.671\\pm 0.015$$ 0.671 ± 0.015 ) and GCN ( $$0.660\\pm 0.039$$ 0.660 ± 0.039 ). The logistic-regression RF–GCN stack reaches $$0.395\\pm 0.067$$ 0.395 ± 0.067 and does not outperform the strongest graph learners. A controlled meta-learner ablation increases stacked Macro-F1 to 0.468 with gradient boosting, suggesting that meta-learner choice contributes substantially to the fusion shortfall. On Edge-IIoTset, the feature-based Random Forest performs best with Macro-F1 0.615. We additionally evaluate stage-mapping sensitivity, graph construction, window-size sensitivity, alternative stacking meta-learners, baseline tuning, bootstrap uncertainty, and inference latency. We formulate a strict leakage-controlled pre-impact forecasting protocol; however, although the corrected ToN-IoT representation yields 21,313 candidate forecasting instances, only five are positive and all occur in the training partition, with zero positives in validation and test. We therefore do not report held-out forecasting-performance estimates and limit our empirical claims to stage-aware intrusion detection.",
+    "tldr": "",
+    "crossref_score": 9.742056,
+    "score": 34.742056,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Industrial internet of things (IIoT) environments connect devices, gateways, hosts, and services in ways that increase both operational visibility and cyber-attack exposure. Conventional intrusion-detection systems commonly produce flat attack labels and may underuse relational information between communicating assets. We investigate an ATT&CK-inspired stage-aware intrusion-detection framework that maps observed behaviour into four operational classes: Benign, Initial Access & Discovery (IAD), Lateral Movement, Execution & Persistence (LMEP), and Impact (IMP). Network-flow observations are represented using leakage-aware feature processing and an asset–time interaction graph, enabling comparison of feature-based, graph-based, temporal, and fusion models. To reduce dependence on a single benchmark, we evaluate the stage-aware formulation on both ToN-IoT and Edge-IIoTset. Following correction of the temporal-windowing pipeline, ToN-IoT contains 34,435 asset–window instances. GAT achieves the strongest ToN-IoT stage-detection performance with Macro-F1 $$0.687\\pm 0.041$$ 0.687 ± 0.041 , followed by GraphSAGE ( $$0.671\\pm 0.015$$ 0.671 ± 0.015 ) and GCN ( $$0.660\\pm 0.039$$ 0.660 ± 0.039 ). The logistic-regression RF–GCN stack reaches $$0.395\\pm 0.067$$ 0.395 ± 0.067 and does not outperform the strongest graph learners. A controlled meta-learner ablation increases stacked Macro-F1 to 0.468 with gradient boosting, suggesting that meta-learner choice contributes substantially to the fusion shortfall. On Edge-IIoTset, the feature-based Random Forest performs best with Macro-F1 0.615. We additionally evaluate stage-mapping sensitivity, graph construction, window-size sensitivity, alternative stacking meta-learners, baseline tuning, bootstrap uncertainty, and inference latency. We formulate a strict leakage-controlled pre-impact forecasting protocol; however, although the corrected ToN-IoT representation yields 21,313 candidate forecasting instances, only five are positive and all occur in the training partition, with zero positives in validation and test. We therefore do not report held-out forecasting-performance estimates and limit our empirical claims to stage-aware intrusion detection.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1145/3837074",
+    "url": "https://doi.org/10.1145/3837074",
+    "title": "Towards Trustworthy Retrieval Augmented Generation for Large Language Models: A Survey",
+    "venue": "ACM Computing Surveys",
+    "publisher": "ACM",
+    "authors": "Bo Ni, Zheyuan Liu, Yongjia Lei, et al.",
+    "date": "2026-09-04",
+    "type": "Rivista",
+    "abstract": "Retrieval-Augmented Generation (RAG) enhances AI-generated content by integrating external knowledge, improving relevance, and reducing hallucinations. However, RAG also introduces risks related to reliability, safety, privacy, fairness, explainability, and accountability, which impact trustworthiness. While various methods aim to address these concerns, a unified framework is lacking. This survey bridges that gap by presenting a comprehensive roadmap for trustworthy RAG systems. We provide a structured analysis of key challenges, existing solutions, and future directions across these aspects. We further organize the field around how the retrieval and generation stages and the six trustworthiness dimensions interact, demonstrating their synergies and trade-offs through a controlled cross-dimensional analysis. Additionally, we highlight downstream applications where trustworthy RAG can make a significant impact, encouraging further research and adoption in real-world AI systems.",
+    "tldr": "",
+    "crossref_score": 7.3391824,
+    "score": 29.3391824,
+    "summary": {
+      "perche_importante": "La Retrieval-Augmented Generation (RAG) è diffusa per migliorare la pertinenza dei contenuti generati e ridurre le allucinazioni, ma introduce rischi su affidabilità, sicurezza, privacy, equità, spiegabilità e responsabilità, che incidono sulla fiducia nei sistemi. Esistono molte tecniche che affrontano singoli aspetti, ma manca un quadro unificato. Questo ostacola uno sviluppo e un'adozione coerenti della RAG in applicazioni reali.",
+      "riassunto": "Il lavoro è una survey che propone una roadmap complessiva per sistemi RAG affidabili. Analizza in modo strutturato sfide principali, soluzioni esistenti e direzioni future lungo sei dimensioni di trustworthiness: affidabilità, sicurezza, privacy, equità, spiegabilità e responsabilità. La letteratura è organizzata in base all'interazione tra le fasi di retrieval e generazione e queste sei dimensioni. Le sinergie e i trade-off tra dimensioni sono esaminati con un'analisi trasversale controllata. Infine, la survey evidenzia le applicazioni downstream in cui una RAG affidabile può avere maggiore impatto.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è un quadro unificato e una roadmap per la RAG affidabile, con analisi di sfide, soluzioni e direzioni future. A ciò si aggiunge un'analisi cross-dimensionale controllata che mette in luce sinergie e trade-off tra le dimensioni di trustworthiness, e una rassegna delle applicazioni in cui questi sistemi possono avere impatto.",
+      "parole_chiave": [
+        "Retrieval-Augmented Generation",
+        "Trustworthy AI",
+        "Large Language Models",
+        "Survey",
+        "Privacy and safety"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/itnac71859.2026.11846653",
+    "url": "https://doi.org/10.1109/itnac71859.2026.11846653",
+    "title": "Privacy-Preserving Federated Learning for UDN-IoT: A Framework for Sliced Topologies, Security Hurdles, and Open Opportunities",
+    "venue": "2026 IEEE 36th International Telecommunication Networks and Applications Conference (ITNAC)",
+    "publisher": "IEEE",
+    "authors": "Atul Mahajan, Keshav Sood, Kallol Krishna Karmakar, et al.",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "Ultra-Dense Networks (UDNs) in Internet of Things (IoT) infrastructures face severe privacy vulnerabilities and communication overhead. While Federated Learning (FL) preserves data locality by exchanging only model parameters, synchronous updates in dense topologies aggravate radio interference, escalate Packet Drop Ratios (PDR), and exhaust energy-constrained sensor motes. Furthermore, non-IID edge data profiles hinder global model convergence. To address these issues, this paper presents an architectural framework mapping hierarchical FL pipelines onto combined physical and logical network slices. By deploying staggered, time-slotted transmission schedules to coordinate local model weight uploads, our dual-benefit framework minimizes wireless collisions and protects low-latency Quality of Service (QoS) metrics while ensuring decentralized data privacy. We further evaluate vulnerabilities such as gradient inversion and poisoning attacks through the lens of dense topologies.",
+    "tldr": "",
+    "crossref_score": 17.003319,
+    "score": 26.003319,
+    "summary": {
+      "perche_importante": "Le Ultra-Dense Networks (UDN) nelle infrastrutture IoT soffrono di forti vulnerabilità di privacy e di un elevato overhead di comunicazione. Il Federated Learning (FL) mantiene i dati in locale scambiando solo i parametri dei modelli, ma in topologie dense gli aggiornamenti sincroni aumentano l'interferenza radio e il Packet Drop Ratio (PDR) e consumano l'energia dei nodi sensore. A ciò si aggiunge la natura non-IID dei dati ai margini della rete, che ostacola la convergenza del modello globale: sono quindi necessarie soluzioni che coniughino privacy, efficienza di rete e qualità del modello.",
+      "riassunto": "Il lavoro propone un framework architetturale che mappa pipeline di FL gerarchico su slice di rete fisiche e logiche combinate. Per coordinare l'upload dei pesi dei modelli locali impiega schedulazioni di trasmissione sfalsate e suddivise in slot temporali. Secondo gli autori, questo approccio a duplice beneficio riduce le collisioni wireless, protegge le metriche di QoS a bassa latenza e garantisce la privacy dei dati decentralizzati. Il contributo include inoltre una valutazione di vulnerabilità come gradient inversion e attacchi di poisoning, analizzate nel contesto delle topologie dense.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è un framework architetturale che, tramite schedulazione a slot temporali su slice di rete, mira a ridurre le collisioni wireless e a preservare la QoS e la privacy. Si aggiunge un'analisi delle minacce (gradient inversion e poisoning) in scenari UDN-IoT.",
+      "parole_chiave": [
+        "federated learning",
+        "ultra-dense networks",
+        "network slicing",
+        "gradient inversion",
+        "poisoning attacks"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/metroagrifor70830.2026.11846896",
+    "url": "https://doi.org/10.1109/metroagrifor70830.2026.11846896",
+    "title": "Inter-Annual Robust Grapevine Yellows Detection Using Patch-Based Deep Learning and Adversarial Year Discrimination",
+    "venue": "2026 IEEE International Workshop on Metrology for Agriculture and Forestry (MetroAgriFor)",
+    "publisher": "IEEE",
+    "authors": "Tanguy Daval, Valeriu Vrabie, Eric Perrin, et al.",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "Monitoring grapevine diseases under field conditions remains challenging because symptoms are often local, heterogeneous, and visually similar across disorders. This is particularly true for grapevine yellows, whose expression may overlap with leafroll disease, Esca, or non-specific canopy discoloration. This work proposes a plant-level classification framework for multi-year RGB field images. The method combines YOLOv8 vine detection, local patch-based symptom analysis, plant-level decision fusion, and adversarial year discrimination. Detected vine regions are divided into overlapping patches, classified with an ImageNet-pretrained EfficientNetB0 model, and fused to obtain a diagnosis among five classes: control, Esca, leafroll disease, grapevine yellows, and discoloration. Training and testing are performed on disjoint acquisition years to evaluate interannual generalization at plant level. The local patch classifier reaches 99.8% accuracy on manually curated validation patches, while the complete end-to-end pipeline reaches 98.8% plant-level accuracy on held-out acquisition years. The year-adversarial strategy also reduces grapevine yellows false positives, supporting its relevance for robust inter-annual vineyard monitoring.",
+    "tldr": "",
+    "crossref_score": 16.049683,
+    "score": 22.049683,
+    "summary": {
+      "perche_importante": "Il monitoraggio delle malattie della vite in campo è difficile perché i sintomi sono locali, eterogenei e visivamente simili tra patologie diverse. La flavescenza dorata (grapevine yellows) può sovrapporsi a roncet/leafroll, Esca o a decolorazioni non specifiche della chioma, con rischio di diagnosi errate. La robustezza tra annate diverse di acquisizione è quindi cruciale per un uso pratico nei vigneti, dove le condizioni di acquisizione cambiano di anno in anno.",
+      "riassunto": "Gli autori propongono un framework di classificazione a livello di pianta per immagini RGB di campo acquisite in più anni. La pipeline combina il rilevamento delle viti con YOLOv8, l'analisi locale dei sintomi su patch sovrapposte e una fusione decisionale a livello di pianta. Le patch sono classificate con una EfficientNetB0 pre-addestrata su ImageNet e aggregate per ottenere una diagnosi tra cinque classi: controllo, Esca, leafroll, grapevine yellows e discoloration. Si aggiunge una strategia di discriminazione avversaria dell'anno (year-adversarial) per ridurre la dipendenza dalle condizioni specifiche di ciascuna annata, con addestramento e test su anni di acquisizione disgiunti.",
+      "risultati": "Il classificatore locale di patch raggiunge il 99,8% di accuratezza su patch di validazione curate manualmente. La pipeline end-to-end raggiunge il 98,8% di accuratezza a livello di pianta su anni di acquisizione tenuti fuori dall'addestramento. La strategia avversaria sull'anno riduce inoltre i falsi positivi per grapevine yellows, a sostegno della robustezza inter-annuale; l'abstract non fornisce l'entità della riduzione.",
+      "parole_chiave": [
+        "grapevine yellows",
+        "patch-based classification",
+        "adversarial domain adaptation",
+        "YOLOv8",
+        "EfficientNetB0"
+      ]
+    }
+  }
+]
