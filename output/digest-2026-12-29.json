@@ -1,0 +1,120 @@
+[
+  {
+    "doi": "10.1186/s42400-026-00624-0",
+    "url": "https://doi.org/10.1186/s42400-026-00624-0",
+    "title": "Hybrid KEM constructions from classical PKEs and post-quantum KEMs",
+    "venue": "Cybersecurity",
+    "publisher": "Springer",
+    "authors": "Biming Zhou, Yukai Zhang, Haodong Jiang, Yunlei Zhao",
+    "date": "2026-10-28",
+    "type": "Rivista",
+    "abstract": "The rapid progress of quantum computing threatens widely deployed public-key cryptosystems such as RSA and Diffie–Hellman, accelerating the transition toward post-quantum cryptography (PQC). During this migration, hybrid key encapsulation mechanisms (KEMs) that combine classical and post-quantum primitives are strongly recommended by standardization bodies and cybersecurity agencies. However, existing hybrid designs mainly focus on combining post-quantum KEMs with Diffie–Hellman–style constructions, while the systematic integration of standardized classical public-key encryption (PKE) schemes with post-quantum KEMs remains largely unexplored. In this work, we introduce two generic hybrid constructions, and , that combine a classical PKE scheme with a post-quantum KEM satisfying ciphertext second-preimage resistance (C2PRI). We prove that both constructions achieve IND-CCA security in the standard model. The refined construction additionally relies on a new security notion of the classical PKE scheme, termed partial ciphertext second-preimage resistance (PC2PRI), which captures second-preimage resistance when a designated ciphertext component is fixed. This new property enables shared-key derivation from only a designated PKE ciphertext component in . Finally, we provide a systematic analysis of the PC2PRI property for several standardized classical encryption schemes, including ECIES, PSEC, and SM2.",
+    "tldr": "",
+    "crossref_score": 11.826942,
+    "score": 33.826942,
+    "summary": {
+      "perche_importante": "Il calcolo quantistico minaccia crittosistemi a chiave pubblica molto diffusi come RSA e Diffie–Hellman, e rende necessaria la migrazione verso la crittografia post-quantistica (PQC). Nella fase di transizione, enti di standardizzazione e agenzie di cybersecurity raccomandano fortemente KEM ibridi che combinino primitive classiche e post-quantistiche. I progetti ibridi esistenti si concentrano però sulla combinazione di KEM post-quantistici con costruzioni di tipo Diffie–Hellman, mentre l'integrazione sistematica di schemi PKE classici standardizzati con KEM post-quantistici resta in gran parte inesplorata.",
+      "riassunto": "Gli autori introducono due costruzioni ibride generiche che combinano uno schema PKE classico con un KEM post-quantistico che soddisfa la resistenza alla seconda preimmagine del ciphertext (C2PRI). Per entrambe dimostrano la sicurezza IND-CCA nel modello standard. La costruzione raffinata richiede inoltre una nuova proprietà di sicurezza del PKE classico, la resistenza parziale alla seconda preimmagine del ciphertext (PC2PRI), che garantisce la resistenza alla seconda preimmagine quando una componente designata del ciphertext è fissata. Questa proprietà consente di derivare la chiave condivisa a partire solo da una componente designata del ciphertext del PKE. Gli autori analizzano infine in modo sistematico la proprietà PC2PRI per diversi schemi di cifratura classici standardizzati.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato comprende due costruzioni ibride generiche (PKE classico + KEM post-quantistico C2PRI) con prova di sicurezza IND-CCA nel modello standard, la definizione della nuova nozione PC2PRI e l'analisi di tale proprietà per ECIES, PSEC e SM2.",
+      "parole_chiave": [
+        "hybrid KEM",
+        "post-quantum cryptography",
+        "IND-CCA security",
+        "public-key encryption",
+        "second-preimage resistance"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/blockchain71190.2026.11856480",
+    "url": "https://doi.org/10.1109/blockchain71190.2026.11856480",
+    "title": "Fraud Detection and User’s Privacy Assurance Using Federated Learning, Optimistic Rollups and Machine Unlearning",
+    "venue": "2026 9th IEEE International Conference on Blockchain (Blockchain)",
+    "publisher": "IEEE",
+    "authors": "João Paulo De Brito Gonçalves",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 19.638058,
+    "score": 28.638058,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/iceltics71780.2026.11841475",
+    "url": "https://doi.org/10.1109/iceltics71780.2026.11841475",
+    "title": "An Empirical Comparison of Transformer-Based and Deep Learning Models for Network Intrusion Detection",
+    "venue": "2026 International Conference on Electrical Engineering and Informatics (ICELTICs)",
+    "publisher": "IEEE",
+    "authors": "Septianusa, Ainal Irham, Naufal Zahir Rizqullah, et al.",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 16.391094,
+    "score": 25.391094,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1007/s10664-026-10922-3",
+    "url": "https://doi.org/10.1007/s10664-026-10922-3",
+    "title": "Guidelines for empirical studies in software engineering involving large language models",
+    "venue": "Empirical Software Engineering",
+    "publisher": "Springer",
+    "authors": "Sebastian Baltes, Florian Angermeir, Chetan Arora, et al.",
+    "date": "2026-11-03",
+    "type": "Rivista",
+    "abstract": "Large Language Models (LLMs) are widely used in software engineering (SE) research and practice, yet their non-determinism, opaque training data, and rapidly evolving models threaten the reproducibility and replicability of empirical studies. We address this challenge through a collaborative effort of 22 researchers, presenting a taxonomy of seven study types that organizes how LLMs are used in SE research, together with eight guidelines for designing and reporting such studies. Each guideline distinguishes requirements (must) from recommendations (should) and is contextualized by the study types it applies to. Our guidelines recommend that researchers: (1) declare LLM usage and role; (2) report model versions, configurations, and customizations; (3) document the system and prompt design beyond the model; (4) report session traces, i.e., interaction logs and runtime traces; (5) use suitable baselines, benchmarks, and metrics; (6) include an open LLM as a baseline; (7) validate LLM outputs against human judgment; and (8) articulate limitations and mitigations. We complement the guidelines with an applicability matrix mapping guidelines to study types and a reporting checklist for authors and reviewers. We maintain the study types and guidelines online as a living resource for the community to use and shape ( llm-guidelines.org ).",
+    "tldr": "",
+    "crossref_score": 6.845064,
+    "score": 22.845064,
+    "summary": {
+      "perche_importante": "L'uso dei Large Language Model nella ricerca e nella pratica dell'ingegneria del software è ormai diffuso. Tuttavia la loro non-determinazione, l'opacità dei dati di addestramento e la rapida evoluzione dei modelli minacciano la riproducibilità e la replicabilità degli studi empirici. In assenza di standard condivisi di progettazione e reporting, i risultati rischiano di essere difficili da verificare, confrontare e consolidare nel tempo.",
+      "riassunto": "Il lavoro è frutto di uno sforzo collaborativo di 22 ricercatori. Propone una tassonomia di sette tipi di studio che organizza i modi in cui gli LLM vengono impiegati nella ricerca in ingegneria del software. Su questa base formula otto linee guida per progettare e riportare gli studi; ciascuna distingue i requisiti obbligatori (must) dalle raccomandazioni (should) ed è contestualizzata rispetto ai tipi di studio a cui si applica. Le linee guida sono completate da una matrice di applicabilità che le associa ai tipi di studio e da una checklist di reporting per autori e revisori.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è la tassonomia di sette tipi di studio e le otto linee guida: dichiarare uso e ruolo dell'LLM; riportare versioni, configurazioni e personalizzazioni del modello; documentare il design del sistema e dei prompt oltre al modello; riportare le tracce di sessione (log di interazione e tracce di runtime); usare baseline, benchmark e metriche adeguati; includere un LLM open come baseline; validare gli output rispetto al giudizio umano; esplicitare limitazioni e mitigazioni. Tassonomia e linee guida sono mantenute online come risorsa viva per la comunità (llm-guidelines.org).",
+      "parole_chiave": [
+        "large language models",
+        "software engineering",
+        "empirical studies",
+        "reproducibility",
+        "reporting guidelines"
+      ]
+    }
+  },
+  {
+    "doi": "10.1007/s44163-026-02143-w",
+    "url": "https://doi.org/10.1007/s44163-026-02143-w",
+    "title": "A privacy preserving federated meta ensemble stacking framework with explainability and differential privacy for chronic kidney disease prediction in resource constrained settings",
+    "venue": "Discover Artificial Intelligence",
+    "publisher": "Springer",
+    "authors": "Komal Kumar Napa, D. Sathyanarayanan, Raguraman Purushothaman, et al.",
+    "date": "2026-09-03",
+    "type": "Rivista",
+    "abstract": "Chronic kidney disease (CKD) is a major public health concern that requires early and reliable diagnosis to reduce disease progression and associated complications. Existing machine learning approaches often rely on centralized training, limiting their applicability in healthcare environments where data privacy, heterogeneity, and resource constraints are critical concerns. To address these challenges, this study proposes a privacy-preserving federated meta-ensemble stacking framework for CKD prediction. The proposed approach integrates a hybrid preprocessing pipeline, federated learning with prediction-level aggregation, differential privacy, and SHAP-based explainability to enable secure, interpretable, and decentralized model learning. Experimental evaluation demonstrates a mean cross-validation accuracy of 98.85% with an F1-score of 98.58%. The framework maintains robust performance under Gaussian noise, achieving 97.50% accuracy, while cross-client evaluation reaches 99.25%, demonstrating strong generalization across distributed healthcare institutions. The model also exhibits excellent discrimination and calibration, achieving a ROC-AUC of 0.998, PR-AUC of 0.997, and a Brier score of 0.00038. Furthermore, communication overhead is reduced from 0.82 MB to 0.25 MB through compression and sparse updates. These findings demonstrate that the proposed framework provides an accurate, privacy-aware, and interpretable solution for decentralized CKD prediction.",
+    "tldr": "Findings demonstrate that the proposed framework provides an accurate, privacy-aware, and interpretable solution for decentralized CKD prediction, and maintains robust performance under Gaussian noise.",
+    "crossref_score": 14.821949,
+    "score": 22.821949,
+    "summary": {
+      "perche_importante": "La malattia renale cronica (CKD) richiede una diagnosi precoce e affidabile per ridurre la progressione della malattia e le complicanze. Gli approcci di machine learning esistenti si basano spesso su un addestramento centralizzato, poco adatto agli ambienti sanitari dove privacy, eterogeneità dei dati e risorse limitate sono vincoli critici. Una soluzione decentralizzata, che protegga la privacy e sia interpretabile, è rilevante per l'adozione pratica del ML clinico in contesti con poche risorse.",
+      "riassunto": "Gli autori propongono un framework federato di meta-ensemble stacking per la predizione della CKD che tutela la privacy. Il sistema integra una pipeline di preprocessing ibrida, l'apprendimento federato con aggregazione a livello di predizioni, la differential privacy e la spiegabilità basata su SHAP. L'obiettivo è ottenere un apprendimento decentralizzato, sicuro e interpretabile tra istituzioni sanitarie diverse. L'abstract cita inoltre compressione e aggiornamenti sparsi per ridurre l'overhead di comunicazione, ma non descrive i dettagli dell'architettura, dei dataset né dei parametri di privacy.",
+      "risultati": "La valutazione riporta un'accuratezza media in cross-validation del 98,85% con F1-score del 98,58%. Il modello mantiene un'accuratezza del 97,50% in presenza di rumore gaussiano e raggiunge il 99,25% nella valutazione cross-client. Si riportano inoltre ROC-AUC 0,998, PR-AUC 0,997 e Brier score 0,00038, mentre l'overhead di comunicazione scende da 0,82 MB a 0,25 MB grazie a compressione e aggiornamenti sparsi.",
+      "parole_chiave": [
+        "federated learning",
+        "differential privacy",
+        "ensemble stacking",
+        "SHAP explainability",
+        "chronic kidney disease"
+      ]
+    }
+  }
+]
