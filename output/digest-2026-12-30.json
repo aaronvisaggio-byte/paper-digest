@@ -1,0 +1,114 @@
+[
+  {
+    "doi": "10.1145/3844940",
+    "url": "https://doi.org/10.1145/3844940",
+    "title": "A Survey of What to Share in Federated Learning: Perspectives on Model Utility, Privacy Leakage, and Communication Efficiency",
+    "venue": "ACM Computing Surveys",
+    "publisher": "ACM",
+    "authors": "Jiawei Shao, Zijian Li, Wenqiang Sun, et al.",
+    "date": "2026-10-28",
+    "type": "Rivista",
+    "abstract": "Federated learning (FL) has emerged as a secure paradigm for collaborative training among clients. Without data centralization, FL allows clients to share local information in a privacy-preserving manner. This approach has gained considerable attention, promoting numerous surveys to summarize the related works. However, the majority of these surveys concentrate on FL methods that share model parameters during the training process, while overlooking the possibility of sharing local information in other forms. In this article, we present a systematic survey from a new perspective of what to share in FL, with an emphasis on the model utility, privacy leakage, and communication efficiency. First, we present a new taxonomy of FL methods in terms of three sharing methods, which respectively share model, synthetic data, and knowledge. Second, we analyze the vulnerability of different sharing methods to privacy attacks and review the defense mechanisms. Third, we conduct extensive experiments to compare the learning performance and communication overhead of various sharing methods in FL. Besides, we assess the potential privacy leakage through model inversion and membership inference attacks, while comparing the effectiveness of various defense approaches. Finally, we identify future research directions and conclude the survey.",
+    "tldr": "",
+    "crossref_score": 15.27935,
+    "score": 37.27935,
+    "summary": {
+      "perche_importante": "Il federated learning è considerato un paradigma sicuro per l'addestramento collaborativo senza centralizzare i dati, ma la letteratura esistente si concentra soprattutto sui metodi che condividono i parametri del modello. Trascura altre forme di condivisione dell'informazione locale, che hanno profili diversi di utilità, esposizione alla privacy e costo di comunicazione. Una visione sistematica su cosa condividere aiuta a scegliere il compromesso più adatto tra prestazioni del modello, rischio di leakage ed efficienza di comunicazione.",
+      "riassunto": "L'articolo è una survey che adotta una prospettiva nuova, basata su che cosa viene condiviso in FL, e propone una tassonomia con tre modalità di condivisione: modello, dati sintetici e conoscenza. Per ciascuna modalità analizza la vulnerabilità agli attacchi alla privacy e passa in rassegna i relativi meccanismi di difesa. Alla rassegna affianca un'ampia analisi sperimentale che confronta le prestazioni di apprendimento e l'overhead di comunicazione dei diversi metodi. Il leakage di privacy viene valutato con attacchi di model inversion e membership inference, confrontando l'efficacia di vari approcci di difesa.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è una nuova tassonomia dei metodi FL in base a cosa si condivide (modello, dati sintetici, conoscenza), un'analisi della vulnerabilità agli attacchi di privacy con relativi meccanismi di difesa e un confronto sperimentale su utilità, overhead di comunicazione e leakage tramite model inversion e membership inference. La survey si chiude con l'individuazione di direzioni di ricerca future.",
+      "parole_chiave": [
+        "federated learning",
+        "privacy leakage",
+        "model inversion attack",
+        "membership inference attack",
+        "communication efficiency"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3877723",
+    "url": "https://doi.org/10.1145/3877723",
+    "title": "Protocol-Aware Event-Level Intrusion Detection for Zigbee Smart Homes Using Lightweight Machine Learning and Workflow-Orchestrated Edge Response",
+    "venue": "ACM Transactions on Internet of Things",
+    "publisher": "ACM",
+    "authors": "Sompoch Tongnamtiang, Taweesak Samanchuen, Charuay Savithi",
+    "date": "2026-12-29",
+    "type": "Rivista",
+    "abstract": "Zigbee-based smart homes use resource-constrained, event-driven devices whose communication behavior can expose security-relevant anomalies poorly captured by generic IP-based intrusion detection. This paper presents a protocol-aware event-level intrusion detection framework using Zigbee2MQTT-derived message semantics, device-context indicators, payload attributes, link-quality information, and causal temporal features without requiring raw over-the-air Zigbee frame inspection. Five lightweight supervised classifiers were evaluated on 4,520 smart-home records covering normal operation and four labeled abnormal scenarios. To reduce temporal-window leakage, the revised evaluation used a purged block-wise chronological 70:30 split with a 10-s embargo. Gradient-boosted tree achieved the highest single-run accuracy (0.9200), while Random Forest achieved the highest single-run macro F1-score (0.8978) and a mean macro F1-score of 0.9035 across seeds 42–51. Feature-group ablation showed that temporal-window and message/payload features provided the most consistent predictive contribution. A Raspberry Pi 4B deployment benchmark yielded a mean total edge-processing latency of 64.66 ms per event and measured throughput of 15.70 events/s. The IDS was integrated with an n8n workflow for alerting, PDF reporting, time-series storage, and dashboard monitoring. Cross-device and counterfactual robustness tests revealed limitations under low-rate repeated-command behavior and counterfactual identifier-spoofing conditions, providing a conservative assessment of deployment feasibility and generalization.",
+    "tldr": "",
+    "crossref_score": 11.666933,
+    "score": 36.666933,
+    "summary": {
+      "perche_importante": "Le smart home basate su Zigbee impiegano dispositivi a risorse limitate e guidati da eventi, il cui comportamento comunicativo può rivelare anomalie rilevanti per la sicurezza che gli IDS generici per reti IP colgono male. Un rilevamento adatto al protocollo, che non richieda l'ispezione dei frame Zigbee over-the-air, può rendere più praticabile la difesa su edge a basso costo in ambito domestico. Il lavoro valuta anche la fattibilità reale del dispiegamento e i limiti di generalizzazione, aspetto spesso trascurato nella letteratura sugli IDS.",
+      "riassunto": "Gli autori propongono un framework di intrusion detection a livello di evento, consapevole del protocollo, che usa la semantica dei messaggi derivata da Zigbee2MQTT, indicatori di contesto del dispositivo, attributi del payload, informazioni sulla qualità del collegamento e feature temporali causali. Cinque classificatori supervisionati leggeri sono stati valutati su 4.520 record di smart home che coprono il funzionamento normale e quattro scenari anomali etichettati. Per ridurre il leakage tra finestre temporali, la valutazione rivista adotta uno split cronologico 70:30 a blocchi con purging e un embargo di 10 s. Il sistema è stato inoltre testato su Raspberry Pi 4B e integrato con un workflow n8n per allerta, report PDF, archiviazione di serie temporali e dashboard di monitoraggio.",
+      "risultati": "Il Gradient-boosted tree ha ottenuto la massima accuratezza in singola esecuzione (0,9200), mentre il Random Forest ha raggiunto il massimo macro F1 in singola esecuzione (0,8978) e un macro F1 medio di 0,9035 sui seed 42–51. L'ablation per gruppi di feature indica che le feature di finestra temporale e di messaggio/payload offrono il contributo predittivo più consistente. Su Raspberry Pi 4B la latenza media totale di elaborazione edge è di 64,66 ms per evento, con throughput misurato di 15,70 eventi/s; i test cross-device e controfattuali mostrano limiti con comandi ripetuti a bassa frequenza e con spoofing controfattuale degli identificatori.",
+      "parole_chiave": [
+        "Zigbee",
+        "intrusion detection",
+        "smart home security",
+        "edge computing",
+        "lightweight machine learning"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/iconat71365.2026.11848923",
+    "url": "https://doi.org/10.1109/iconat71365.2026.11848923",
+    "title": "Artificial Intelligence–Enabled Adaptive Intrusion Detection and Threat Mitigation for Next-Generation Cybersecurity",
+    "venue": "2026 5th International Conference for Advancement in Technology (ICONAT)",
+    "publisher": "IEEE",
+    "authors": "Roop Lal, Yash Gupta, Harsimrandeep Kaur Thandi, Lakshika Gupta",
+    "date": "2026-09",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 17.86087,
+    "score": 32.86087,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/iconat71365.2026.11848946",
+    "url": "https://doi.org/10.1109/iconat71365.2026.11848946",
+    "title": "Explainable Machine Learning-Based Anomaly Detection for Cloud Security: A Simulation-Based Study",
+    "venue": "2026 5th International Conference for Advancement in Technology (ICONAT)",
+    "publisher": "IEEE",
+    "authors": "Sandesh Dharmaraj Manocharya, Asha Joseph",
+    "date": "2026-09",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 15.13317,
+    "score": 27.13317,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1007/s10980-026-02470-4",
+    "url": "https://doi.org/10.1007/s10980-026-02470-4",
+    "title": "Optimizing ecological security patterns in western Jilin, China: comparative ecological source identification and explainable machine-learning resistance modeling",
+    "venue": "Landscape Ecology",
+    "publisher": "Springer",
+    "authors": "Mingbo Zhu, Han Yu, Bingbo Ni, et al.",
+    "date": "2026-10-14",
+    "type": "Rivista",
+    "abstract": "Agricultural expansion and landscape fragmentation are altering ecological connectivity in agro-pastoral transition zones. Ecological security patterns can support landscape conservation and restoration, but their reliability is constrained by uncertainty in ecological source identification and resistance surface construction. This study identified suitable methods for constructing ecological security patterns in ecologically fragile agricultural landscapes. We compared three ecological source identification approaches and five machine learning models for resistance surface construction, and assessed their implications for ecological network optimization in western Jilin, China. We assessed five ecosystem services and compared ordered weighted averaging, morphological spatial pattern analysis, and ecosystem service significance assessment for ecological source identification. We compared five machine learning models to construct the ecological resistance surface. Based on the selected sources and resistance surface, we used minimum cumulative resistance and circuit theory to identify corridors, pinch points, and barriers. Ecosystem services showed spatial heterogeneity, with most services decreasing from east to west. Scenario 4 of ordered weighted averaging (OWA4) achieved the highest conservation efficiency for biodiversity, Ramsar wetlands, and nature reserves, whereas morphological spatial pattern analysis (MSPA) provided the greatest coverage of these elements. Given its higher conservation efficiency and more balanced representation of multiple ecosystem services, OWA4 was selected for subsequent connectivity planning. RF and XGBoost showed the strongest overall performance; RF achieved the higher AUC, whereas XGBoost provided a more balanced representation of resistance factors. Both were retained for resistance surface construction. The final ecological security pattern included 23 ecological sources covering 3719.62 km2, 30 corridors, 243 pinch points, and 31 barrier areas. Urban areas, croplands, roads, and saline-alkali lands were major constraints on ecological flows. Integrating comparative source identification, machine learning-based resistance modeling, and circuit theory reduced uncertainty in ecological security pattern construction. The resulting “two corridors, two belts, and three zones” framework can guide wetland restoration, corridor protection, and landscape planning in agricultural-wetland landscapes.",
+    "tldr": "The resulting “two corridors, two belts, and three zones” framework can guide wetland restoration, corridor protection, and landscape planning in agricultural-wetland landscapes.",
+    "crossref_score": 13.92276,
+    "score": 21.92276,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Agricultural expansion and landscape fragmentation are altering ecological connectivity in agro-pastoral transition zones. Ecological security patterns can support landscape conservation and restoration, but their reliability is constrained by uncertainty in ecological source identification and resistance surface construction. This study identified suitable methods for constructing ecological security patterns in ecologically fragile agricultural landscapes. We compared three ecological source identification approaches and five machine learning models for resistance surface construction, and assessed their implications for ecological network optimization in western Jilin, China. We assessed five ecosystem services and compared ordered weighted averaging, morphological spatial pattern analysis, and ecosystem service significance assessment for ecological source identification. We compared five machine learning models to construct the ecological resistance surface. Based on the selected sources and resistance surface, we used minimum cumulative resistance and circuit theory to identify corridors, pinch points, and barriers. Ecosystem services showed spatial heterogeneity, with most services decreasing from east to west. Scenario 4 of ordered weighted averaging (OWA4) achieved the highest conservation efficiency for biodiversity, Ramsar wetlands, and nature reserves, whereas morphological spatial pattern analysis (MSPA) provided the greatest coverage of these elements. Given its higher conservation efficiency and more balanced representation of multiple ecosystem services, OWA4 was selected for subsequent connectivity planning. RF and XGBoost showed the strongest overall performance; RF achieved the higher AUC, whereas XGBoost provided a more balanced representation of resistance factors. Both were retained for resistance surface construction. The final ecological security pattern included 23 ecological sources covering 3719.62 km2, 30 corridors, 243 pinch points, and 31 barrier areas. Urban areas, croplands, roads, and saline-alkali lands were major constraints on ecological flows. Integrating comparative source identification, machine learning-based resistance modeling, and circuit theory reduced uncertainty in ecological security pattern construction. The resulting “two corridors, two belts, and three zones” framework can guide wetland restoration, corridor protection, and landscape planning in agricultural-wetland landscapes.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  }
+]
