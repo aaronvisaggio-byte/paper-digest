@@ -1,0 +1,114 @@
+[
+  {
+    "doi": "10.1007/s10791-026-10516-z",
+    "url": "https://doi.org/10.1007/s10791-026-10516-z",
+    "title": "Synthetic false data injection-inspired perturbation framework for power grid attack detection using graph neural networks and deep learning models",
+    "venue": "Discover Computing",
+    "publisher": "Springer",
+    "authors": "Niharika Agrawal, Sheila Mahapatra, Bishwajit Dey",
+    "date": "2026-10-03",
+    "type": "Rivista",
+    "abstract": "Modern power grids are exposed to False Data Injection (FDI) attacks due to their increasing dependency on digital sensing and measurement infrastructure. The adversaries deliberately manipulate sensor data for compromising control, system monitoring, and overall grid stability. Undetected attacks trigger cascading failures and severe economic disruption and bring challenges for developing a robust, data-driven detection framework for safeguarding critical energy infrastructure. The present study undertakes this challenge by introducing a structured, coordinated, feature-group-based synthetic FDI-inspired perturbation framework. Five architecturally different attack detection models deployed are Multilayer Perceptron (MLP), a Pure LSTM Autoencoder, Graph Convolutional Network (GCN), Graph Attention Network (GAT), and Standard GraphSAGE with an identical 20-step pipeline. A common k-NN cosine-similarity graph (k = 10) is used for the graph-based models. A model-specific hyperparameter grid search is conducted, which comprises 24 configurations for MLP, GCN, GAT, and GraphSAGE and 8 configurations for the LSTM autoencoder, reflecting its distinct unsupervised architecture. A 10-seed robustness test is performed to ensure rigorous, reproducible, and fair cross-model comparison. Under single-run evaluation, the GraphSAGE architecture achieves the strongest overall detection performance (ROC - AUC 0.7277 and PR - AUC 0.4679), outperforming the LSTM Autoencoder (ROC - AUC 0.6540), GCN (ROC - AUC 0.6284), MLP (ROC - AUC 0.5959), and GAT (ROC - AUC 0.4726). In multi-seed robustness evaluation results the GAT architecture emerges as the most reliable and stable detector with an accuracy of 0.8189 ± 0.0123 over ten random initialisations. The findings of this research motivate reporting both single-run and multi-seed robustness metrics when evaluating FDI attack detection models intended for real-world grid deployment. The novelty of this work lies in providing a unified, leakage-free comparative framework spanning graph- and non-graph-based deep learning architectures under identical experimental conditions. As the perturbations are FDI-inspired rather than state-estimation-aware, it provides a realistic and extensible benchmark for future power-grid cybersecurity research.",
+    "tldr": "",
+    "crossref_score": 16.499092,
+    "score": 44.499092000000005,
+    "summary": {
+      "perche_importante": "Le reti elettriche moderne dipendono sempre più da infrastrutture digitali di sensing e misura, e ciò le espone ad attacchi di False Data Injection (FDI) che manipolano i dati dei sensori. Se non rilevati, questi attacchi possono compromettere controllo, monitoraggio e stabilità della rete, innescando guasti a cascata e gravi danni economici. Servono quindi sistemi di rilevamento data-driven robusti e confrontabili in modo equo per proteggere le infrastrutture energetiche critiche.",
+      "riassunto": "Gli autori propongono un framework di perturbazioni sintetiche ispirate agli attacchi FDI, strutturate, coordinate e basate su gruppi di feature. Sul framework confrontano cinque architetture di rilevamento: MLP, LSTM Autoencoder (non supervisionato), GCN, GAT e GraphSAGE standard, tutte con una pipeline identica in 20 passi. Per i modelli su grafo usano un grafo k-NN a similarità del coseno condiviso (k = 10). Eseguono una grid search degli iperparametri specifica per modello (24 configurazioni per MLP, GCN, GAT e GraphSAGE, 8 per l'LSTM autoencoder) e un test di robustezza su 10 seed, in un contesto comparativo privo di data leakage.",
+      "risultati": "In valutazione a singola esecuzione GraphSAGE ottiene le prestazioni migliori (ROC-AUC 0,7277 e PR-AUC 0,4679), davanti a LSTM Autoencoder (ROC-AUC 0,6540), GCN (0,6284), MLP (0,5959) e GAT (0,4726). Nella valutazione multi-seed, invece, GAT risulta il rilevatore più affidabile e stabile, con accuracy 0,8189 ± 0,0123 su dieci inizializzazioni casuali. Gli autori ne concludono che andrebbero riportate sia le metriche a singola esecuzione sia quelle di robustezza multi-seed; il benchmark è realistico ed estendibile, ma le perturbazioni sono ispirate agli FDI e non consapevoli della state estimation.",
+      "parole_chiave": [
+        "false data injection",
+        "power grid security",
+        "graph neural networks",
+        "anomaly detection",
+        "robustness evaluation"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/icaice72707.2026.11851590",
+    "url": "https://doi.org/10.1109/icaice72707.2026.11851590",
+    "title": "An Adversarial Deep learning attack based on code transformation for Source code vulnerability detection",
+    "venue": "2026 7th International Conference on Artificial Intelligence and Computer Engineering (ICAICE)",
+    "publisher": "IEEE",
+    "authors": "Song Lian, Lizhang Chen, Tailin Shi, et al.",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 22.945215,
+    "score": 34.945215000000005,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/icaice72707.2026.11851118",
+    "url": "https://doi.org/10.1109/icaice72707.2026.11851118",
+    "title": "Cybersecurity Risks in the Age of Artificial Intelligence: Emerging Threats and Defense Strategies for Higher Education Institutions",
+    "venue": "2026 7th International Conference on Artificial Intelligence and Computer Engineering (ICAICE)",
+    "publisher": "IEEE",
+    "authors": "Tony Deral Menezes, Mutaz Mohammad",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 21.259542,
+    "score": 33.259541999999996,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1038/s41746-026-03483-8",
+    "url": "https://doi.org/10.1038/s41746-026-03483-8",
+    "title": "Blockchain and federated learning for health data integrity, privacy preservation, and ethical compliance: a systematic review and research agenda",
+    "venue": "npj Digital Medicine",
+    "publisher": "Springer",
+    "authors": "Ana Corte-Real, João Gomes da Costa, José Corte-Real, et al.",
+    "date": "2026-12-30",
+    "type": "Rivista",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 16.69247,
+    "score": 24.69247,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1145/3877902",
+    "url": "https://doi.org/10.1145/3877902",
+    "title": "FedW <sup>3</sup> : Where, Who and When to Learn in Clustered Federated Learning",
+    "venue": "ACM Transactions on Internet Technology",
+    "publisher": "ACM",
+    "authors": "Xinhao Wang, Ying Zhang, Yuxian Chen, Rajiv Ratn Shah",
+    "date": "2026-12-29",
+    "type": "Rivista",
+    "abstract": "Federated learning (FL) is a promising solution to perform privacy-preserving distributed learning in various IoT applications. However, its performance degrades heavily with the heterogeneous data. To cope with this problem, clustered FL (CFL) is proposed by aggregating similar clients for personalization. Most CFL solutions upload a model partition from each client and the cloud server conducts point-to-point parameter comparison to identify similar clients, which is repeated for multiple rounds in the same way. However, these solutions 1) treat each layer equally so that only physically adjacent client layers will be partitioned together for a global update (”where” to select); 2) ignore the parameter inherent pattern during client similarity measurement (”who” should be similar); and 3) the static personalization process usually leads to a local optima problem (”when” to schedule an update). To tackle these limitations, we propose FedW 3 , a novel CFL framework to address the above ”where”, ”who” and ”when” to learn problems in a unified framework. The novelties lie in three aspects: We first introduce a new layer role-aware method to locate partial client model for update. Second, we design a parameter relation-enriched similarity to identify the proper collaborators during the global aggregation. Third, we introduce a self-adaptive update strategy to adjust the model personalization schedule. Experiments on multiple benchmark datasets validate the effectiveness of our method in terms of both personalization accuracy and communication cost.",
+    "tldr": "",
+    "crossref_score": 11.400232,
+    "score": 24.400232000000003,
+    "summary": {
+      "perche_importante": "Il federated learning (FL) permette di addestrare modelli in modo distribuito preservando la privacy in scenari IoT, ma le sue prestazioni peggiorano sensibilmente quando i dati dei client sono eterogenei. Il clustered FL (CFL) affronta il problema raggruppando client simili per personalizzare i modelli. Le soluzioni attuali però selezionano le porzioni di modello in modo poco informato, misurano la similarità in modo grossolano e usano una personalizzazione statica che può bloccarsi in ottimi locali, limitando accuratezza e efficienza comunicativa.",
+      "riassunto": "Gli autori propongono FedW3, un framework CFL che affronta in modo unificato tre questioni: dove (where) aggiornare, chi (who) deve collaborare e quando (when) aggiornare. Per il «dove» introducono un metodo layer role-aware che individua la parte del modello client da aggiornare, superando l'approccio che tratta tutti i layer allo stesso modo e partiziona solo layer fisicamente adiacenti. Per il «chi» definiscono una misura di similarità arricchita dalle relazioni tra parametri, che tiene conto del pattern intrinseco dei parametri invece di un confronto punto-a-punto. Per il «quando» propongono una strategia di aggiornamento auto-adattiva che regola il calendario della personalizzazione del modello, per evitare gli ottimi locali tipici di un processo statico.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Dichiara che esperimenti su più dataset benchmark convalidano l'efficacia del metodo in termini sia di accuratezza della personalizzazione sia di costo di comunicazione. Non vengono indicati dataset specifici, baseline o entità dei miglioramenti.",
+      "parole_chiave": [
+        "clustered federated learning",
+        "personalization",
+        "data heterogeneity",
+        "client similarity",
+        "communication efficiency"
+      ]
+    }
+  }
+]
