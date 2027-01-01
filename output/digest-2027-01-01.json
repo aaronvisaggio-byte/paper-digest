@@ -1,0 +1,114 @@
+[
+  {
+    "doi": "10.1145/3787224",
+    "url": "https://doi.org/10.1145/3787224",
+    "title": "Aegis-5: A Hybrid Ensemble Framework for Intrusion Detection in Industry 5.0-Driven Smart Manufacturing Environment",
+    "venue": "ACM Transactions on Autonomous and Adaptive Systems",
+    "publisher": "ACM",
+    "authors": "Vijay Govindarajan, Faraz Ahmed, Zaid Bin Faheem, et al.",
+    "date": "2026-12-16",
+    "type": "Rivista",
+    "abstract": "Industry 5.0 represents a transformative paradigm that emphasizes synergy between human expertise, intelligent systems, and hyperconnected cyber-physical environments. While this evolution fosters personalized automation and resilient production, it also amplifies the cybersecurity risks inherent in Industrial Internet of Things (IIoT) infrastructures. In this research, we present Aegis-5, a novel adaptive hybrid ensemble framework explicitly designed for intrusion detection in Industry 5.0-enabled smart manufacturing ecosystems. The proposed model integrates five diverse classifiers Random Forest, Gradient Boosting, XGBoost, SVM, and K-Nearest Neighbors using a dynamic weighting strategy guided by per-class precision, recall, and F1-score performance in real time. A meta-learner further synthesizes these predictions to enhance robustness against sophisticated and zero-day attacks. To ensure relevance and reliability, we evaluate the model using two benchmark IIoT datasets: IoT-23 and CIC-IoT 2023, both of which capture a broad spectrum of real-world industrial threats. Experimental results demonstrate that our framework achieves superior performance, with accuracy rates of 99.98% on IoT-23 and 99.95% on CIC-IoT 2023, coupled with precision (99.97%, 99.93%), recall (99.96%, 99.92%), and F1-score (99.96%, 99.93%), respectively, significantly reduces false positives and adapts effectively to evolving attack behaviors. By aligning intelligent anomaly detection with the responsiveness and adaptability required by Industry 5.0, Aegis-5 offers a scalable, real-time, and practical cybersecurity solution for next-generation industrial systems.",
+    "tldr": "",
+    "crossref_score": 10.43152,
+    "score": 35.43152,
+    "summary": {
+      "perche_importante": "L'Industry 5.0 punta su sinergia tra competenze umane, sistemi intelligenti e ambienti ciberfisici iperconnessi, ma questa maggiore connettività amplia la superficie d'attacco delle infrastrutture IIoT. Servono quindi sistemi di rilevamento delle intrusioni adattivi e robusti, in grado di gestire attacchi sofisticati e zero-day in contesti di smart manufacturing. L'impatto pratico riguarda la protezione di sistemi produttivi che richiedono reattività e adattabilità.",
+      "riassunto": "Gli autori propongono Aegis-5, un framework ensemble ibrido e adattivo per l'intrusion detection in ecosistemi di smart manufacturing Industry 5.0. Il modello combina cinque classificatori eterogenei: Random Forest, Gradient Boosting, XGBoost, SVM e K-Nearest Neighbors. Le loro predizioni sono aggregate con una strategia di pesatura dinamica, guidata in tempo reale dalle prestazioni per classe (precision, recall e F1-score). Un meta-learner sintetizza ulteriormente le predizioni per aumentare la robustezza contro attacchi sofisticati e zero-day. La valutazione usa due dataset IIoT di riferimento, IoT-23 e CIC-IoT 2023.",
+      "risultati": "Su IoT-23 Aegis-5 raggiunge accuracy del 99,98%, precision del 99,97%, recall del 99,96% e F1-score del 99,96%. Su CIC-IoT 2023 riporta accuracy del 99,95%, precision del 99,93%, recall del 99,92% e F1-score del 99,93%. Gli autori affermano inoltre che il framework riduce significativamente i falsi positivi e si adatta a comportamenti di attacco in evoluzione, ma l'abstract non fornisce cifre sui falsi positivi né confronti quantitativi con altri metodi.",
+      "parole_chiave": [
+        "intrusion detection",
+        "ensemble learning",
+        "Industrial IoT",
+        "Industry 5.0",
+        "meta-learning"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/mass71041.2026.00045",
+    "url": "https://doi.org/10.1109/mass71041.2026.00045",
+    "title": "DriveTransGNN-CAN: A Stable CAN Transition Graph Neural Network for Intelligent-Vehicle Intrusion Detection",
+    "venue": "2026 IEEE 23rd International Conference on Mobile Ad-Hoc and Smart Systems (MASS)",
+    "publisher": "IEEE",
+    "authors": "Yuanni Liu, Zeya Chen, Ruiqi Wang, Chuhan Wang",
+    "date": "2026-10",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 21.549704,
+    "score": 30.549704,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/mcait71376.2026.11854110",
+    "url": "https://doi.org/10.1109/mcait71376.2026.11854110",
+    "title": "A Hybrid Cybersecurity Governance Framework for AI-Enabled Public Transit Systems",
+    "venue": "2026 6th International Multi Conference On Artificial Intelligence Technology (MCAIT)",
+    "publisher": "IEEE",
+    "authors": "Gahangir Hossain, Bryan Anderson, Arshad Ali",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 18.736252,
+    "score": 27.736252,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1038/s41598-026-67089-6",
+    "url": "https://doi.org/10.1038/s41598-026-67089-6",
+    "title": "Neuro-immune transformer with contextual self-attention for IoT intrusion detection",
+    "venue": "Scientific Reports",
+    "publisher": "Springer",
+    "authors": "Pragya Bajpayi, Sandeep Mathur, Madhu Sharma Gaur",
+    "date": "2026-10-01",
+    "type": "Rivista",
+    "abstract": "The exponential growth in IoT gadgets has made the attack surface in contemporary. The proliferation of Internet of Things (IoT) devices has dramatically expanded cyber attack surfaces, while existing intrusion detection systems struggle to cope with evolving attack patterns, noise, and imbalanced network traffic. Deep learning models fail to generalize to novel attacks, and biological models lack the contextual understanding required to capture complex relationships within network data. To address these limitations, we propose the Neuro-Immune Transformer (NIT), a novel hybrid architecture that integrates a transformer-based contextualization engine with an adaptive Artificial Immune System (AIS) employing Clonal Selection Algorithm for detector evolution. The transformer module utilizes multi-head self-attention to capture long-range dependencies in network behavior, while the immune module maintains an evolving detector population to identify unknown attack patterns through co-evolutionary training in an end-to-end framework. We evaluate NIT on the imbalanced WUSTL EHMS 2020 IoMT dataset and compare against state-of-the-art bio-inspired, deep learning, and hybrid approaches. NIT achieves superior performance with 98.04% accuracy, 92.9% detection rate, 0.9168 F1-score, and only 1.4% false alarm rate, significantly outperforming all baselines. Ablation studies confirm the critical contribution of each architectural component, while robustness tests demonstrate resilience against Gaussian noise and FGSM adversarial attacks. With 856 K parameters and 3.2 ms inference latency, NIT offers a computationally efficient and practical solution suitable for resource-constrained edge-IoT deployment, providing scalable and robust intrusion detection for healthcare IoT networks.",
+    "tldr": "The Neuro-Immune Transformer (NIT), a novel hybrid architecture that integrates a transformer-based contextualization engine with an adaptive Artificial Immune System employing Clonal Selection Algorithm for detector evolution, is proposed, providing scalable and robust intrusion detection for healthcare IoT networks.",
+    "crossref_score": 13.752081,
+    "score": 21.752081,
+    "summary": {
+      "perche_importante": "La diffusione dei dispositivi IoT, in particolare in ambito sanitario (IoMT), ha ampliato in modo significativo la superficie di attacco. I sistemi di rilevamento delle intrusioni esistenti faticano a gestire pattern di attacco in evoluzione, rumore e traffico di rete fortemente sbilanciato. I modelli di deep learning generalizzano male ad attacchi nuovi, mentre i modelli bio-ispirati non hanno la comprensione contestuale per cogliere relazioni complesse nei dati di rete. Una soluzione robusta e leggera ha quindi un impatto pratico diretto sulla protezione di reti IoT con risorse limitate.",
+      "riassunto": "Gli autori propongono il Neuro-Immune Transformer (NIT), un'architettura ibrida che combina un motore di contestualizzazione basato su transformer con un Sistema Immunitario Artificiale (AIS) adattivo. Il modulo transformer usa self-attention multi-head per catturare dipendenze a lungo raggio nel comportamento della rete. Il modulo immunitario mantiene una popolazione evolutiva di detector, aggiornata con il Clonal Selection Algorithm, per individuare pattern di attacco sconosciuti. I due moduli sono addestrati in modo co-evolutivo all'interno di un framework end-to-end. La valutazione è condotta sul dataset sbilanciato WUSTL EHMS 2020 IoMT, con confronti rispetto ad approcci bio-ispirati, di deep learning e ibridi.",
+      "risultati": "NIT raggiunge 98,04% di accuratezza, 92,9% di detection rate, F1-score di 0,9168 e un tasso di falsi allarmi dell'1,4%, superando secondo gli autori tutte le baseline. Gli studi di ablazione confermano il contributo di ciascun componente, e i test di robustezza mostrano resilienza a rumore gaussiano e ad attacchi avversari FGSM. Il modello ha 856 K parametri e una latenza di inferenza di 3,2 ms, aspetti che lo rendono adatto al deployment su edge-IoT a risorse limitate.",
+      "parole_chiave": [
+        "intrusion detection",
+        "IoT security",
+        "transformer",
+        "artificial immune system",
+        "adversarial robustness"
+      ]
+    }
+  },
+  {
+    "doi": "10.1145/3859174.3859187",
+    "url": "https://doi.org/10.1145/3859174.3859187",
+    "title": "Federated Multi-Agent Explainability for Cross-Institutional Clinical Collaboration: Privacy-Preserving Aggregation of Diagnostic Explanations for Rare-Disease Detection",
+    "venue": "Proceedings of the 2026 10th International Conference on Advances in Artificial Intelligence",
+    "publisher": "ACM",
+    "authors": "Chidiebere Njoku, Chimaoge Okezie Chukwueke, Ikenna Onyeama, et al.",
+    "date": "2026-09-21",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 12.477991,
+    "score": 21.477991,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  }
+]
