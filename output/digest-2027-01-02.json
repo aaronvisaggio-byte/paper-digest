@@ -1,0 +1,114 @@
+[
+  {
+    "doi": "10.1109/jiot.2026.3710613",
+    "url": "https://doi.org/10.1109/jiot.2026.3710613",
+    "title": "Resilient and Privacy-Preserving Intrusion Detection Framework for Internet of Vehicles Using Federated Learning and Deep Neural Networks",
+    "venue": "IEEE Internet of Things Journal",
+    "publisher": "IEEE",
+    "authors": "Arash Heidari, Abdulnasir Hossen, Rami Al-Hmouz, Majdi Mansouri",
+    "date": "2026-11",
+    "type": "Rivista",
+    "abstract": "The Internet of Vehicles (IoV) is a cornerstone of modern transportation, enabling real-time vehicle-to-everything (V2X) communication for applications such as cooperative awareness, traffic coordination, and autonomous driving. While these innovations improve safety and efficiency, they also expand the attack surface, leaving vehicular networks vulnerable to threats like false message injection, Sybil attacks, denial-of-service (DoS), replay attempts, and in-vehicle controller area network (CAN) bus manipulation. Existing intrusion detection systems (IDSs) fall short: centralized approaches suffer from latency, scalability, and privacy risks, whereas distributed solutions struggle with heterogeneous and non-IID data. To address these challenges, we introduce autonomous exchange for learning-based security (AXLE), a decentralized IDS framework that combines deep learning, federated learning, and differential privacy. In AXLE, vehicles and roadside units (RSUs) locally train neural models on their own communication data, apply differential privacy by injecting Laplace noise into gradients, and send only privacy-preserving updates to edge servers such as RSUs or edge nodes. These servers aggregate the updates using advanced federated optimization methods, including FedAvg, FedAdam, and FedAdagrad, and then return the refined global model to all participants. Through this iterative process, AXLE delivers scalable, privacy-aware, and resilient IDS across dynamic vehicular environments. AXLE outperforms prior IDS frameworks on five IoV datasets. It achieves up to 98% accuracy, can handle up to 5000 clients with little loss of performance, and cuts down on privacy leaks by more than 70%. It supports intrusion detection in real-time (p $95\\lt 50$ ms), decreases communication costs by half, cuts false alarms by up to 70%, and is very resistant to poisoning and undetected attacks, proving that it can be used in large-scale IoV deployments.",
+    "tldr": "",
+    "crossref_score": 16.945831,
+    "score": 30.945831,
+    "summary": {
+      "perche_importante": "L'Internet of Vehicles (IoV) abilita la comunicazione V2X per coordinamento del traffico, cooperative awareness e guida autonoma, ma amplia la superficie d'attacco: false message injection, attacchi Sybil, DoS, replay e manipolazione del bus CAN. Gli IDS centralizzati soffrono di latenza, problemi di scalabilità e rischi per la privacy, mentre quelli distribuiti faticano con dati eterogenei e non-IID. Una soluzione che concili scalabilità, privacy e resilienza è quindi rilevante per il dispiegamento su larga scala di IDS in ambito veicolare.",
+      "riassunto": "Gli autori propongono AXLE (autonomous exchange for learning-based security), un framework IDS decentralizzato che combina deep learning, federated learning e differential privacy. Veicoli e RSU addestrano localmente modelli neurali sui propri dati di comunicazione e applicano la differential privacy aggiungendo rumore di Laplace ai gradienti. Solo gli aggiornamenti protetti vengono inviati ai server edge (RSU o nodi edge), che li aggregano con metodi di ottimizzazione federata come FedAvg, FedAdam e FedAdagrad. Il modello globale raffinato viene poi restituito a tutti i partecipanti, in un processo iterativo adatto ad ambienti veicolari dinamici.",
+      "risultati": "Secondo l'abstract, AXLE supera i precedenti framework IDS su cinque dataset IoV, raggiungendo fino al 98% di accuratezza e gestendo fino a 5000 client con perdita di prestazioni ridotta. Riduce le perdite di privacy di oltre il 70%, i falsi allarmi fino al 70% e i costi di comunicazione della metà, con rilevamento in tempo reale (p95 < 50 ms). Gli autori dichiarano inoltre un'elevata resistenza ad attacchi di poisoning e ad attacchi non rilevati.",
+      "parole_chiave": [
+        "Internet of Vehicles",
+        "intrusion detection",
+        "federated learning",
+        "differential privacy",
+        "deep neural networks"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/softt72701.2026.11861433",
+    "url": "https://doi.org/10.1109/softt72701.2026.11861433",
+    "title": "FedX-Palm: A YOLOv11-Based Federated Learning Framework with Differential Privacy and Explainable AI for Oil Palm Ripeness Detection",
+    "venue": "2026 Symposium on Future Telecommunication Technologies (SOFTT)",
+    "publisher": "IEEE",
+    "authors": "Rachma Dianty, Favian Dewanta, Teddy Surya Gunawan",
+    "date": "2026-11",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 18.226517,
+    "score": 30.226517,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1007/s10044-026-01766-0",
+    "url": "https://doi.org/10.1007/s10044-026-01766-0",
+    "title": "Towards federated learning for face recognition: a comprehensive review of secure and privacy-preserving techniques and prospective research",
+    "venue": "Pattern Analysis and Applications",
+    "publisher": "Springer",
+    "authors": "Ajnas Muhammed, João Marcos, Nuno Gonçalves",
+    "date": "2026-09-14",
+    "type": "Rivista",
+    "abstract": "Federated learning is a popular decentralized machine learning paradigm that enables multiple devices or entities to collectively train a common model without sending data to a central server. The distributed data availability improves privacy and security for each participating entity by keeping their data localized. Face recognition, a rapidly evolving field, uses deep learning techniques to achieve remarkable advances, frequently outperforming human performance on specific public datasets. However, the sensitive nature of facial data, as faces belong to personally identifiable information, raises serious privacy and security concerns on training data sharing. Federated learning has emerged as a promising solution to the privacy and security issues confronting the face recognition community. This paper provides a systematic, PRISMA-guided review of 50 publications released between 2020 and 2026, identified through searches of IEEE Xplore, ACM Digital Library, SpringerLink, arXiv, Google Scholar, and DBLP, on face recognition frameworks that use federated learning. The reviewed techniques are systematically classified into six categories, with an emphasis on their contributions and relevance to the larger domain of federated learning based face recognition. This work aims to summarize and analyze various federated facial recognition methods, including their underlying techniques, results, and goals. This survey also compares against twelve existing face recognition surveys to clarify its distinct and unique contributions. Furthermore, it provides a high-level detailed overview of how various federated learning functionalities and design principles have been used in face recognition applications. This review identifies key challenges while highlighting promising research directions for future advancements in the field.",
+    "tldr": "A systematic, PRISMA-guided review of 50 publications released between 2020 and 2026, identified through searches of IEEE Xplore, ACM Digital Library, SpringerLink, arXiv, Google Scholar, and DBLP, on face recognition frameworks that use federated learning.",
+    "crossref_score": 17.578602,
+    "score": 28.578602,
+    "summary": {
+      "perche_importante": "I dati facciali sono informazioni personali identificabili, quindi la loro condivisione e centralizzazione per addestrare modelli di riconoscimento facciale solleva gravi rischi di privacy e sicurezza. Il federated learning permette di addestrare un modello comune mantenendo i dati in locale presso ciascuna entità e viene presentato come soluzione promettente per la comunità del face recognition. Una sintesi sistematica di questo filone è utile per orientare sia la ricerca sia l'adozione pratica di sistemi biometrici rispettosi della privacy.",
+      "riassunto": "Il lavoro è una revisione sistematica guidata dal protocollo PRISMA di 50 pubblicazioni uscite tra il 2020 e il 2026, individuate tramite ricerche su IEEE Xplore, ACM Digital Library, SpringerLink, arXiv, Google Scholar e DBLP. Le tecniche di face recognition basate su federated learning sono classificate in sei categorie, con attenzione ai contributi e alla rilevanza di ciascuna per il dominio. Per ogni metodo gli autori ne analizzano le tecniche sottostanti, i risultati e gli obiettivi. La rassegna è inoltre confrontata con dodici survey esistenti sul face recognition per chiarire il proprio contributo distintivo, e offre una panoramica di come le funzionalità e i principi di progettazione del federated learning siano stati applicati al riconoscimento facciale.",
+      "risultati": "L'abstract non riporta risultati quantitativi. Il contributo dichiarato è una tassonomia in sei categorie dei metodi di federated face recognition, ricavata da 50 pubblicazioni, insieme al confronto con dodici survey precedenti. La revisione individua inoltre le principali sfide aperte e propone direzioni di ricerca future, senza però dettagliarle nell'abstract.",
+      "parole_chiave": [
+        "federated learning",
+        "face recognition",
+        "privacy-preserving",
+        "systematic review",
+        "PRISMA"
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/aespc72113.2026.11854997",
+    "url": "https://doi.org/10.1109/aespc72113.2026.11854997",
+    "title": "Privacy-Preserving Federated Learning with LSTM for Distributed QoS Optimization in Wireless Networks",
+    "venue": "2026 6th IEEE International Conference on Applied Electromagnetics, Signal Processing, &amp; Communication (AESPC)",
+    "publisher": "IEEE",
+    "authors": "Gajanan Uttam Patil, Joydev Ghosh",
+    "date": "2026-12",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 18.68239,
+    "score": 27.68239,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  },
+  {
+    "doi": "10.1109/commnet72015.2026.11859257",
+    "url": "https://doi.org/10.1109/commnet72015.2026.11859257",
+    "title": "Does Generative Oversampling Help Rare-Attack Detection? A Leakage-Aware Audit on Two Network Intrusion Detection Benchmarks",
+    "venue": "2026 9th International Conference on Advanced Communication Technologies and Networking (CommNet)",
+    "publisher": "IEEE",
+    "authors": "Ziad Charafi, Anass Rharif, Mounia Zaydi, et al.",
+    "date": "2026-12",
+    "type": "Conferenza",
+    "abstract": "",
+    "tldr": "",
+    "crossref_score": 17.8874,
+    "score": 26.8874,
+    "summary": {
+      "perche_importante": "",
+      "riassunto": "Abstract non disponibile: apri il link per i dettagli.",
+      "risultati": "",
+      "parole_chiave": []
+    }
+  }
+]
